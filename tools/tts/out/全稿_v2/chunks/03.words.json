@@ -1,0 +1,57 @@
+[
+ {
+  "word": "然",
+  "startTime": 0.24,
+  "endTime": 0.44
+ },
+ {
+  "word": "后",
+  "startTime": 0.44,
+  "endTime": 0.6
+ },
+ {
+  "word": "，",
+  "startTime": 0.6,
+  "endTime": 0.6
+ },
+ {
+  "word": "就",
+  "startTime": 0.8,
+  "endTime": 1.04
+ },
+ {
+  "word": "没",
+  "startTime": 1.04,
+  "endTime": 1.2
+ },
+ {
+  "word": "有",
+  "startTime": 1.2,
+  "endTime": 1.32
+ },
+ {
+  "word": "然",
+  "startTime": 1.4,
+  "endTime": 1.56
+ },
+ {
+  "startTime": 1.56,
+  "endTime": 1.68,
+  "word": "后"
+ },
+ {
+  "word": "了",
+  "startTime": 1.8,
+  "endTime": 1.92
+ },
+ {
+  "word": "…",
+  "startTime": 1.92,
+  "endTime": 1.92
+ },
+ {
+  "word": "…",
+  "startTime": 1.92,
+  "endTime": 1.92
+ }
+]

@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>B 版 · 连续走位</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f6f5f2;color:#242423;font:15px/1.5 system-ui,sans-serif}
+main{max-width:910px;margin:auto;padding:24px}
+h1{font-size:25px;margin:0 0 12px}
+.stage{background:#fcfcfb;border:1px solid #e0ddd6;border-radius:8px;text-align:center;padding:6px 8px 10px}
+canvas{display:block;margin:auto;max-width:100%;height:auto;image-rendering:pixelated}
+output{color:#595751;min-height:24px}
+.timeline{display:flex;align-items:center;gap:10px;margin:9px 0}
+input[type=range]{flex:1;min-width:100px;accent-color:#4d4740}
+#clock{white-space:nowrap;font-variant-numeric:tabular-nums}
+.bar{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:10px 0}
+button,select{font:inherit;color:inherit;background:#fff;border:1px solid #d8d5ce;border-radius:7px;padding:6px 10px}
+button:hover,button:focus-visible,select:focus-visible{border-color:#6a655d}
+button:disabled{color:#8c8982}
+#parts button[aria-current=true]{background:#343331;color:#fff}
+h2{font-size:16px;margin:16px 0 6px}
+a{color:#4b4840}
+@media(max-width:580px){main{padding:16px 10px}.bar{gap:6px}}
+</style>
+</head>
+<body>
+<main>
+<h1>B 版 · 连续走位</h1>
+<div class="stage">
+<canvas id="stage" width="588" height="336" aria-label="连续走位预览"></canvas>
+<output id="pose"></output>
+</div>
+<div class="timeline">
+<input id="timeline" type="range" min="0" step="1" value="0" aria-label="走位时间轴">
+<output id="clock" for="timeline"></output>
+</div>
+<div class="bar">
+<button id="play">播放</button><button id="restart">从头播放</button>
+<button id="prev">上一姿态</button><button id="next">下一姿态</button>
+<label>速度 <select id="speed"><option value="1">原速</option><option value="0.5">半速</option></select></label>
+</div>
+<h2>按段查看</h2>
+<div id="parts" class="bar"></div>
+
+</main>
+<script>
+const shots = [{"part":0,"label":"正面站定","rows":["","","","","...............#########",".............##hhhhhhhhh###",".............##hhhhhhhhh###","...........##hhhhhhhhhhhhhh##","...........##hhhhhhhhhhhhhh##","..........##hhhhhhhhyyyyhhhhh#","..........##hhhhhhhhyyyyhhhhh#","..........#hhhhssyyyyyyyhhhhh#","..........#hhsssswwwyyywwwhhh#","..........#hhssyyww#yyyww#hhh#","..........###ssyyww#yyyww#y###","...........##yyyrwwwyyywwwry#","...........##yyyryy#oooo#yry#","...........###yyyyy######yy##","..........#aa#yyyyyyyyyyyy#",".........#aaa###############",".........##a####bhhbbbbhhb####",".........#a##bb#bbhbbbbhbb#bb#",".........#aa#bb#bbhbbbbhbb#bb#","..........#a#bb#bbhbhhbhbb#bb#","...........##yy#bbbbbbbbbb#yy#","...............#####..#####","...............#bbb#..#bbb#","","","","",""],"x":16,"y":8,"duration":320},{"part":1,"label":"第一步起步","rows":["","","","","...............#########",".............##hhhhhhhhh###",".............##hhhhhhhhh###","...........##hhhhhhhhhhhhhh##","...........##hhhhhhhhhhhhhh##","..........##hhhhhhhhyyyyhhhhh#","..........##hhhhhhhhyyyyhhhhh#","..........#hhhhssyyyyyyyhhhhh#","..........#hhsssswwwyyywwwhhh#","..........#hhssyyww#yyyww#hhh#","..........###ssyyww#yyyww#y###","...........##yyyrwwwyyywwwry#","...........##yyyryy#oooo#yry#","...........###yyyyy######yy##","..........#aa#yyyyyyyyyyyy#",".........#aaa###############",".........##a####bhhbbbbhhb####",".........#a##bb#bbhbbbbhbb#bb#",".........#aa#bb#bbhbbbbhbb#bb#","..........#a#bb#bbhbhhbhbb#bb#","...........##yy#bbbbbbbbbb#yy#","...............#####..#####","...............#bbb#..#bbb#","","","","",""],"x":16,"y":8,"duration":100},{"part":1,"label":"第一步抬脚","rows":["","","","","...............#########",".............##hhhhhhhhh###",".............##hhhhhhhhh###","...........##hhhhhhhhhhhhhh##","...........##hhhhhhhhhhhhhh##","..........##hhhhhhhhyyyyhhhhh#","..........##hhhhhhhhyyyyhhhhh#","..........#hhhhssyyyyyyyhhhhh#","..........#hhsssswwwyyywwwhhh#","..........#hhssyyww#yyyww#hhh#","..........###ssyyww#yyyww#y###","...........##yyyrwwwyyywwwry#","...........##yyyryy#oooo#yry#","...........###yyyyy######yy##","..........#aa#yyyyyyyyyyyy#",".........#aaa###############",".........##a####bhhbbbbhhb####",".........#a##bb#bbhbbbbhb##bb#",".........#a#bb##bbhbbbbhb#bb#","..........##bb##bbhbhhbhb#yy#","...........#yy##bbbbbbbbb####","...........#####bbb#..#####","......................#bbb#","","","","",""],"x":16,"y":9,"duration":175},{"part":1,"label":"第一步落地","rows":["","","","","...............#########",".............##hhhhhhhhh###",".............##hhhhhhhhh###","...........##hhhhhhhhhhhhhh##","...........##hhhhhhhhhhhhhh##","..........##hhhhhhhhyyyyhhhhh#","..........##hhhhhhhhyyyyhhhhh#","..........#hhhhssyyyyyyyhhhhh#","..........#hhsssswwwyyywwwhhh#","..........#hhssyyww#yyyww#hhh#","..........###ssyyww#yyyww#y###","...........##yyyrwwwyyywwwry#","...........##yyyryy#oooo#yry#","...........###yyyyy######yy##","..........#aa#yyyyyyyyyyyy#",".........#aaa###############",".........##a####bhhbbbbhhb####",".........#a##bb#bbhbbbbhbb#bb#",".........#aa#bb#bbhbbbbhbb#bb#","..........#a#bb#bbhbhhbhbb#bb#","...........##yy#bbbbbbbbbb#yy#","...............#####..#####","...............#bbb#..#bbb#","","","","",""],"x":16,"y":11,"duration":130},{"part":1,"label":"第二步抬脚","rows":["","","","","...............#########",".............##hhhhhhhhh###",".............##hhhhhhhhh###","...........##hhhhhhhhhhhhhh##","...........##hhhhhhhhhhhhhh##","..........##hhhhhhhhyyyyhhhhh#","..........##hhhhhhhhyyyyhhhhh#","..........#hhhhssyyyyyyyhhhhh#","..........#hhsssswwwyyywwwhhh#","..........#hhssyyww#yyyww#hhh#","..........###ssyyww#yyyww#y###","...........##yyyrwwwyyywwwry#","...........##yyyryy#oooo#yry#","...........###yyyyy######yy##","..........#aa#yyyyyyyyyyyy#",".........#aaa###############",".........##a####bhhbbbbhhb####",".........#a##bb##bhbbbbhbb#bb##",".........#aa##bb#bhbbbbhbb##bb#","..........#a##yy#bhbhhbhbb##bb#","...........######bbbbbbbbb##yy#","...............#####..#bbb#####","...............#bbb#","","","","",""],"x":16,"y":12,"duration":175},{"part":1,"label":"第二步落地","rows":["","","","","...............#########",".............##hhhhhhhhh###",".............##hhhhhhhhh###","...........##hhhhhhhhhhhhhh##","...........##hhhhhhhhhhhhhh##","..........##hhhhhhhhyyyyhhhhh#","..........##hhhhhhhhyyyyhhhhh#","..........#hhhhssyyyyyyyhhhhh#","..........#hhsssswwwyyywwwhhh#","..........#hhssyyww#yyyww#hhh#","..........###ssyyww#yyyww#y###","...........##yyyrwwwyyywwwry#","...........##yyyryy#oooo#yry#","...........###yyyyy######yy##","..........#aa#yyyyyyyyyyyy#",".........#aaa###############",".........##a####bhhbbbbhhb####",".........#a##bb#bbhbbbbhbb#bb#",".........#aa#bb#bbhbbbbhbb#bb#","..........#a#bb#bbhbhhbhbb#bb#","...........##yy#bbbbbbbbbb#yy#","...............#####..#####","...............#bbb#..#bbb#","","","","",""],"x":16,"y":14,"duration":125},{"part":2,"label":"右斜面","rows":["","","","","...............#########",".............##hhhhhhhhh###","............##hhhhhhhhhhhhh#","...........##hhhhhhhhhhhhhhh#","...........#hhhhhhhhhhhhhhhh#","..........##hhhhhhhhhyyyyhhhh#","..........#hhhhhhhhhhyyyyhhhh#","..........#hhhhhssyyyyyyyhhhh#","..........#hhhsssyyywwwyyywwh#","..........#hhssyyyyyww#yyyw#y#","..........##hssyyyyyww#yyyw#y#","...........##ssyyyrywwwyyywwy#","............##yyyyryyy#oooo#y#","..........#####yyyyyyy######y#",".........#aaaa#yyyyyyyyyyyyy#","........#aaa################","........##aa#bbb#bb#bbhhbbh#","........#a###bbb#bb#bbbhbbh#","........#aaa#bbb#bb#bbbbbbh#",".........#aa#bbb#yy#bbbbbbb#","..........#################","..............#####..#####","..............#bbb#..#bbb#","","","","",""],"x":17,"y":14,"duration":180},{"part":2,"label":"右侧面站稳","rows":["","","","","................#########",".............###hhhhhhhhh##","............##hhhhhhhhhhhhh#","............#hhhhhhhhhhhhhhh#","...........#hhhhhhhhhhhhhhhh#","..........##hhhhhhhhhhhhyyyy#","..........#hhhhhhhhhhhyyyyyy#","..........#hhhhhhhhhssyyyyyy#","..........#hhhhhhhsssyyywwwy#","..........#hhhhhsssyyyyyww#y#","..........##hhhssyyyyyyyww#y#","...........##hssyyyyyryywwwy###","..........#####yyyyyyryyyy#ooo#",".........#aaa##yyyyyyyyyyy####","........#aaa#a##yyyyyyyyyyy#","........##aa#a#############","........#a####bbb#bb#bbbbh#","........#aaa##bbb#bb#bbbbh#",".........#aa##bbb#bb#bbbbh#","..........####bbb#yy#bbbbb#","..............############","..............#####..#####","..............#bbb#..#bbb#","","","","",""],"x":17,"y":14,"duration":160},{"part":3,"label":"第一步伸脚","rows":["","","","","................#########",".............###hhhhhhhhh##","............##hhhhhhhhhhhhh#","............#hhhhhhhhhhhhhhh#","...........#hhhhhhhhhhhhhhhh#","..........##hhhhhhhhhhhhyyyy#","..........#hhhhhhhhhhhyyyyyy#","..........#hhhhhhhhhssyyyyyy#","..........#hhhhhhhsssyyywwwy#","..........#hhhhhsssyyyyyww#y#","..........##hhhssyyyyyyyww#y#","...........##hssyyyyyryywwwy###","..........#####yyyyyyryyyy#ooo#",".........#aaa##yyyyyyyyyyy####","........#aaa#a##yyyyyyyyyyy#","........##aa#a#############","........#a####bbb#bb#bbbbh###","........#aaa##bb#bb#bbbbbh#b#",".........#aa##b#bb#bbbbbbh#bb#","..........####b#yy#bbbbbbb#yy#","..............################",".............##bb#...#bbb##","...............#bb#...#bbbb#","","","","",""],"x":17,"y":14,"duration":180},{"part":3,"label":"第一步支撑","rows":["","","","","................#########",".............###hhhhhhhhh##","............##hhhhhhhhhhhhh#","............#hhhhhhhhhhhhhhh#","...........#hhhhhhhhhhhhhhhh#","..........##hhhhhhhhhhhhyyyy#","..........#hhhhhhhhhhhyyyyyy#","..........#hhhhhhhhhssyyyyyy#","..........#hhhhhhhsssyyywwwy#","..........#hhhhhsssyyyyyww#y#","..........##hhhssyyyyyyyww#y#","...........##hssyyyyyryywwwy###","..........#####yyyyyyryyyy#ooo#",".........#aaa##yyyyyyyyyyy####","........#aaa#a##yyyyyyyyyyy#","........##aa#a#############","........#a####bbb#bb#bbbbh##","........#aaa##bbb#bb#bbbbh#b#",".........#aa##bbb#bb#bbbbh#b#","..........####bbb#yy#bbbbb#y#","..............###############","................#b#bbb##","...................#bbbb#","","","","",""],"x":20,"y":14,"duration":155},{"part":3,"label":"第二步伸脚","rows":["","","","","................#########",".............###hhhhhhhhh##","............##hhhhhhhhhhhhh#","............#hhhhhhhhhhhhhhh#","...........#hhhhhhhhhhhhhhhh#","..........##hhhhhhhhhhhhyyyy#","..........#hhhhhhhhhhhyyyyyy#","..........#hhhhhhhhhssyyyyyy#","..........#hhhhhhhsssyyywwwy#","..........#hhhhhsssyyyyyww#y#","..........##hhhssyyyyyyyww#y#","...........##hssyyyyyryywwwy###","..........#####yyyyyyryyyy#ooo#",".........#aaa##yyyyyyyyyyy####","........#aaa#a##yyyyyyyyyyy#","........##aa#a#############","........#a####bbb#bb#bbbbh#","........#aaa##bbbb#bb#bbbh#",".........#aa##bbbbb#bb#bbh#","..........####bbbbb#yy#bbb#","..............############","..............##bb##.#bb##","..............#bbbb#.#bb#","","","","",""],"x":25,"y":14,"duration":180},{"part":3,"label":"第二步支撑","rows":["","","","","................#########",".............###hhhhhhhhh##","............##hhhhhhhhhhhhh#","............#hhhhhhhhhhhhhhh#","...........#hhhhhhhhhhhhhhhh#","..........##hhhhhhhhhhhhyyyy#","..........#hhhhhhhhhhhyyyyyy#","..........#hhhhhhhhhssyyyyyy#","..........#hhhhhhhsssyyywwwy#","..........#hhhhhsssyyyyyww#y#","..........##hhhssyyyyyyyww#y#","...........##hssyyyyyryywwwy###","..........#####yyyyyyryyyy#ooo#",".........#aaa##yyyyyyyyyyy####","........#aaa#a##yyyyyyyyyyy#","........##aa#a#############","........#a####bbb#bb#bbbbh#","........#aaa##bbb#bb#bbbbh#",".........#aa##bbb#bb#bbbbh#","..........####bbb#yy#bbbbb#","..............#############","..................#bbbb#","..................#bb#","","","","",""],"x":28,"y":14,"duration":150},{"part":3,"label":"右侧面收脚","rows":["","","","","................#########",".............###hhhhhhhhh##","............##hhhhhhhhhhhhh#","............#hhhhhhhhhhhhhhh#","...........#hhhhhhhhhhhhhhhh#","..........##hhhhhhhhhhhhyyyy#","..........#hhhhhhhhhhhyyyyyy#","..........#hhhhhhhhhssyyyyyy#","..........#hhhhhhhsssyyywwwy#","..........#hhhhhsssyyyyyww#y#","..........##hhhssyyyyyyyww#y#","...........##hssyyyyyryywwwy###","..........#####yyyyyyryyyy#ooo#",".........#aaa##yyyyyyyyyyy####","........#aaa#a##yyyyyyyyyyy#","........##aa#a#############","........#a####bbb#bb#bbbbh#","........#aaa##bbb#bb#bbbbh#",".........#aa##bbb#bb#bbbbh#","..........####bbb#yy#bbbbb#","..............############","..............#####..#####","..............#bbb#..#bbb#","","","","",""],"x":28,"y":14,"duration":140},{"part":4,"label":"斜背面","rows":["","","","","...............#########",".............###hhhhhhhhh##","............##hhhhhhhhhhhhh#","............#hhhhhhhhhhhhhhh#","...........#hhhhhhhhhhhhhhhh#","..........##hhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhs#","..........#hhhhhhhhhhhhhhhssy#","..........#hhhhhhhhhhhhhhssyy#","..........##shhhhhhhhhhsssyyy#","...........##sshhhhhhssssyyyy#","............##ssssssssssyyyy#",".............##ssssssssyyyy#",".............###ssssss#yyy#","............#aaa#aa########","............##aa#aa###bb####","............#a########bb#bb#","............#aaa#aa###bb#bb#","............##aa#a#b##yy#bb#",".............#######b####b#","..............#####..#####","..............#bbb#..#bbb#","","","","",""],"x":28,"y":14,"duration":180},{"part":4,"label":"背面站稳","rows":["","","","","...............#########",".............##hhhhhhhhh###","............##hhhhhhhhhhhhh#","...........##hhhhhhhhhhhhhh##","...........##hhhhhhhhhhhhhh##","..........##hhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhs#","..........##sshhhhhhhhhhhhhss#","...........##sshhhhhhhhhssss#","............#ssssshhhhhsssss#",".............#sssss####ssss#",".............##sss#aaaa#s##",".............#####aaa#aa###","...........########aa#aa#####","...........#bb#bb#a#######bb#","...........#bb#bb#aaa#aa##bb#","...........#bb#bbb#aa#a#b#bb#","...........#yy#bbbb####bb#yy#","..............#####..#####","..............#bbb#..#bbb#","","","","",""],"x":28,"y":14,"duration":160},{"part":5,"label":"第一步抬脚","rows":["","","","","...............#########",".............##hhhhhhhhh###","............##hhhhhhhhhhhhh#","...........##hhhhhhhhhhhhhh##","...........##hhhhhhhhhhhhhh##","..........##hhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhs#","..........##sshhhhhhhhhhhhhss#","...........##sshhhhhhhhhssss#","............#ssssshhhhhsssss#",".............#sssss####ssss#",".............##sss#aaaa#s##",".............#####aaa#aa###","...........#bb#####aa#aa##bb#","...........#bb#bb#a#######bb#","..........#bb##bb#aaa#aa##yy#","..........#bb##bbb#aa#a#b####","..........#yy##bbbb####bb#","..............#bb#...#####",".....................#bbb#","","","","",""],"x":28,"y":14,"duration":165},{"part":5,"label":"第一步落地","rows":["","","","","...............#########",".............##hhhhhhhhh###","............##hhhhhhhhhhhhh#","...........##hhhhhhhhhhhhhh##","...........##hhhhhhhhhhhhhh##","..........##hhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhs#","..........##sshhhhhhhhhhhhhss#","...........##sshhhhhhhhhssss#","............#ssssshhhhhsssss#",".............#sssss####ssss#",".............##sss#aaaa#s##",".............#####aaa#aa###","...........#bb#####aa#aa##bb#","...........#bb#bb#a#######bb#","...........#bb#bb#aaa#aa##bb#","...........#yy#bbb#aa#a#b#yy#","...........####bbbb####bb####","...............######bb#","...............#bbb#","","","","",""],"x":28,"y":12,"duration":150},{"part":5,"label":"第二步抬脚","rows":["","","","","...............#########",".............##hhhhhhhhh###","............##hhhhhhhhhhhhh#","...........##hhhhhhhhhhhhhh##","...........##hhhhhhhhhhhhhh##","..........##hhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhs#","..........##sshhhhhhhhhhhhhss#","...........##sshhhhhhhhhssss#","............#ssssshhhhhsssss#",".............#sssss####ssss#",".............##sss#aaaa#s##",".............#####aaa#aa###","...........#bb#####aa#aa##bb#","...........#bb#bb#a#######bb#","...........#yy#bb#aaa#aa###bb#","...........####bbb#aa#a#b##bb#","..............#bbbb####bb##yy#","..............#####...#bb#","..............#bbb#","","","","",""],"x":28,"y":10,"duration":165},{"part":5,"label":"第二步落地","rows":["","","","","...............#########",".............##hhhhhhhhh###","............##hhhhhhhhhhhhh#","...........##hhhhhhhhhhhhhh##","...........##hhhhhhhhhhhhhh##","..........##hhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhs#","..........##sshhhhhhhhhhhhhss#","...........##sshhhhhhhhhssss#","............#ssssshhhhhsssss#",".............#sssss####ssss#",".............##sss#aaaa#s##",".............#####aaa#aa###","...........#bb#####aa#aa##bb#","...........#bb#bb#a#######bb#","...........#bb#bb#aaa#aa##bb#","...........#yy#bbb#aa#a#b#yy#","...........####bbbb####bb####","................#bb######","....................#bbb#","","","","",""],"x":28,"y":8,"duration":150},{"part":6,"label":"背面停住","rows":["","","","","...............#########",".............##hhhhhhhhh###","............##hhhhhhhhhhhhh#","...........##hhhhhhhhhhhhhh##","...........##hhhhhhhhhhhhhh##","..........##hhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhs#","..........##sshhhhhhhhhhhhhss#","...........##sshhhhhhhhhssss#","............#ssssshhhhhsssss#",".............#sssss####ssss#",".............##sss#aaaa#s##",".............#####aaa#aa###","...........########aa#aa#####","...........#bb#bb#a#######bb#","...........#bb#bb#aaa#aa##bb#","...........#bb#bbb#aa#a#b#bb#","...........#yy#bbbb####bb#yy#","..............#####..#####","..............#bbb#..#bbb#","","","","",""],"x":28,"y":8,"duration":380}];
+const palette = {"#":"#18181b","h":"#dedde1","s":"#a6a5ae","y":"#ffe078","w":"#ffffff","r":"#f04438","o":"#f4a33e","a":"#de813b","b":"#39393f"};
+const parts = ['正面待机','朝镜头走两步','向右转','向右走两步','转到背面','背对镜头走两步','背面待机'];
+const get = id => document.getElementById(id);
+const ctx = get('stage').getContext('2d');
+const scale = 7;
+let duration = 0;
+const starts = shots.map(shot => {
+ const start = duration;
+ duration += shot.duration;
+ return start;
+});
+get('timeline').max = duration;
+
+let time = 0;
+let playing = false;
+let last = null;
+let index = 0;
+let rendered = '';
+let idleSince = performance.now();
+let idleLift = 0;
+const motionPreference = matchMedia('(prefers-reduced-motion: reduce)');
+
+function drawShadow(center, ground) {
+ ctx.fillStyle = '#eeeae3';
+ ctx.fillRect((center-6)*scale, (ground-1)*scale, 12*scale, scale);
+ ctx.fillRect((center-8)*scale, ground*scale, 16*scale, scale);
+ ctx.fillRect((center-5)*scale, (ground+1)*scale, 10*scale, scale);
+ ctx.fillStyle = '#dfdbd2';
+ ctx.fillRect((center-6)*scale, ground*scale, 12*scale, scale);
+}
+
+function draw(shot, x, y, feetX, rise) {
+ ctx.clearRect(0, 0, ctx.canvas.width, ctx.canvas.height);
+ ctx.fillStyle = '#eeece6';
+ for (let row = 24; row < 43; row += 5) {
+  for (let col = 5; col < 80; col += 8) ctx.fillRect(col*scale, row*scale, 2*scale, 1);
+ }
+ // Keep the shadow registered to the ground through turns, steps and breathing.
+ drawShadow(x + (shot.part <= 1 ? 21 : 20), y+27);
+ for (const [row, codes] of shot.rows.entries()) {
+  const feet = row >= 25;
+  const rowX = feet ? feetX : x;
+  const rowY = (y+row)*scale - (feet ? 0 : rise);
+  for (const [col, code] of Array.from(codes).entries()) {
+   if (code === '.') continue;
+   // The trouser hem joins the moving torso to the planted shoes.
+   const touchesShoe = row === 24 && (code === '#' || code === 'b')
+     && shot.rows[25][col] && shot.rows[25][col] !== '.';
+   ctx.fillStyle = palette[code];
+   ctx.fillRect((rowX+col)*scale, rowY, scale, scale + (touchesShoe ? rise : 0));
+  }
+ }
+}
+function paint(rise = 0) {
+ idleLift = rise;
+ index = starts.findLastIndex(start => start <= time);
+ const shot = shots[index];
+ const next = shots[index+1] ?? shot;
+ const progress = (time-starts[index])/shot.duration;
+ const samePart = next.part === shot.part;
+ const x = shot.x + (samePart ? Math.round((next.x-shot.x)*progress) : 0);
+ const y = shot.y + (samePart ? Math.trunc((next.y-shot.y)*progress) : 0);
+ // The body advances by grid cells. On the side walk, pin the planted shoe
+ // to its floor position until the next drawing takes over the step.
+ const sideStep = samePart && shot.part === 3 && shot.x !== next.x;
+ const drawing = sideStep && x-shot.x > next.x-x ? next : shot;
+ const feetX = sideStep ? drawing.x : x;
+ const key = [index, x, y, feetX, rise].join(',');
+ if (key !== rendered) {
+  draw(drawing, x, y, feetX, rise);
+  rendered = key;
+  get('stage').dataset.pose = String(index);
+ }
+ get('timeline').value = Math.round(time);
+ get('pose').textContent = idleSince !== null ? parts[shot.part] : shot.label;
+ get('clock').textContent = (time/1000).toFixed(2)+' / '+(duration/1000).toFixed(2)+' 秒';
+ get('play').textContent = playing?'暂停':time>=duration?'重播':'播放';
+ get('prev').disabled = index===0;
+ get('next').disabled = index===shots.length-1;
+ [...get('parts').children].forEach((b,i)=>b.setAttribute('aria-current',shot.part===i?'true':'false'));
+}
+function seek(t, idle = false) {
+ playing = false;
+ last = null;
+ time = t;
+ idleSince = idle ? performance.now() : null;
+ paint();
+}
+parts.forEach((name,part) => {
+ const button=document.createElement('button');
+ button.textContent=name;
+ button.onclick=()=>{
+  if (part === 0 || part === parts.length-1) {
+   seek(part === 0 ? 0 : duration, true);
+   return;
+  }
+  seek(starts[shots.findIndex(shot=>shot.part===part)]);
+ };
+ get('parts').append(button);
+});
+get('timeline').oninput=()=>seek(Number(get('timeline').value));
+get('prev').onclick=()=>seek(starts[index-1]);
+get('next').onclick=()=>seek(starts[index+1]);
+get('play').onclick=()=>{
+ if(time>=duration)time=0;
+ playing=!playing;
+ idleSince=null;
+ last=null;
+ paint();
+};
+get('restart').onclick=()=>{time=0;last=null;idleSince=null;playing=true;paint();};
+function tick(now) {
+ if(playing) {
+  if(last!==null) time=Math.min(duration,time+(now-last)*Number(get('speed').value));
+  if(time>=duration) {
+   playing=false;
+   idleSince=now;
+  }
+  paint();
+ } else if (idleSince !== null) {
+  const phase = Math.max(0, now-idleSince) / 2000;
+  const rise = motionPreference.matches ? 0 : Math.round(1.5*(1-Math.cos(2*Math.PI*phase)));
+  if (rise !== idleLift) paint(rise);
+ }
+ last=now;
+ requestAnimationFrame(tick);
+}
+paint();
+requestAnimationFrame(tick);
+</script>
+</body></html>

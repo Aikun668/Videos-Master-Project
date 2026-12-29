@@ -1,0 +1,6 @@
+Renderer ready, roles= ['shot1', 'shot2', 'shot3'] frames to process= 489
+100 / 489 9.4 s
+200 / 489 14.3 s
+300 / 489 19.1 s
+400 / 489 24.1 s
+DONE export 489 frames 50.6 s -> D:\My_Grand_Projects2026\Videos-Master-Project\把情绪当做提示词2.0\视频\中间文件\镜头1-3_v01

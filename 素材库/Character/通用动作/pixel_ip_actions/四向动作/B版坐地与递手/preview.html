@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>B 版 · 坐地和递手</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f6f5f2;color:#272624;font:15px/1.55 system-ui,sans-serif}
+main{max-width:820px;margin:auto;padding:24px}
+h1{font-size:24px;margin:0 0 12px}
+.bar{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0;align-items:center}
+canvas{display:block;width:100%;max-width:600px;height:auto;margin:auto;image-rendering:pixelated}
+.stage{padding:10px;background:#fbfaf7;border:1px solid #e0ddd5;border-radius:10px;text-align:center}
+output{display:block;color:#58554f;min-height:24px}
+button{font:inherit;color:inherit;background:white;border:1px solid #d8d5ce;border-radius:7px;padding:6px 11px;cursor:pointer}
+button[aria-pressed=true]{background:#34322f;color:white}
+button:focus-visible{outline:2px solid #805c26}
+p{color:#58554f;margin:10px 0}
+a{color:#433f38}
+@media(max-width:550px){main{padding:15px 10px}}
+</style>
+</head>
+<body>
+<main>
+<h1>B 版 · 坐地和递手</h1>
+<div id="actions" class="bar" aria-label="选择动作"></div>
+<div class="stage">
+<canvas id="stage" width="600" height="288" role="img" aria-label="两个像素角色坐地、俯身递手"></canvas>
+<output id="label"></output>
+</div>
+<div class="bar"><button id="play">播放动作</button><div id="poses" class="bar" aria-label="查看定格画面"></div></div>
+<p><a href="一屁股坐地.png">坐地透明帧条</a>　<a href="俯身递手.png">递手透明帧条</a></p>
+</main>
+<script>
+const frames={"sit":[["....................................","....................................","....................................","....................................","................#########...........",".............###hhhhhhhhh##.........","............##hhhhhhhhhhhhh#........","............#hhhhhhhhhhhhhhh#.......","...........#hhhhhhhhhhhhhhhh#.......","..........##hhhhhhhhhhhhyyyy#.......","..........#hhhhhhhhhhhyyyyyy#.......","..........#hhhhhhhhhssyyyyyy#.......","..........#hhhhhhhsssyyywwwy#.......","..........#hhhhhsssyyyyyww#y#.......","..........##hhhssyyyyyyyww#y#.......","...........##hssyyyyyryywwwy###.....","..........#####yyyyyyryyyy#ooo#.....",".........#aaa##yyyyyyyyyyy####......","........#aa#aa##yyyyyyyyyyy#........","........#aa#aa#############.........","........######bbb#bb#bbbbh#.........","........#aa#a#bbb#bb#bbbbh#.........",".........#a#a#bbb#bb#bbbbh#.........","..........####bbb#yy#bbbbb#.........","..............############..........","..............#####..#####..........","..............#bbb#..#bbb#..........","....................................","....................................","....................................","....................................","...................................."],["....................................","....................................","....................................","....................................","....................................","....................................","................#########...........",".............###hhhhhhhhh##.........","............##hhhhhhhhhhhhh#........","............#hhhhhhhhhhhhhhh#.......","...........#hhhhhhhhhhhhhhhh#.......","..........##hhhhhhhhhhhhyyyy#.......","..........#hhhhhhhhhhhyyyyyy#.......","..........#hhhhhhhhhssyyyyyy#.......","..........#hhhhhhhsssyyywwwy#.......","..........#hhhhhsssyyyyyww#y#.......","..........##hhhssyyyyyyyww#y#.......","...........##hssyyyyyryywwwy###.....","..........#####yyyyyyryyyy#ooo#.....",".........#aaa##yyyyyyyyyyy####......","........#aa#aa##yyyyyyyyyyy#........","........#aa#aa#############.........","........######bbb#bb#bbbbh#.........","........#aa#a#bbb#bb#bbbbh#.##......",".........#a#a#bbb#bb#bbbbh###b#.....","..........####bbb#yy#bbbbbbbbb#.....","..............#################.....","....................................","....................................","....................................","....................................","...................................."]],"offer":[["","","","","...............#########",".............##hhhhhhhhh###","............#hhhhhhhhhhhhh##","...........#hhhhhhhhhhhhhhh#","...........#hhhhhhhhhhhhhhhh#","...........#yyyyhhhhhhhhhhhh##","...........#yyyyyyhhhhhhhhhhh#","...........#yyyyyysshhhhhhhhh#","...........#ywwwyyyssshhhhhhh#","...........#y#wwyyyyyssshhhhh#","...........#y#wwyyyyyyysshhh##",".........###ywwwyyryyyyyssh##",".........#ooo#yyyyryyyyyy#####","..........####yyyyyyyyyyy##aaa#","............#yyyyyyyyyyy##aa#aa#",".............#############aa#aa#",".............#hbbbb#bb#bbb######",".............#hbbbb#bb#bbb#a#aa#",".............#hbbbb#bb#bbb#a#a#",".............#bbbbb#yy#bbb####","..............############","..............#####..#####","..............#bbb#..#bbb#","","","","",""],["","","","","","..............#########","............##hhhhhhhhh###","...........#hhhhhhhhhhhhh##","..........#hhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhh#","..........#yyyyhhhhhhhhhhhh##","..........#yyyyyyhhhhhhhhhhh#","..........#yyyyyysshhhhhhhhh#","..........#ywwwyyyssshhhhhhh#","..........#y#wwyyyyyssshhhhh#","..........#y#wwyyyyyyysshhh##","........###ywwwyyryyyyyssh##","........#ooo#yyyyryyyyyy#####a#",".........####yyyyyyyyyyy#.aa#aa#","...........#yyyy######y##.aa#aa#","............#####bbbb####b######","............##bbbbbb##b#bb#a#aa#","............#yybb####bb#bb#a#a#","............#######bbbb#bb####","..............############","..............#####..#####","..............#bbb#..#bbb#","","","","",""],["","","","","","..............#########","............##hhhhhhhhh###","...........#hhhhhhhhhhhhh##","..........#hhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhh#","..........#yyyyhhhhhhhhhhhh##","..........#yyyyyyhhhhhhhhhhh#","..........#yyyyyysshhhhhhhhh#","..........#ywwwyyyssshhhhhhh#","..........#y#wwyyyyyssshhhhh#","..........#y#wwyyyyyyysshhh##","........###ywwwyyryyyyyssh##","........#ooo#yyyyryyyyyy#####a#",".........####yyyyyyyyyyy#.aa#aa#","...........#y########yy##.aa#aa#","...........###bbbbbb#####b######",".........###bbbb#####bb#bb#a#aa#","........#yybbb###b#bbbb#bb#a#a#","........#######bbb#bbbb#bb####","..............############","..............#####..#####","..............#bbb#..#bbb#","","","","",""]]};
+const palette={"#": "#18181b", "h": "#dedde1", "s": "#a6a5ae", "y": "#ffe078", "w": "#ffffff", "r": "#f04438", "o": "#f4a33e", "a": "#de813b", "b": "#39393f"};
+const get=id=>document.getElementById(id);
+const ctx=get('stage').getContext('2d',{alpha:false});
+const scale=8;
+const originY=10;
+const actions={
+ sit:{label:'一屁股坐地',poses:['站立','坐实'],beat:[380]},
+ offer:{label:'俯身递手',poses:['站立','俯身','递出手'],beat:[380,180]},
+ scene:{label:'同框看效果',poses:['两人站立','左边坐地','右边俯身','右边递手'],beat:[380,450,180]},
+};
+let active='scene', pose=0, timer=null;
+
+function shadow(center, width) {
+ ctx.fillStyle='#e4dfd5';
+ ctx.fillRect((center-width/2+1)*scale,26*scale+originY,(width-2)*scale,scale);
+ ctx.fillStyle='#dad4c8';
+ ctx.fillRect((center-width/2)*scale,27*scale+originY,width*scale,scale);
+ ctx.fillStyle='#e4dfd5';
+ ctx.fillRect((center-width/2+2)*scale,28*scale+originY,(width-4)*scale,scale);
+}
+function sprite(rows,x) {
+ for (const [y,row] of rows.entries()) {
+  for (const [col,code] of Array.from(row).entries()) {
+   if (code==='.') continue;
+   ctx.fillStyle=palette[code];
+   ctx.fillRect((x+col)*scale,y*scale+originY,scale,scale);
+  }
+ }
+}
+function draw() {
+ ctx.fillStyle='#fbfaf7';
+ ctx.fillRect(0,0,ctx.canvas.width,ctx.canvas.height);
+ if(active==='scene') {
+  shadow(30,18);
+  shadow(53,16);
+  sprite(frames.sit[Math.min(1,pose)],9);
+  sprite(frames.offer[Math.max(0,pose-1)],33);
+ } else {
+  shadow(38,active==='sit'?18:16);
+  sprite(frames[active][pose],18);
+ }
+ get('stage').dataset.pose=String(pose);
+ get('label').textContent=actions[active].poses[pose];
+ [...get('poses').children].forEach((b,i)=>b.setAttribute('aria-pressed',i===pose));
+}
+function freeze(){
+ clearTimeout(timer);
+ timer=null;
+ get('play').textContent=pose===actions[active].poses.length-1?'重播动作':'播放动作';
+}
+function select(id) {
+ active=id;
+ pose=0;
+ freeze();
+ [...get('actions').children].forEach(b=>b.setAttribute('aria-pressed',b.dataset.action===id));
+ get('poses').replaceChildren();
+ actions[id].poses.forEach((label,i)=>{
+  const b=document.createElement('button');
+  b.textContent=label;
+  b.onclick=()=>{pose=i;freeze();draw();};
+  get('poses').append(b);
+ });
+ draw();
+}
+function playFrom(i) {
+ pose=i;
+ draw();
+ const delay=actions[active].beat[i];
+ if(delay===undefined){freeze();return;}
+ timer=setTimeout(()=>playFrom(i+1),delay);
+}
+for(const [id,action] of Object.entries(actions)){
+ const b=document.createElement('button');
+ b.dataset.action=id;
+ b.textContent=action.label;
+ b.onclick=()=>select(id);
+ get('actions').append(b);
+}
+get('play').onclick=()=>{
+ if(timer!==null){freeze();return;}
+ get('play').textContent='暂停';
+ playFrom(pose===actions[active].poses.length-1?0:pose);
+};
+select('scene');
+pose=3;
+draw();
+freeze();
+</script>
+</body>
+</html>

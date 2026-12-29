@@ -1,0 +1,117 @@
+[
+ {
+  "endTime": 0.37,
+  "word": "大",
+  "startTime": 0.21
+ },
+ {
+  "word": "家",
+  "startTime": 0.37,
+  "endTime": 0.49
+ },
+ {
+  "word": "还",
+  "startTime": 0.49,
+  "endTime": 0.65
+ },
+ {
+  "word": "可",
+  "startTime": 0.65,
+  "endTime": 0.73
+ },
+ {
+  "startTime": 0.73,
+  "endTime": 0.85,
+  "word": "以"
+ },
+ {
+  "word": "自",
+  "startTime": 0.85,
+  "endTime": 1.05
+ },
+ {
+  "word": "在",
+  "startTime": 1.05,
+  "endTime": 1.21
+ },
+ {
+  "word": "讨",
+  "startTime": 1.21,
+  "endTime": 1.37
+ },
+ {
+  "word": "论",
+  "startTime": 1.37,
+  "endTime": 1.53
+ },
+ {
+  "word": "a",
+  "startTime": 1.69,
+  "endTime": 1.73
+ },
+ {
+  "word": "i",
+  "startTime": 1.73,
+  "endTime": 2.01
+ },
+ {
+  "word": "的",
+  "startTime": 2.05,
+  "endTime": 2.21
+ },
+ {
+  "startTime": 2.21,
+  "endTime": 2.37,
+  "word": "时"
+ },
+ {
+  "word": "间",
+  "startTime": 2.37,
+  "endTime": 2.53
+ },
+ {
+  "word": "，",
+  "startTime": 2.53,
+  "endTime": 2.53
+ },
+ {
+  "word": "已",
+  "startTime": 2.77,
+  "endTime": 2.93
+ },
+ {
+  "word": "经",
+  "startTime": 2.93,
+  "endTime": 3.01
+ },
+ {
+  "startTime": 3.01,
+  "endTime": 3.17,
+  "word": "越"
+ },
+ {
+  "word": "来",
+  "startTime": 3.17,
+  "endTime": 3.29
+ },
+ {
+  "startTime": 3.29,
+  "endTime": 3.37,
+  "word": "越"
+ },
+ {
+  "word": "少",
+  "startTime": 3.37,
+  "endTime": 3.61
+ },
+ {
+  "word": "了",
+  "startTime": 3.61,
+  "endTime": 3.81
+ },
+ {
+  "word": "。",
+  "startTime": 3.81,
+  "endTime": 3.81
+ }
+]

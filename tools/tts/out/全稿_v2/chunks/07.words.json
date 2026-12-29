@@ -1,0 +1,117 @@
+[
+ {
+  "word": "那",
+  "startTime": 0.24,
+  "endTime": 0.44
+ },
+ {
+  "endTime": 0.6,
+  "word": "天",
+  "startTime": 0.44
+ },
+ {
+  "startTime": 0.6,
+  "endTime": 0.8,
+  "word": "晚"
+ },
+ {
+  "word": "上",
+  "startTime": 0.8,
+  "endTime": 0.96
+ },
+ {
+  "word": "，",
+  "startTime": 0.96,
+  "endTime": 0.96
+ },
+ {
+  "word": "你",
+  "startTime": 1.04,
+  "endTime": 1.28
+ },
+ {
+  "word": "又",
+  "startTime": 1.28,
+  "endTime": 1.48
+ },
+ {
+  "word": "把",
+  "startTime": 1.48,
+  "endTime": 1.64
+ },
+ {
+  "word": "各",
+  "startTime": 1.64,
+  "endTime": 1.8
+ },
+ {
+  "word": "种",
+  "startTime": 1.8,
+  "endTime": 1.92
+ },
+ {
+  "word": "工",
+  "startTime": 1.92,
+  "endTime": 2.08
+ },
+ {
+  "word": "具",
+  "startTime": 2.08,
+  "endTime": 2.24
+ },
+ {
+  "word": "和",
+  "startTime": 2.28,
+  "endTime": 2.4
+ },
+ {
+  "word": "方",
+  "startTime": 2.4,
+  "endTime": 2.56
+ },
+ {
+  "word": "案",
+  "startTime": 2.56,
+  "endTime": 2.72
+ },
+ {
+  "word": "比",
+  "startTime": 2.88,
+  "endTime": 2.96
+ },
+ {
+  "word": "了",
+  "startTime": 3.08,
+  "endTime": 3.2
+ },
+ {
+  "endTime": 3.32,
+  "word": "一",
+  "startTime": 3.2
+ },
+ {
+  "endTime": 3.4,
+  "word": "遍",
+  "startTime": 3.32
+ },
+ {
+  "word": "又",
+  "startTime": 3.48,
+  "endTime": 3.68
+ },
+ {
+  "word": "一",
+  "startTime": 3.68,
+  "endTime": 3.8
+ },
+ {
+  "word": "遍",
+  "startTime": 3.8,
+  "endTime": 3.88
+ },
+ {
+  "word": "，",
+  "startTime": 3.88,
+  "endTime": 3.88
+ }
+]

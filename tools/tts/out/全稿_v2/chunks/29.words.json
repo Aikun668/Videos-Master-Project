@@ -1,0 +1,87 @@
+[
+ {
+  "startTime": 0.16,
+  "endTime": 0.32,
+  "word": "不"
+ },
+ {
+  "word": "是",
+  "startTime": 0.32,
+  "endTime": 0.44
+ },
+ {
+  "startTime": 0.52,
+  "endTime": 0.6,
+  "word": "它"
+ },
+ {
+  "word": "变",
+  "startTime": 0.68,
+  "endTime": 0.92
+ },
+ {
+  "word": "差",
+  "startTime": 0.92,
+  "endTime": 1.2
+ },
+ {
+  "word": "了",
+  "startTime": 1.2,
+  "endTime": 1.48
+ },
+ {
+  "startTime": 1.48,
+  "endTime": 1.48,
+  "word": "，"
+ },
+ {
+  "word": "是",
+  "startTime": 1.48,
+  "endTime": 1.68
+ },
+ {
+  "word": "你",
+  "startTime": 1.68,
+  "endTime": 1.8
+ },
+ {
+  "word": "的",
+  "startTime": 1.8,
+  "endTime": 1.92
+ },
+ {
+  "word": "标",
+  "startTime": 2,
+  "endTime": 2.08
+ },
+ {
+  "endTime": 2.32,
+  "word": "杆",
+  "startTime": 2.24
+ },
+ {
+  "endTime": 2.64,
+  "word": "被",
+  "startTime": 2.44
+ },
+ {
+  "endTime": 2.84,
+  "word": "抬",
+  "startTime": 2.64
+ },
+ {
+  "word": "高",
+  "startTime": 2.88,
+  "endTime": 3.08
+ },
+ {
+  "word": "了",
+  "startTime": 3.08,
+  "endTime": 3.2
+ },
+ {
+  "startTime": 3.2,
+  "endTime": 3.2,
+  "word": "。"
+ }
+]

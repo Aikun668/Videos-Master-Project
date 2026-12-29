@@ -1,0 +1,162 @@
+[
+ {
+  "word": "标",
+  "startTime": 0.16,
+  "endTime": 0.24
+ },
+ {
+  "word": "杆",
+  "startTime": 0.44,
+  "endTime": 0.52
+ },
+ {
+  "startTime": 0.68,
+  "endTime": 0.84,
+  "word": "太"
+ },
+ {
+  "startTime": 0.84,
+  "endTime": 1.04,
+  "word": "低"
+ },
+ {
+  "word": "，",
+  "startTime": 1.04,
+  "endTime": 1.04
+ },
+ {
+  "word": "做",
+  "startTime": 1.28,
+  "endTime": 1.48
+ },
+ {
+  "startTime": 1.48,
+  "endTime": 1.6,
+  "word": "一"
+ },
+ {
+  "word": "点",
+  "startTime": 1.6,
+  "endTime": 1.76
+ },
+ {
+  "word": "点",
+  "startTime": 1.8,
+  "endTime": 1.92
+ },
+ {
+  "startTime": 1.92,
+  "endTime": 2.08,
+  "word": "就"
+ },
+ {
+  "word": "容",
+  "startTime": 2.08,
+  "endTime": 2.2
+ },
+ {
+  "startTime": 2.2,
+  "endTime": 2.32,
+  "word": "易"
+ },
+ {
+  "word": "自",
+  "startTime": 2.32,
+  "endTime": 2.56
+ },
+ {
+  "startTime": 2.56,
+  "endTime": 2.72,
+  "word": "我"
+ },
+ {
+  "word": "感",
+  "startTime": 2.72,
+  "endTime": 2.88
+ },
+ {
+  "word": "动",
+  "startTime": 2.88,
+  "endTime": 3
+ },
+ {
+  "word": "；",
+  "startTime": 3,
+  "endTime": 3
+ },
+ {
+  "word": "标",
+  "startTime": 3.3600416,
+  "endTime": 3.4400418
+ },
+ {
+  "word": "杆",
+  "startTime": 3.6800418,
+  "endTime": 3.7600417
+ },
+ {
+  "word": "够",
+  "startTime": 3.9200416,
+  "endTime": 4.120042
+ },
+ {
+  "word": "高",
+  "startTime": 4.120042,
+  "endTime": 4.3200417
+ },
+ {
+  "endTime": 4.3200417,
+  "word": "，",
+  "startTime": 4.3200417
+ },
+ {
+  "word": "你",
+  "startTime": 4.4800415,
+  "endTime": 4.680042
+ },
+ {
+  "word": "才",
+  "startTime": 4.680042,
+  "endTime": 4.8400416
+ },
+ {
+  "endTime": 4.9600415,
+  "word": "知",
+  "startTime": 4.8400416
+ },
+ {
+  "word": "道",
+  "startTime": 4.9600415,
+  "endTime": 5.040042
+ },
+ {
+  "startTime": 5.040042,
+  "endTime": 5.160042,
+  "word": "自"
+ },
+ {
+  "word": "己",
+  "startTime": 5.160042,
+  "endTime": 5.2800417
+ },
+ {
+  "startTime": 5.3200417,
+  "endTime": 5.5200415,
+  "word": "差"
+ },
+ {
+  "word": "在",
+  "startTime": 5.6000414,
+  "endTime": 5.7600417
+ },
+ {
+  "word": "哪",
+  "startTime": 5.7600417,
+  "endTime": 5.920042
+ },
+ {
+  "endTime": 5.920042,
+  "word": "。",
+  "startTime": 5.920042
+ }
+]

@@ -1,0 +1,48 @@
+{
+  "id": "pixel-baby",
+  "name": "襁褓里的娃（棕发、粉脸蛋、白襁褓）",
+  "category": "摆件道具",
+  "grid": [
+    10,
+    9
+  ],
+  "palette": {
+    "#": {
+      "hex": "#18181b",
+      "role": ""
+    },
+    "b": {
+      "hex": "#c4ab68",
+      "role": ""
+    },
+    "h": {
+      "hex": "#eee8f6",
+      "role": ""
+    },
+    "s": {
+      "hex": "#5a423a",
+      "role": ""
+    },
+    "e": {
+      "hex": "#ffacc8",
+      "role": ""
+    },
+    "w": {
+      "hex": "#f08c96",
+      "role": ""
+    }
+  },
+  "rows": [
+    "..######..",
+    ".#ssssss#.",
+    "#bbbbbbbb#",
+    "#b#bbbb#b#",
+    "#bbbwwbbb#",
+    "#hhhhhhhh#",
+    "#hehhhheh#",
+    "#hhheehhh#",
+    ".########."
+  ],
+  "用途": "AI 调侃里「生了娃」时从床上弹出的娃。原片用 pop_scale 弹出，最大约 1.25 倍",
+  "来源": "和懂AI女生恋爱 · props3.BABY + group3.BABY_PAL"
+}

@@ -1,0 +1,962 @@
+{
+  "timeline_sha256": "9bf584a12665a329614afaf383a242c2d30684f58d899e991241147230a8bb60",
+  "timeline_sha256_after": "9bf584a12665a329614afaf383a242c2d30684f58d899e991241147230a8bb60",
+  "font": "C:\\Windows\\Fonts\\NotoSansSC-VF.ttf (Medium)",
+  "duration_planned": 161.4,
+  "fps": 30,
+  "nframes_full": 4842,
+  "rendered": [
+    "D:\\My_Grand_Projects2026\\Videos-Master-Project\\沉思录\\视频\\输出\\沉思录_无字幕版.mp4",
+    "D:\\My_Grand_Projects2026\\Videos-Master-Project\\沉思录\\视频\\输出\\沉思录_字幕版.mp4"
+  ],
+  "range": [
+    0.0,
+    161.4
+  ],
+  "frames": 4842,
+  "elapsed_sec": 353.873,
+  "sec_per_frame": 0.0731,
+  "mean_adj_diff": 1.418484002108089,
+  "clamped_shots": [
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "09",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16a",
+    "16b"
+  ],
+  "clamp_notes": [
+    {
+      "id": "01",
+      "at": "start",
+      "z": 1.0,
+      "authored_focus": [
+        620,
+        1000
+      ],
+      "clamped_focus": [
+        540.0,
+        960.0
+      ],
+      "crop": [
+        1080.0,
+        1920.0
+      ]
+    },
+    {
+      "id": "01",
+      "at": "end",
+      "z": 1.1,
+      "authored_focus": [
+        540,
+        1120
+      ],
+      "clamped_focus": [
+        540.0,
+        1047.27
+      ],
+      "crop": [
+        981.82,
+        1745.45
+      ]
+    },
+    {
+      "id": "02",
+      "at": "start",
+      "z": 1.0,
+      "authored_focus": [
+        560,
+        900
+      ],
+      "clamped_focus": [
+        540.0,
+        960.0
+      ],
+      "crop": [
+        1080.0,
+        1920.0
+      ]
+    },
+    {
+      "id": "02",
+      "at": "end",
+      "z": 1.12,
+      "authored_focus": [
+        680,
+        1100
+      ],
+      "clamped_focus": [
+        597.86,
+        1062.86
+      ],
+      "crop": [
+        964.29,
+        1714.29
+      ]
+    },
+    {
+      "id": "03",
+      "at": "start",
+      "z": 1.0,
+      "authored_focus": [
+        540,
+        1100
+      ],
+      "clamped_focus": [
+        540.0,
+        960.0
+      ],
+      "crop": [
+        1080.0,
+        1920.0
+      ]
+    },
+    {
+      "id": "03",
+      "at": "end",
+      "z": 1.1,
+      "authored_focus": [
+        430,
+        1340
+      ],
+      "clamped_focus": [
+        490.91,
+        1047.27
+      ],
+      "crop": [
+        981.82,
+        1745.45
+      ]
+    },
+    {
+      "id": "04",
+      "at": "start",
+      "z": 1.0,
+      "authored_focus": [
+        540,
+        760
+      ],
+      "clamped_focus": [
+        540.0,
+        960.0
+      ],
+      "crop": [
+        1080.0,
+        1920.0
+      ]
+    },
+    {
+      "id": "04",
+      "at": "end",
+      "z": 1.08,
+      "authored_focus": [
+        600,
+        950
+      ],
+      "clamped_focus": [
+        580.0,
+        950.0
+      ],
+      "crop": [
+        1000.0,
+        1777.78
+      ]
+    },
+    {
+      "id": "05",
+      "at": "start",
+      "z": 1.0,
+      "authored_focus": [
+        600,
+        1050
+      ],
+      "clamped_focus": [
+        540.0,
+        960.0
+      ],
+      "crop": [
+        1080.0,
+        1920.0
+      ]
+    },
+    {
+      "id": "05",
+      "at": "end",
+      "z": 1.1,
+      "authored_focus": [
+        560,
+        1130
+      ],
+      "clamped_focus": [
+        560.0,
+        1047.27
+      ],
+      "crop": [
+        981.82,
+        1745.45
+      ]
+    },
+    {
+      "id": "06",
+      "at": "start",
+      "z": 1.0,
+      "authored_focus": [
+        600,
+        1000
+      ],
+      "clamped_focus": [
+        540.0,
+        960.0
+      ],
+      "crop": [
+        1080.0,
+        1920.0
+      ]
+    },
+    {
+      "id": "07",
+      "at": "start",
+      "z": 1.1,
+      "authored_focus": [
+        400,
+        1300
+      ],
+      "clamped_focus": [
+        490.91,
+        1047.27
+      ],
+      "crop": [
+        981.82,
+        1745.45
+      ]
+    },
+    {
+      "id": "07",
+      "at": "end",
+      "z": 1.1,
+      "authored_focus": [
+        700,
+        1300
+      ],
+      "clamped_focus": [
+        589.09,
+        1047.27
+      ],
+      "crop": [
+        981.82,
+        1745.45
+      ]
+    },
+    {
+      "id": "08",
+      "at": "start",
+      "z": 1.1,
+      "authored_focus": [
+        470,
+        1450
+      ],
+      "clamped_focus": [
+        490.91,
+        1047.27
+      ],
+      "crop": [
+        981.82,
+        1745.45
+      ]
+    },
+    {
+      "id": "09",
+      "at": "start",
+      "z": 1.0,
+      "authored_focus": [
+        540,
+        700
+      ],
+      "clamped_focus": [
+        540.0,
+        960.0
+      ],
+      "crop": [
+        1080.0,
+        1920.0
+      ]
+    },
+    {
+      "id": "09",
+      "at": "end",
+      "z": 1.1,
+      "authored_focus": [
+        540,
+        1250
+      ],
+      "clamped_focus": [
+        540.0,
+        1047.27
+      ],
+      "crop": [
+        981.82,
+        1745.45
+      ]
+    },
+    {
+      "id": "10",
+      "at": "start",
+      "z": 1.0,
+      "authored_focus": [
+        540,
+        1000
+      ],
+      "clamped_focus": [
+        540.0,
+        960.0
+      ],
+      "crop": [
+        1080.0,
+        1920.0
+      ]
+    },
+    {
+      "id": "10",
+      "at": "end",
+      "z": 1.12,
+      "authored_focus": [
+        540,
+        1120
+      ],
+      "clamped_focus": [
+        540.0,
+        1062.86
+      ],
+      "crop": [
+        964.29,
+        1714.29
+      ]
+    },
+    {
+      "id": "11",
+      "at": "start",
+      "z": 1.0,
+      "authored_focus": [
+        540,
+        1000
+      ],
+      "clamped_focus": [
+        540.0,
+        960.0
+      ],
+      "crop": [
+        1080.0,
+        1920.0
+      ]
+    },
+    {
+      "id": "11",
+      "at": "end",
+      "z": 1.08,
+      "authored_focus": [
+        540,
+        1300
+      ],
+      "clamped_focus": [
+        540.0,
+        1031.11
+      ],
+      "crop": [
+        1000.0,
+        1777.78
+      ]
+    },
+    {
+      "id": "12",
+      "at": "start",
+      "z": 1.0,
+      "authored_focus": [
+        540,
+        980
+      ],
+      "clamped_focus": [
+        540.0,
+        960.0
+      ],
+      "crop": [
+        1080.0,
+        1920.0
+      ]
+    },
+    {
+      "id": "12",
+      "at": "end",
+      "z": 1.12,
+      "authored_focus": [
+        610,
+        985
+      ],
+      "clamped_focus": [
+        597.86,
+        985.0
+      ],
+      "crop": [
+        964.29,
+        1714.29
+      ]
+    },
+    {
+      "id": "13",
+      "at": "start",
+      "z": 1.0,
+      "authored_focus": [
+        540,
+        900
+      ],
+      "clamped_focus": [
+        540.0,
+        960.0
+      ],
+      "crop": [
+        1080.0,
+        1920.0
+      ]
+    },
+    {
+      "id": "14",
+      "at": "start",
+      "z": 1.0,
+      "authored_focus": [
+        540,
+        1100
+      ],
+      "clamped_focus": [
+        540.0,
+        960.0
+      ],
+      "crop": [
+        1080.0,
+        1920.0
+      ]
+    },
+    {
+      "id": "14",
+      "at": "end",
+      "z": 1.06,
+      "authored_focus": [
+        540,
+        1380
+      ],
+      "clamped_focus": [
+        540.0,
+        1014.34
+      ],
+      "crop": [
+        1018.87,
+        1811.32
+      ]
+    },
+    {
+      "id": "15",
+      "at": "start",
+      "z": 1.0,
+      "authored_focus": [
+        600,
+        1300
+      ],
+      "clamped_focus": [
+        540.0,
+        960.0
+      ],
+      "crop": [
+        1080.0,
+        1920.0
+      ]
+    },
+    {
+      "id": "15",
+      "at": "end",
+      "z": 1.08,
+      "authored_focus": [
+        540,
+        1380
+      ],
+      "clamped_focus": [
+        540.0,
+        1031.11
+      ],
+      "crop": [
+        1000.0,
+        1777.78
+      ]
+    },
+    {
+      "id": "16a",
+      "at": "start",
+      "z": 1.0,
+      "authored_focus": [
+        540,
+        1050
+      ],
+      "clamped_focus": [
+        540.0,
+        960.0
+      ],
+      "crop": [
+        1080.0,
+        1920.0
+      ]
+    },
+    {
+      "id": "16a",
+      "at": "end",
+      "z": 1.1,
+      "authored_focus": [
+        560,
+        1150
+      ],
+      "clamped_focus": [
+        560.0,
+        1047.27
+      ],
+      "crop": [
+        981.82,
+        1745.45
+      ]
+    },
+    {
+      "id": "16b",
+      "at": "start",
+      "z": 1.0,
+      "authored_focus": [
+        540,
+        1300
+      ],
+      "clamped_focus": [
+        540.0,
+        960.0
+      ],
+      "crop": [
+        1080.0,
+        1920.0
+      ]
+    },
+    {
+      "id": "16b",
+      "at": "end",
+      "z": 1.12,
+      "authored_focus": [
+        520,
+        1560
+      ],
+      "clamped_focus": [
+        520.0,
+        1062.86
+      ],
+      "crop": [
+        964.29,
+        1714.29
+      ]
+    }
+  ],
+  "fade_in_interpretation": "fade_in 视为 [start, start+dur]，保证第 0 帧黑场；未改 timeline.json",
+  "per_shot": {
+    "01": {
+      "start": 0.0,
+      "end": 3.12,
+      "frames": 94,
+      "zoom": [
+        1.0,
+        1.1
+      ],
+      "focus": [
+        [
+          620,
+          1000
+        ],
+        [
+          540,
+          1120
+        ]
+      ],
+      "crop_clamped": true,
+      "mean_adj_diff": 1.414337225236736,
+      "light_type": "lamp",
+      "light_std": 8.63904036978707
+    },
+    "02": {
+      "start": 3.12,
+      "end": 12.96,
+      "frames": 286,
+      "zoom": [
+        1.0,
+        1.12
+      ],
+      "focus": [
+        [
+          560,
+          900
+        ],
+        [
+          680,
+          1100
+        ]
+      ],
+      "crop_clamped": true,
+      "mean_adj_diff": 1.3484649462709357,
+      "light_type": "lamp",
+      "light_std": 4.565823700326314
+    },
+    "03": {
+      "start": 12.96,
+      "end": 19.12,
+      "frames": 187,
+      "zoom": [
+        1.0,
+        1.1
+      ],
+      "focus": [
+        [
+          540,
+          1100
+        ],
+        [
+          430,
+          1340
+        ]
+      ],
+      "crop_clamped": true,
+      "mean_adj_diff": 1.298262585688035,
+      "light_type": "screen",
+      "light_std": 6.747143063284965
+    },
+    "04": {
+      "start": 19.12,
+      "end": 22.0,
+      "frames": 78,
+      "zoom": [
+        1.0,
+        1.08
+      ],
+      "focus": [
+        [
+          540,
+          760
+        ],
+        [
+          600,
+          950
+        ]
+      ],
+      "crop_clamped": true,
+      "mean_adj_diff": 1.50861664053432,
+      "light_type": "lamp",
+      "light_std": 1.1905398221161925
+    },
+    "05": {
+      "start": 22.0,
+      "end": 29.6,
+      "frames": 232,
+      "zoom": [
+        1.0,
+        1.1
+      ],
+      "focus": [
+        [
+          600,
+          1050
+        ],
+        [
+          560,
+          1130
+        ]
+      ],
+      "crop_clamped": true,
+      "mean_adj_diff": 1.3789999865578881,
+      "light_type": "candle",
+      "light_std": 18.649506716420575
+    },
+    "06": {
+      "start": 29.6,
+      "end": 42.32,
+      "frames": 381,
+      "zoom": [
+        1.0,
+        1.1
+      ],
+      "focus": [
+        [
+          600,
+          1000
+        ],
+        [
+          560,
+          900
+        ]
+      ],
+      "crop_clamped": true,
+      "mean_adj_diff": 1.403437483967089,
+      "light_type": "candle",
+      "light_std": 2.818564612611139
+    },
+    "07": {
+      "start": 42.32,
+      "end": 53.68,
+      "frames": 338,
+      "zoom": [
+        1.1,
+        1.1
+      ],
+      "focus": [
+        [
+          400,
+          1300
+        ],
+        [
+          700,
+          1300
+        ]
+      ],
+      "crop_clamped": true,
+      "mean_adj_diff": 1.3246306331345725,
+      "light_type": "candle",
+      "light_std": 1.830981544385117
+    },
+    "08": {
+      "start": 53.68,
+      "end": 63.92,
+      "frames": 313,
+      "zoom": [
+        1.1,
+        1.0
+      ],
+      "focus": [
+        [
+          470,
+          1450
+        ],
+        [
+          540,
+          960
+        ]
+      ],
+      "crop_clamped": true,
+      "mean_adj_diff": 1.2855328059466993,
+      "light_type": "lamp",
+      "light_std": 7.119603974410438
+    },
+    "09": {
+      "start": 63.92,
+      "end": 78.48,
+      "frames": 437,
+      "zoom": [
+        1.0,
+        1.1
+      ],
+      "focus": [
+        [
+          540,
+          700
+        ],
+        [
+          540,
+          1250
+        ]
+      ],
+      "crop_clamped": true,
+      "mean_adj_diff": 1.923092916007477,
+      "light_type": "lamp",
+      "light_std": 6.19993375339361
+    },
+    "10": {
+      "start": 78.48,
+      "end": 88.48,
+      "frames": 300,
+      "zoom": [
+        1.0,
+        1.12
+      ],
+      "focus": [
+        [
+          540,
+          1000
+        ],
+        [
+          540,
+          1120
+        ]
+      ],
+      "crop_clamped": true,
+      "mean_adj_diff": 1.3017515512474278,
+      "light_type": "lamp",
+      "light_std": 1.7111361946616535
+    },
+    "11": {
+      "start": 88.48,
+      "end": 96.0,
+      "frames": 219,
+      "zoom": [
+        1.0,
+        1.08
+      ],
+      "focus": [
+        [
+          540,
+          1000
+        ],
+        [
+          540,
+          1300
+        ]
+      ],
+      "crop_clamped": true,
+      "mean_adj_diff": 1.354951773957335,
+      "light_type": "lamp",
+      "light_std": 1.2214493613612845
+    },
+    "12": {
+      "start": 96.0,
+      "end": 109.28,
+      "frames": 399,
+      "zoom": [
+        1.0,
+        1.12
+      ],
+      "focus": [
+        [
+          540,
+          980
+        ],
+        [
+          610,
+          985
+        ]
+      ],
+      "crop_clamped": true,
+      "mean_adj_diff": 1.2502098111147208,
+      "light_type": "glow",
+      "light_std": 7.717456852126118
+    },
+    "13": {
+      "start": 109.28,
+      "end": 116.96,
+      "frames": 230,
+      "zoom": [
+        1.0,
+        1.08
+      ],
+      "focus": [
+        [
+          540,
+          900
+        ],
+        [
+          540,
+          1000
+        ]
+      ],
+      "crop_clamped": true,
+      "mean_adj_diff": 1.5357085667717836,
+      "light_type": "window",
+      "light_std": 20.38503362637276
+    },
+    "14": {
+      "start": 116.96,
+      "end": 131.04,
+      "frames": 423,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "focus": [
+        [
+          540,
+          1100
+        ],
+        [
+          540,
+          1380
+        ]
+      ],
+      "crop_clamped": true,
+      "mean_adj_diff": 1.3174639982299907,
+      "light_type": "glow",
+      "light_std": 14.030991478083472
+    },
+    "15": {
+      "start": 131.04,
+      "end": 142.4,
+      "frames": 337,
+      "zoom": [
+        1.0,
+        1.08
+      ],
+      "focus": [
+        [
+          600,
+          1300
+        ],
+        [
+          540,
+          1380
+        ]
+      ],
+      "crop_clamped": true,
+      "mean_adj_diff": 1.3167185024338757,
+      "light_type": "glow",
+      "light_std": 7.696526378158134
+    },
+    "16a": {
+      "start": 142.4,
+      "end": 153.68,
+      "frames": 334,
+      "zoom": [
+        1.0,
+        1.1
+      ],
+      "focus": [
+        [
+          540,
+          1050
+        ],
+        [
+          560,
+          1150
+        ]
+      ],
+      "crop_clamped": true,
+      "mean_adj_diff": 1.4993591525475283,
+      "light_type": "glow",
+      "light_std": 18.202568124901504
+    },
+    "16b": {
+      "start": 153.68,
+      "end": 161.4,
+      "frames": 254,
+      "zoom": [
+        1.0,
+        1.12
+      ],
+      "focus": [
+        [
+          540,
+          1300
+        ],
+        [
+          520,
+          1560
+        ]
+      ],
+      "crop_clamped": true,
+      "mean_adj_diff": 1.5866116493106186,
+      "light_type": "glow",
+      "light_std": 11.805644240362689
+    }
+  }
+}

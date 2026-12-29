@@ -1,0 +1,5086 @@
+{
+  "palette": {
+    "#": "#18181b",
+    "h": "#dedde1",
+    "s": "#a6a5ae",
+    "y": "#ffe078",
+    "w": "#ffffff",
+    "r": "#f04438",
+    "o": "#f4a33e",
+    "a": "#de813b",
+    "b": "#39393f",
+    "d": "#9cd4f5"
+  },
+  "items": [
+    {
+      "id": "view-front",
+      "label": "正面",
+      "origin": "B 版转到背面",
+      "status": "已确认",
+      "group": "views",
+      "type": "still",
+      "rows": [
+        "",
+        "",
+        "",
+        "",
+        "...............#########",
+        ".............##hhhhhhhhh###",
+        ".............##hhhhhhhhh###",
+        "...........##hhhhhhhhhhhhhh##",
+        "...........##hhhhhhhhhhhhhh##",
+        "..........##hhhhhhhhyyyyhhhhh#",
+        "..........##hhhhhhhhyyyyhhhhh#",
+        "..........#hhhhssyyyyyyyhhhhh#",
+        "..........#hhsssswwwyyywwwhhh#",
+        "..........#hhssyyww#yyyww#hhh#",
+        "..........###ssyyww#yyyww#y###",
+        "...........##yyyrwwwyyywwwry#",
+        "...........##yyyryy#oooo#yry#",
+        "...........###yyyyy######yy##",
+        "..........#aa#yyyyyyyyyyyy#",
+        ".........#aaa###############",
+        ".........##a####bhhbbbbhhb####",
+        ".........#a##bb#bbhbbbbhbb#bb#",
+        ".........#aa#bb#bbhbbbbhbb#bb#",
+        "..........#a#bb#bbhbhhbhbb#bb#",
+        "...........##yy#bbbbbbbbbb#yy#",
+        "...............#####..#####",
+        "...............#bbb#..#bbb#",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "id": "view-left",
+      "label": "左侧",
+      "origin": "B 版三向行走",
+      "status": "已确认",
+      "group": "views",
+      "type": "still",
+      "rows": [
+        "",
+        "",
+        "",
+        "",
+        "...............#########",
+        ".............##hhhhhhhhh###",
+        "............#hhhhhhhhhhhhh##",
+        "...........#hhhhhhhhhhhhhhh#",
+        "...........#hhhhhhhhhhhhhhhh#",
+        "...........#yyyyhhhhhhhhhhhh##",
+        "...........#yyyyyyhhhhhhhhhhh#",
+        "...........#yyyyyysshhhhhhhhh#",
+        "...........#ywwwyyyssshhhhhhh#",
+        "...........#y#wwyyyyyssshhhhh#",
+        "...........#y#wwyyyyyyysshhh##",
+        ".........###ywwwyyryyyyyssh##",
+        ".........#ooo#yyyyryyyyyy#####",
+        "..........####yyyyyyyyyyy##aaa#",
+        "............#yyyyyyyyyyy##aa#aa#",
+        ".............#############aa#aa#",
+        ".............#hbbbb#bb#bbb######",
+        ".............#hbbbb#bb#bbb#a#aa#",
+        ".............#hbbbb#bb#bbb#a#a#",
+        ".............#bbbbb#yy#bbb####",
+        "..............############",
+        "..............#####..#####",
+        "..............#bbb#..#bbb#",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "id": "view-right",
+      "label": "右侧",
+      "origin": "B 版转到背面",
+      "status": "已确认",
+      "group": "views",
+      "type": "still",
+      "rows": [
+        "",
+        "",
+        "",
+        "",
+        "................#########",
+        ".............###hhhhhhhhh##",
+        "............##hhhhhhhhhhhhh#",
+        "............#hhhhhhhhhhhhhhh#",
+        "...........#hhhhhhhhhhhhhhhh#",
+        "..........##hhhhhhhhhhhhyyyy#",
+        "..........#hhhhhhhhhhhyyyyyy#",
+        "..........#hhhhhhhhhssyyyyyy#",
+        "..........#hhhhhhhsssyyywwwy#",
+        "..........#hhhhhsssyyyyyww#y#",
+        "..........##hhhssyyyyyyyww#y#",
+        "...........##hssyyyyyryywwwy###",
+        "..........#####yyyyyyryyyy#ooo#",
+        ".........#aaa##yyyyyyyyyyy####",
+        "........#aaa#a##yyyyyyyyyyy#",
+        "........##aa#a#############",
+        "........#a####bbb#bb#bbbbh#",
+        "........#aaa##bbb#bb#bbbbh#",
+        ".........#aa##bbb#bb#bbbbh#",
+        "..........####bbb#yy#bbbbb#",
+        "..............############",
+        "..............#####..#####",
+        "..............#bbb#..#bbb#",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "id": "view-back",
+      "label": "背面",
+      "origin": "B 版转到背面",
+      "status": "已确认",
+      "group": "views",
+      "type": "still",
+      "rows": [
+        "",
+        "",
+        "",
+        "",
+        "...............#########",
+        ".............##hhhhhhhhh###",
+        "............##hhhhhhhhhhhhh#",
+        "...........##hhhhhhhhhhhhhh##",
+        "...........##hhhhhhhhhhhhhh##",
+        "..........##hhhhhhhhhhhhhhhhh#",
+        "..........#hhhhhhhhhhhhhhhhhh#",
+        "..........#hhhhhhhhhhhhhhhhhh#",
+        "..........#hhhhhhhhhhhhhhhhhh#",
+        "..........#hhhhhhhhhhhhhhhhhs#",
+        "..........##sshhhhhhhhhhhhhss#",
+        "...........##sshhhhhhhhhssss#",
+        "............#ssssshhhhhsssss#",
+        ".............#sssss####ssss#",
+        ".............##sss#aaaa#s##",
+        ".............#####aaa#aa###",
+        "...........########aa#aa#####",
+        "...........#bb#bb#a#######bb#",
+        "...........#bb#bb#aaa#aa##bb#",
+        "...........#bb#bbb#aa#a#b#bb#",
+        "...........#yy#bbbb####bb#yy#",
+        "..............#####..#####",
+        "..............#bbb#..#bbb#",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "id": "view-left-quarter",
+      "label": "左斜面",
+      "origin": "左右侧候选 · 侧案 B",
+      "status": "候选",
+      "group": "views",
+      "type": "still",
+      "rows": [
+        "",
+        "",
+        "",
+        "",
+        "................#########",
+        ".............###hhhhhhhhh##",
+        "............#hhhhhhhhhhhhh##",
+        "...........#hhhhhhhhhhhhhhh##",
+        "...........#hhhhhhhhhhhhhhhh#",
+        "..........#hhhhyyyyhhhhhhhhh##",
+        "..........#hhhhyyyyhhhhhhhhhh#",
+        "..........#hhhhyyyyyyysshhhhh#",
+        "..........#hwwyyywwwyyyssshhh#",
+        "..........#y#wyyy#wwyyyyysshh#",
+        "..........#y#wyyy#wwyyyyyssh##",
+        "..........#ywwyyywwwyryyyss##",
+        "..........#y#oooo#yyyryyyy##",
+        "..........#y######yyyyyyy###",
+        "...........#yyyyyyyyyyyyy#aa#",
+        "............###############aa#",
+        "............#hbbhhbb#bb#bbb#a#",
+        "............#hbbhbbb#bb#bbb###",
+        "............#hbbbbbb#bb#bbb#a#",
+        "............#bbbbbbb#yy#bbb##",
+        ".............###############",
+        "..............#####..#####",
+        "..............#bbb#..#bbb#",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "id": "view-right-quarter",
+      "label": "右斜面",
+      "origin": "B 版转到背面",
+      "status": "已确认",
+      "group": "views",
+      "type": "still",
+      "rows": [
+        "",
+        "",
+        "",
+        "",
+        "...............#########",
+        ".............##hhhhhhhhh###",
+        "............##hhhhhhhhhhhhh#",
+        "...........##hhhhhhhhhhhhhhh#",
+        "...........#hhhhhhhhhhhhhhhh#",
+        "..........##hhhhhhhhhyyyyhhhh#",
+        "..........#hhhhhhhhhhyyyyhhhh#",
+        "..........#hhhhhssyyyyyyyhhhh#",
+        "..........#hhhsssyyywwwyyywwh#",
+        "..........#hhssyyyyyww#yyyw#y#",
+        "..........##hssyyyyyww#yyyw#y#",
+        "...........##ssyyyrywwwyyywwy#",
+        "............##yyyyryyy#oooo#y#",
+        "..........#####yyyyyyy######y#",
+        ".........#aaaa#yyyyyyyyyyyyy#",
+        "........#aaa################",
+        "........##aa#bbb#bb#bbhhbbh#",
+        "........#a###bbb#bb#bbbhbbh#",
+        "........#aaa#bbb#bb#bbbbbbh#",
+        ".........#aa#bbb#yy#bbbbbbb#",
+        "..........#################",
+        "..............#####..#####",
+        "..............#bbb#..#bbb#",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "id": "view-rear-quarter",
+      "label": "右斜背",
+      "origin": "B 版转到背面",
+      "status": "已确认",
+      "group": "views",
+      "type": "still",
+      "rows": [
+        "",
+        "",
+        "",
+        "",
+        "...............#########",
+        ".............###hhhhhhhhh##",
+        "............##hhhhhhhhhhhhh#",
+        "............#hhhhhhhhhhhhhhh#",
+        "...........#hhhhhhhhhhhhhhhh#",
+        "..........##hhhhhhhhhhhhhhhh#",
+        "..........#hhhhhhhhhhhhhhhhhh#",
+        "..........#hhhhhhhhhhhhhhhhhs#",
+        "..........#hhhhhhhhhhhhhhhssy#",
+        "..........#hhhhhhhhhhhhhhssyy#",
+        "..........##shhhhhhhhhhsssyyy#",
+        "...........##sshhhhhhssssyyyy#",
+        "............##ssssssssssyyyy#",
+        ".............##ssssssssyyyy#",
+        ".............###ssssss#yyy#",
+        "............#aaa#aa########",
+        "............##aa#aa###bb####",
+        "............#a########bb#bb#",
+        "............#aaa#aa###bb#bb#",
+        "............##aa#a#b##yy#bb#",
+        ".............#######b####b#",
+        "..............#####..#####",
+        "..............#bbb#..#bbb#",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "id": "base-idle",
+      "label": "待机",
+      "origin": "A 版修订动作库 · behaviors.js",
+      "status": "已确认",
+      "group": "base",
+      "type": "base",
+      "action": "idle",
+      "duration": 3200,
+      "poster": 0
+    },
+    {
+      "id": "base-talk",
+      "label": "说话",
+      "origin": "A 版修订动作库 · behaviors.js",
+      "status": "已确认",
+      "group": "base",
+      "type": "base",
+      "action": "talk",
+      "duration": 1200,
+      "poster": 180
+    },
+    {
+      "id": "base-blink",
+      "label": "眨眼",
+      "origin": "A 版修订动作库 · behaviors.js",
+      "status": "已确认",
+      "group": "base",
+      "type": "base",
+      "action": "blink",
+      "duration": 2400,
+      "poster": 900
+    },
+    {
+      "id": "base-nod",
+      "label": "点头",
+      "origin": "A 版修订动作库 · behaviors.js",
+      "status": "已确认",
+      "group": "base",
+      "type": "base",
+      "action": "nod",
+      "duration": 1400,
+      "poster": 350
+    },
+    {
+      "id": "base-shake",
+      "label": "摇头",
+      "origin": "A 版修订动作库 · behaviors.js",
+      "status": "已确认",
+      "group": "base",
+      "type": "base",
+      "action": "shake",
+      "duration": 1600,
+      "poster": 300
+    },
+    {
+      "id": "base-gesture",
+      "label": "单手解释",
+      "origin": "A 版修订动作库 · behaviors.js",
+      "status": "已确认",
+      "group": "base",
+      "type": "base",
+      "action": "gesture",
+      "duration": 2000,
+      "poster": 450
+    },
+    {
+      "id": "base-point",
+      "label": "指向",
+      "origin": "A 版修订动作库 · behaviors.js",
+      "status": "已确认",
+      "group": "base",
+      "type": "base",
+      "action": "point",
+      "duration": 2000,
+      "poster": 400
+    },
+    {
+      "id": "base-walk",
+      "label": "走路（正面踏步）",
+      "origin": "A 版修订动作库 · behaviors.js",
+      "status": "已确认",
+      "group": "base",
+      "type": "base",
+      "action": "walk",
+      "duration": 800,
+      "poster": 250
+    },
+    {
+      "id": "base-think",
+      "label": "思考",
+      "origin": "A 版修订动作库 · behaviors.js",
+      "status": "已确认",
+      "group": "base",
+      "type": "base",
+      "action": "think",
+      "duration": 2800,
+      "poster": 500
+    },
+    {
+      "id": "base-surprise",
+      "label": "惊讶",
+      "origin": "A 版修订动作库 · behaviors.js",
+      "status": "已确认",
+      "group": "base",
+      "type": "base",
+      "action": "surprise",
+      "duration": 1800,
+      "poster": 300
+    },
+    {
+      "id": "walk-left",
+      "label": "向左走",
+      "group": "travel",
+      "origin": "B 版三向行走",
+      "status": "已确认",
+      "type": "walk",
+      "direction": "left",
+      "rows": [
+        "",
+        "",
+        "",
+        "",
+        "...............#########",
+        ".............##hhhhhhhhh###",
+        "............#hhhhhhhhhhhhh##",
+        "...........#hhhhhhhhhhhhhhh#",
+        "...........#hhhhhhhhhhhhhhhh#",
+        "...........#yyyyhhhhhhhhhhhh##",
+        "...........#yyyyyyhhhhhhhhhhh#",
+        "...........#yyyyyysshhhhhhhhh#",
+        "...........#ywwwyyyssshhhhhhh#",
+        "...........#y#wwyyyyyssshhhhh#",
+        "...........#y#wwyyyyyyysshhh##",
+        ".........###ywwwyyryyyyyssh##",
+        ".........#ooo#yyyyryyyyyy#####",
+        "..........####yyyyyyyyyyy##aaa#",
+        "............#yyyyyyyyyyy##aa#aa#",
+        ".............#############aa#aa#",
+        ".............#hbbbb#bb#bbb######",
+        ".............#hbbbb#bb#bbb#a#aa#",
+        ".............#hbbbb#bb#bbb#a#a#",
+        ".............#bbbbb#yy#bbb####",
+        "..............############",
+        "..............#####..#####",
+        "..............#bbb#..#bbb#",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "frames": [
+        {
+          "rows": [
+            "",
+            "",
+            "",
+            "",
+            "...............#########",
+            ".............##hhhhhhhhh###",
+            "............#hhhhhhhhhhhhh##",
+            "...........#hhhhhhhhhhhhhhh#",
+            "...........#hhhhhhhhhhhhhhhh#",
+            "...........#yyyyhhhhhhhhhhhh##",
+            "...........#yyyyyyhhhhhhhhhhh#",
+            "...........#yyyyyysshhhhhhhhh#",
+            "...........#ywwwyyyssshhhhhhh#",
+            "...........#y#wwyyyyyssshhhhh#",
+            "...........#y#wwyyyyyyysshhh##",
+            ".........###ywwwyyryyyyyssh##",
+            ".........#ooo#yyyyryyyyyy#####",
+            "..........####yyyyyyyyyyy##aaa#",
+            "............#yyyyyyyyyyy##aa#aa#",
+            ".............#############aa#aa#",
+            "...........###hbbbb#bb#bbb######",
+            "...........#b#hbbbbb#bb#bb#a#aa#",
+            "..........#bb#hbbbbbb#bb#b#a#a#",
+            "..........#yy#bbbbbbb#yy#b####",
+            "..........################",
+            ".............##bbb#...#bb##",
+            "............#bbbb#...#bb#",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "ms": 180,
+          "caption": "左脚迈出"
+        },
+        {
+          "rows": [
+            "",
+            "",
+            "",
+            "",
+            "...............#########",
+            ".............##hhhhhhhhh###",
+            "............#hhhhhhhhhhhhh##",
+            "...........#hhhhhhhhhhhhhhh#",
+            "...........#hhhhhhhhhhhhhhhh#",
+            "...........#yyyyhhhhhhhhhhhh##",
+            "...........#yyyyyyhhhhhhhhhhh#",
+            "...........#yyyyyysshhhhhhhhh#",
+            "...........#ywwwyyyssshhhhhhh#",
+            "...........#y#wwyyyyyssshhhhh#",
+            "...........#y#wwyyyyyyysshhh##",
+            ".........###ywwwyyryyyyyssh##",
+            ".........#ooo#yyyyryyyyyy#####",
+            "..........####yyyyyyyyyyy##aaa#",
+            "............#yyyyyyyyyyy##aa#aa#",
+            ".............#############aa#aa#",
+            "............##hbbbb#bb#bbb######",
+            "...........#b#hbbbb#bb#bbb#a#aa#",
+            "...........#b#hbbbb#bb#bbb#a#a#",
+            "...........#y#bbbbb#yy#bbb####",
+            "...........###############",
+            "................##bbb#b#",
+            "...............#bbbb#",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "ms": 180,
+          "caption": "左脚支撑"
+        },
+        {
+          "rows": [
+            "",
+            "",
+            "",
+            "",
+            "...............#########",
+            ".............##hhhhhhhhh###",
+            "............#hhhhhhhhhhhhh##",
+            "...........#hhhhhhhhhhhhhhh#",
+            "...........#hhhhhhhhhhhhhhhh#",
+            "...........#yyyyhhhhhhhhhhhh##",
+            "...........#yyyyyyhhhhhhhhhhh#",
+            "...........#yyyyyysshhhhhhhhh#",
+            "...........#ywwwyyyssshhhhhhh#",
+            "...........#y#wwyyyyyssshhhhh#",
+            "...........#y#wwyyyyyyysshhh##",
+            ".........###ywwwyyryyyyyssh##",
+            ".........#ooo#yyyyryyyyyy#####",
+            "..........####yyyyyyyyyyy##aaa#",
+            "............#yyyyyyyyyyy##aa#aa#",
+            ".............#############aa#aa#",
+            ".............#hbbbb#bb#bbb######",
+            ".............#hbbb#bb#bbbb#a#aa#",
+            ".............#hbb#bb#bbbbb#a#a#",
+            ".............#bbb#yy#bbbbb####",
+            "..............############",
+            "..............##bb#.##bb##",
+            "...............#bb#.#bbbb#",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "ms": 180,
+          "caption": "右脚迈出"
+        },
+        {
+          "rows": [
+            "",
+            "",
+            "",
+            "",
+            "...............#########",
+            ".............##hhhhhhhhh###",
+            "............#hhhhhhhhhhhhh##",
+            "...........#hhhhhhhhhhhhhhh#",
+            "...........#hhhhhhhhhhhhhhhh#",
+            "...........#yyyyhhhhhhhhhhhh##",
+            "...........#yyyyyyhhhhhhhhhhh#",
+            "...........#yyyyyysshhhhhhhhh#",
+            "...........#ywwwyyyssshhhhhhh#",
+            "...........#y#wwyyyyyssshhhhh#",
+            "...........#y#wwyyyyyyysshhh##",
+            ".........###ywwwyyryyyyyssh##",
+            ".........#ooo#yyyyryyyyyy#####",
+            "..........####yyyyyyyyyyy##aaa#",
+            "............#yyyyyyyyyyy##aa#aa#",
+            ".............#############aa#aa#",
+            ".............#hbbbb#bb#bbb######",
+            ".............#hbbbb#bb#bbb#a#aa#",
+            ".............#hbbbb#bb#bbb#a#a#",
+            ".............#bbbbb#yy#bbb####",
+            ".............#############",
+            "................#bbbb#",
+            "..................#bb#",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "ms": 180,
+          "caption": "右脚支撑"
+        }
+      ]
+    },
+    {
+      "id": "walk-right",
+      "label": "向右走",
+      "group": "travel",
+      "origin": "B 版三向行走",
+      "status": "已确认",
+      "type": "walk",
+      "direction": "right",
+      "rows": [
+        "",
+        "",
+        "",
+        "",
+        "................#########",
+        ".............###hhhhhhhhh##",
+        "............##hhhhhhhhhhhhh#",
+        "............#hhhhhhhhhhhhhhh#",
+        "...........#hhhhhhhhhhhhhhhh#",
+        "..........##hhhhhhhhhhhhyyyy#",
+        "..........#hhhhhhhhhhhyyyyyy#",
+        "..........#hhhhhhhhhssyyyyyy#",
+        "..........#hhhhhhhsssyyywwwy#",
+        "..........#hhhhhsssyyyyyww#y#",
+        "..........##hhhssyyyyyyyww#y#",
+        "...........##hssyyyyyryywwwy###",
+        "..........#####yyyyyyryyyy#ooo#",
+        ".........#aaa##yyyyyyyyyyy####",
+        "........#aaa#a##yyyyyyyyyyy#",
+        "........##aa#a#############",
+        "........#a####bbb#bb#bbbbh#",
+        "........#aaa##bbb#bb#bbbbh#",
+        ".........#aa##bbb#bb#bbbbh#",
+        "..........####bbb#yy#bbbbb#",
+        "..............############",
+        "..............#####..#####",
+        "..............#bbb#..#bbb#",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "frames": [
+        {
+          "rows": [
+            "",
+            "",
+            "",
+            "",
+            "................#########",
+            ".............###hhhhhhhhh##",
+            "............##hhhhhhhhhhhhh#",
+            "............#hhhhhhhhhhhhhhh#",
+            "...........#hhhhhhhhhhhhhhhh#",
+            "..........##hhhhhhhhhhhhyyyy#",
+            "..........#hhhhhhhhhhhyyyyyy#",
+            "..........#hhhhhhhhhssyyyyyy#",
+            "..........#hhhhhhhsssyyywwwy#",
+            "..........#hhhhhsssyyyyyww#y#",
+            "..........##hhhssyyyyyyyww#y#",
+            "...........##hssyyyyyryywwwy###",
+            "..........#####yyyyyyryyyy#ooo#",
+            ".........#aaa##yyyyyyyyyyy####",
+            "........#aaa#a##yyyyyyyyyyy#",
+            "........##aa#a#############",
+            "........#a####bbb#bb#bbbbh###",
+            "........#aaa##bb#bb#bbbbbh#b#",
+            ".........#aa##b#bb#bbbbbbh#bb#",
+            "..........####b#yy#bbbbbbb#yy#",
+            "..............################",
+            ".............##bb#...#bbb##",
+            "...............#bb#...#bbbb#",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "ms": 180,
+          "caption": "右脚迈出"
+        },
+        {
+          "rows": [
+            "",
+            "",
+            "",
+            "",
+            "................#########",
+            ".............###hhhhhhhhh##",
+            "............##hhhhhhhhhhhhh#",
+            "............#hhhhhhhhhhhhhhh#",
+            "...........#hhhhhhhhhhhhhhhh#",
+            "..........##hhhhhhhhhhhhyyyy#",
+            "..........#hhhhhhhhhhhyyyyyy#",
+            "..........#hhhhhhhhhssyyyyyy#",
+            "..........#hhhhhhhsssyyywwwy#",
+            "..........#hhhhhsssyyyyyww#y#",
+            "..........##hhhssyyyyyyyww#y#",
+            "...........##hssyyyyyryywwwy###",
+            "..........#####yyyyyyryyyy#ooo#",
+            ".........#aaa##yyyyyyyyyyy####",
+            "........#aaa#a##yyyyyyyyyyy#",
+            "........##aa#a#############",
+            "........#a####bbb#bb#bbbbh##",
+            "........#aaa##bbb#bb#bbbbh#b#",
+            ".........#aa##bbb#bb#bbbbh#b#",
+            "..........####bbb#yy#bbbbb#y#",
+            "..............###############",
+            "................#b#bbb##",
+            "...................#bbbb#",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "ms": 180,
+          "caption": "右脚支撑"
+        },
+        {
+          "rows": [
+            "",
+            "",
+            "",
+            "",
+            "................#########",
+            ".............###hhhhhhhhh##",
+            "............##hhhhhhhhhhhhh#",
+            "............#hhhhhhhhhhhhhhh#",
+            "...........#hhhhhhhhhhhhhhhh#",
+            "..........##hhhhhhhhhhhhyyyy#",
+            "..........#hhhhhhhhhhhyyyyyy#",
+            "..........#hhhhhhhhhssyyyyyy#",
+            "..........#hhhhhhhsssyyywwwy#",
+            "..........#hhhhhsssyyyyyww#y#",
+            "..........##hhhssyyyyyyyww#y#",
+            "...........##hssyyyyyryywwwy###",
+            "..........#####yyyyyyryyyy#ooo#",
+            ".........#aaa##yyyyyyyyyyy####",
+            "........#aaa#a##yyyyyyyyyyy#",
+            "........##aa#a#############",
+            "........#a####bbb#bb#bbbbh#",
+            "........#aaa##bbbb#bb#bbbh#",
+            ".........#aa##bbbbb#bb#bbh#",
+            "..........####bbbbb#yy#bbb#",
+            "..............############",
+            "..............##bb##.#bb##",
+            "..............#bbbb#.#bb#",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "ms": 180,
+          "caption": "左脚迈出"
+        },
+        {
+          "rows": [
+            "",
+            "",
+            "",
+            "",
+            "................#########",
+            ".............###hhhhhhhhh##",
+            "............##hhhhhhhhhhhhh#",
+            "............#hhhhhhhhhhhhhhh#",
+            "...........#hhhhhhhhhhhhhhhh#",
+            "..........##hhhhhhhhhhhhyyyy#",
+            "..........#hhhhhhhhhhhyyyyyy#",
+            "..........#hhhhhhhhhssyyyyyy#",
+            "..........#hhhhhhhsssyyywwwy#",
+            "..........#hhhhhsssyyyyyww#y#",
+            "..........##hhhssyyyyyyyww#y#",
+            "...........##hssyyyyyryywwwy###",
+            "..........#####yyyyyyryyyy#ooo#",
+            ".........#aaa##yyyyyyyyyyy####",
+            "........#aaa#a##yyyyyyyyyyy#",
+            "........##aa#a#############",
+            "........#a####bbb#bb#bbbbh#",
+            "........#aaa##bbb#bb#bbbbh#",
+            ".........#aa##bbb#bb#bbbbh#",
+            "..........####bbb#yy#bbbbb#",
+            "..............#############",
+            "..................#bbbb#",
+            "..................#bb#",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "ms": 180,
+          "caption": "左脚支撑"
+        }
+      ]
+    },
+    {
+      "id": "walk-back",
+      "label": "背对镜头走远",
+      "group": "travel",
+      "origin": "B 版三向行走",
+      "status": "已确认",
+      "type": "walk",
+      "direction": "back",
+      "rows": [
+        "",
+        "",
+        "",
+        "",
+        "...............#########",
+        ".............##hhhhhhhhh###",
+        "............##hhhhhhhhhhhhh#",
+        "...........##hhhhhhhhhhhhhh##",
+        "...........##hhhhhhhhhhhhhh##",
+        "..........##hhhhhhhhhhhhhhhhh#",
+        "..........#hhhhhhhhhhhhhhhhhh#",
+        "..........#hhhhhhhhhhhhhhhhhh#",
+        "..........#hhhhhhhhhhhhhhhhhh#",
+        "..........#hhhhhhhhhhhhhhhhhs#",
+        "..........##sshhhhhhhhhhhhhss#",
+        "...........##sshhhhhhhhhssss#",
+        "............#ssssshhhhhsssss#",
+        ".............#sssss####ssss#",
+        ".............##sss#aaaa#s##",
+        ".............#####aaa#aa###",
+        "...........########aa#aa#####",
+        "...........#bb#bb#a#######bb#",
+        "...........#bb#bb#aaa#aa##bb#",
+        "...........#bb#bbb#aa#a#b#bb#",
+        "...........#yy#bbbb####bb#yy#",
+        "..............#####..#####",
+        "..............#bbb#..#bbb#",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "frames": [
+        {
+          "rows": [
+            "",
+            "",
+            "",
+            "",
+            "...............#########",
+            ".............##hhhhhhhhh###",
+            "............##hhhhhhhhhhhhh#",
+            "...........##hhhhhhhhhhhhhh##",
+            "...........##hhhhhhhhhhhhhh##",
+            "..........##hhhhhhhhhhhhhhhhh#",
+            "..........#hhhhhhhhhhhhhhhhhh#",
+            "..........#hhhhhhhhhhhhhhhhhh#",
+            "..........#hhhhhhhhhhhhhhhhhh#",
+            "..........#hhhhhhhhhhhhhhhhhs#",
+            "..........##sshhhhhhhhhhhhhss#",
+            "...........##sshhhhhhhhhssss#",
+            "............#ssssshhhhhsssss#",
+            ".............#sssss####ssss#",
+            ".............##sss#aaaa#s##",
+            ".............#####aaa#aa###",
+            "...........#bb#####aa#aa##bb#",
+            "...........#bb#bb#a#######bb#",
+            "..........#bb##bb#aaa#aa##yy#",
+            "..........#bb##bbb#aa#a#b####",
+            "..........#yy##bbbb####bb#",
+            "..............#bb#...#####",
+            ".....................#bbb#",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "ms": 180,
+          "caption": "左脚迈出"
+        },
+        {
+          "rows": [
+            "",
+            "",
+            "",
+            "",
+            "...............#########",
+            ".............##hhhhhhhhh###",
+            "............##hhhhhhhhhhhhh#",
+            "...........##hhhhhhhhhhhhhh##",
+            "...........##hhhhhhhhhhhhhh##",
+            "..........##hhhhhhhhhhhhhhhhh#",
+            "..........#hhhhhhhhhhhhhhhhhh#",
+            "..........#hhhhhhhhhhhhhhhhhh#",
+            "..........#hhhhhhhhhhhhhhhhhh#",
+            "..........#hhhhhhhhhhhhhhhhhs#",
+            "..........##sshhhhhhhhhhhhhss#",
+            "...........##sshhhhhhhhhssss#",
+            "............#ssssshhhhhsssss#",
+            ".............#sssss####ssss#",
+            ".............##sss#aaaa#s##",
+            ".............#####aaa#aa###",
+            "...........#bb#####aa#aa##bb#",
+            "...........#bb#bb#a#######bb#",
+            "...........#bb#bb#aaa#aa##bb#",
+            "...........#yy#bbb#aa#a#b#yy#",
+            "...........####bbbb####bb####",
+            "...............######bb#",
+            "...............#bbb#",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "ms": 180,
+          "caption": "左脚支撑"
+        },
+        {
+          "rows": [
+            "",
+            "",
+            "",
+            "",
+            "...............#########",
+            ".............##hhhhhhhhh###",
+            "............##hhhhhhhhhhhhh#",
+            "...........##hhhhhhhhhhhhhh##",
+            "...........##hhhhhhhhhhhhhh##",
+            "..........##hhhhhhhhhhhhhhhhh#",
+            "..........#hhhhhhhhhhhhhhhhhh#",
+            "..........#hhhhhhhhhhhhhhhhhh#",
+            "..........#hhhhhhhhhhhhhhhhhh#",
+            "..........#hhhhhhhhhhhhhhhhhs#",
+            "..........##sshhhhhhhhhhhhhss#",
+            "...........##sshhhhhhhhhssss#",
+            "............#ssssshhhhhsssss#",
+            ".............#sssss####ssss#",
+            ".............##sss#aaaa#s##",
+            ".............#####aaa#aa###",
+            "...........#bb#####aa#aa##bb#",
+            "...........#bb#bb#a#######bb#",
+            "...........#yy#bb#aaa#aa###bb#",
+            "...........####bbb#aa#a#b##bb#",
+            "..............#bbbb####bb##yy#",
+            "..............#####...#bb#",
+            "..............#bbb#",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "ms": 180,
+          "caption": "右脚迈出"
+        },
+        {
+          "rows": [
+            "",
+            "",
+            "",
+            "",
+            "...............#########",
+            ".............##hhhhhhhhh###",
+            "............##hhhhhhhhhhhhh#",
+            "...........##hhhhhhhhhhhhhh##",
+            "...........##hhhhhhhhhhhhhh##",
+            "..........##hhhhhhhhhhhhhhhhh#",
+            "..........#hhhhhhhhhhhhhhhhhh#",
+            "..........#hhhhhhhhhhhhhhhhhh#",
+            "..........#hhhhhhhhhhhhhhhhhh#",
+            "..........#hhhhhhhhhhhhhhhhhs#",
+            "..........##sshhhhhhhhhhhhhss#",
+            "...........##sshhhhhhhhhssss#",
+            "............#ssssshhhhhsssss#",
+            ".............#sssss####ssss#",
+            ".............##sss#aaaa#s##",
+            ".............#####aaa#aa###",
+            "...........#bb#####aa#aa##bb#",
+            "...........#bb#bb#a#######bb#",
+            "...........#bb#bb#aaa#aa##bb#",
+            "...........#yy#bbb#aa#a#b#yy#",
+            "...........####bbbb####bb####",
+            "................#bb######",
+            "....................#bbb#",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "ms": 180,
+          "caption": "右脚支撑"
+        }
+      ]
+    },
+    {
+      "id": "walk-front",
+      "label": "朝镜头走",
+      "group": "travel",
+      "origin": "B 版连续走位 · 正面两步",
+      "status": "已确认",
+      "type": "route",
+      "frames": [
+        {
+          "part": 1,
+          "label": "第一步起步",
+          "rows": [
+            "",
+            "",
+            "",
+            "",
+            "...............#########",
+            ".............##hhhhhhhhh###",
+            ".............##hhhhhhhhh###",
+            "...........##hhhhhhhhhhhhhh##",
+            "...........##hhhhhhhhhhhhhh##",
+            "..........##hhhhhhhhyyyyhhhhh#",
+            "..........##hhhhhhhhyyyyhhhhh#",
+            "..........#hhhhssyyyyyyyhhhhh#",
+            "..........#hhsssswwwyyywwwhhh#",
+            "..........#hhssyyww#yyyww#hhh#",
+            "..........###ssyyww#yyyww#y###",
+            "...........##yyyrwwwyyywwwry#",
+            "...........##yyyryy#oooo#yry#",
+            "...........###yyyyy######yy##",
+            "..........#aa#yyyyyyyyyyyy#",
+            ".........#aaa###############",
+            ".........##a####bhhbbbbhhb####",
+            ".........#a##bb#bbhbbbbhbb#bb#",
+            ".........#aa#bb#bbhbbbbhbb#bb#",
+            "..........#a#bb#bbhbhhbhbb#bb#",
+            "...........##yy#bbbbbbbbbb#yy#",
+            "...............#####..#####",
+            "...............#bbb#..#bbb#",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "x": 16,
+          "y": 8,
+          "duration": 100
+        },
+        {
+          "part": 1,
+          "label": "第一步抬脚",
+          "rows": [
+            "",
+            "",
+            "",
+            "",
+            "...............#########",
+            ".............##hhhhhhhhh###",
+            ".............##hhhhhhhhh###",
+            "...........##hhhhhhhhhhhhhh##",
+            "...........##hhhhhhhhhhhhhh##",
+            "..........##hhhhhhhhyyyyhhhhh#",
+            "..........##hhhhhhhhyyyyhhhhh#",
+            "..........#hhhhssyyyyyyyhhhhh#",
+            "..........#hhsssswwwyyywwwhhh#",
+            "..........#hhssyyww#yyyww#hhh#",
+            "..........###ssyyww#yyyww#y###",
+            "...........##yyyrwwwyyywwwry#",
+            "...........##yyyryy#oooo#yry#",
+            "...........###yyyyy######yy##",
+            "..........#aa#yyyyyyyyyyyy#",
+            ".........#aaa###############",
+            ".........##a####bhhbbbbhhb####",
+            ".........#a##bb#bbhbbbbhb##bb#",
+            ".........#a#bb##bbhbbbbhb#bb#",
+            "..........##bb##bbhbhhbhb#yy#",
+            "...........#yy##bbbbbbbbb####",
+            "...........#####bbb#..#####",
+            "......................#bbb#",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "x": 16,
+          "y": 9,
+          "duration": 175
+        },
+        {
+          "part": 1,
+          "label": "第一步落地",
+          "rows": [
+            "",
+            "",
+            "",
+            "",
+            "...............#########",
+            ".............##hhhhhhhhh###",
+            ".............##hhhhhhhhh###",
+            "...........##hhhhhhhhhhhhhh##",
+            "...........##hhhhhhhhhhhhhh##",
+            "..........##hhhhhhhhyyyyhhhhh#",
+            "..........##hhhhhhhhyyyyhhhhh#",
+            "..........#hhhhssyyyyyyyhhhhh#",
+            "..........#hhsssswwwyyywwwhhh#",
+            "..........#hhssyyww#yyyww#hhh#",
+            "..........###ssyyww#yyyww#y###",
+            "...........##yyyrwwwyyywwwry#",
+            "...........##yyyryy#oooo#yry#",
+            "...........###yyyyy######yy##",
+            "..........#aa#yyyyyyyyyyyy#",
+            ".........#aaa###############",
+            ".........##a####bhhbbbbhhb####",
+            ".........#a##bb#bbhbbbbhbb#bb#",
+            ".........#aa#bb#bbhbbbbhbb#bb#",
+            "..........#a#bb#bbhbhhbhbb#bb#",
+            "...........##yy#bbbbbbbbbb#yy#",
+            "...............#####..#####",
+            "...............#bbb#..#bbb#",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "x": 16,
+          "y": 11,
+          "duration": 130
+        },
+        {
+          "part": 1,
+          "label": "第二步抬脚",
+          "rows": [
+            "",
+            "",
+            "",
+            "",
+            "...............#########",
+            ".............##hhhhhhhhh###",
+            ".............##hhhhhhhhh###",
+            "...........##hhhhhhhhhhhhhh##",
+            "...........##hhhhhhhhhhhhhh##",
+            "..........##hhhhhhhhyyyyhhhhh#",
+            "..........##hhhhhhhhyyyyhhhhh#",
+            "..........#hhhhssyyyyyyyhhhhh#",
+            "..........#hhsssswwwyyywwwhhh#",
+            "..........#hhssyyww#yyyww#hhh#",
+            "..........###ssyyww#yyyww#y###",
+            "...........##yyyrwwwyyywwwry#",
+            "...........##yyyryy#oooo#yry#",
+            "...........###yyyyy######yy##",
+            "..........#aa#yyyyyyyyyyyy#",
+            ".........#aaa###############",
+            ".........##a####bhhbbbbhhb####",
+            ".........#a##bb##bhbbbbhbb#bb##",
+            ".........#aa##bb#bhbbbbhbb##bb#",
+            "..........#a##yy#bhbhhbhbb##bb#",
+            "...........######bbbbbbbbb##yy#",
+            "...............#####..#bbb#####",
+            "...............#bbb#",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "x": 16,
+          "y": 12,
+          "duration": 175
+        },
+        {
+          "part": 1,
+          "label": "第二步落地",
+          "rows": [
+            "",
+            "",
+            "",
+            "",
+            "...............#########",
+            ".............##hhhhhhhhh###",
+            ".............##hhhhhhhhh###",
+            "...........##hhhhhhhhhhhhhh##",
+            "...........##hhhhhhhhhhhhhh##",
+            "..........##hhhhhhhhyyyyhhhhh#",
+            "..........##hhhhhhhhyyyyhhhhh#",
+            "..........#hhhhssyyyyyyyhhhhh#",
+            "..........#hhsssswwwyyywwwhhh#",
+            "..........#hhssyyww#yyyww#hhh#",
+            "..........###ssyyww#yyyww#y###",
+            "...........##yyyrwwwyyywwwry#",
+            "...........##yyyryy#oooo#yry#",
+            "...........###yyyyy######yy##",
+            "..........#aa#yyyyyyyyyyyy#",
+            ".........#aaa###############",
+            ".........##a####bhhbbbbhhb####",
+            ".........#a##bb#bbhbbbbhbb#bb#",
+            ".........#aa#bb#bbhbbbbhbb#bb#",
+            "..........#a#bb#bbhbhhbhbb#bb#",
+            "...........##yy#bbbbbbbbbb#yy#",
+            "...............#####..#####",
+            "...............#bbb#..#bbb#",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "x": 16,
+          "y": 14,
+          "duration": 125
+        }
+      ]
+    },
+    {
+      "id": "turn-left",
+      "label": "向左转",
+      "group": "travel",
+      "origin": "左右侧候选 · 只取侧案 B",
+      "status": "候选",
+      "type": "sequence",
+      "frames": [
+        {
+          "rows": [
+            "",
+            "",
+            "",
+            "",
+            "...............#########",
+            ".............##hhhhhhhhh###",
+            ".............##hhhhhhhhh###",
+            "...........##hhhhhhhhhhhhhh##",
+            "...........##hhhhhhhhhhhhhh##",
+            "..........##hhhhhhhhyyyyhhhhh#",
+            "..........##hhhhhhhhyyyyhhhhh#",
+            "..........#hhhhssyyyyyyyhhhhh#",
+            "..........#hhsssswwwyyywwwhhh#",
+            "..........#hhssyyww#yyyww#hhh#",
+            "..........###ssyyww#yyyww#y###",
+            "...........##yyyrwwwyyywwwry#",
+            "...........##yyyryy#oooo#yry#",
+            "...........###yyyyy######yy##",
+            "..........#aa#yyyyyyyyyyyy#",
+            ".........#aaa###############",
+            ".........##a####bhhbbbbhhb####",
+            ".........#a##bb#bbhbbbbhbb#bb#",
+            ".........#aa#bb#bbhbbbbhbb#bb#",
+            "..........#a#bb#bbhbhhbhbb#bb#",
+            "...........##yy#bbbbbbbbbb#yy#",
+            "...............#####..#####",
+            "...............#bbb#..#bbb#",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "ms": 260,
+          "caption": "正面"
+        },
+        {
+          "rows": [
+            "",
+            "",
+            "",
+            "",
+            "...............#########",
+            ".............##hhhhhhhhh###",
+            ".............##hhhhhhhhh###",
+            "...........##hhhhhhhhhhhhh##",
+            "...........##hhhhhhhhhhhhh##",
+            "..........##hhhhhhhyyyyhhhhh#",
+            "..........##hhhhhhhyyyyhhhhh#",
+            "..........#hhhssyyyyyyyhhhhh#",
+            "..........#hhssswwwyyywwwhhh#",
+            "..........#hhsyyww#yyyww#hhh#",
+            "..........###syyww#yyyww#yy##",
+            "...........##yyrwwwyyywwwry#",
+            "...........##yyryy#oooo#yry#",
+            "...........###yyyy######yy##",
+            ".............#yyyyyyyyyyyy#",
+            ".............###############",
+            "............####bhhbbbbhhb####",
+            "............#bb#bbhbbbbhbb#bb#",
+            "............#bb#bbhbbbbhbb#bb#",
+            "............#bb#bbhbhhbhbb#bb#",
+            "............#yy#bbbbbbbbbb#yy#",
+            "...............#####..#####",
+            "...............#bbb#..#bbb#",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "ms": 180,
+          "caption": "微左"
+        },
+        {
+          "rows": [
+            "",
+            "",
+            "",
+            "",
+            "................#########",
+            ".............###hhhhhhhhh##",
+            "............#hhhhhhhhhhhhh##",
+            "...........#hhhhhhhhhhhhhhh##",
+            "...........#hhhhhhhhhhhhhhhh#",
+            "..........#hhhhyyyyhhhhhhhhh##",
+            "..........#hhhhyyyyhhhhhhhhhh#",
+            "..........#hhhhyyyyyyysshhhhh#",
+            "..........#hwwyyywwwyyyssshhh#",
+            "..........#y#wyyy#wwyyyyysshh#",
+            "..........#y#wyyy#wwyyyyyssh##",
+            "..........#ywwyyywwwyryyyss##",
+            "..........#y#oooo#yyyryyyy##",
+            "..........#y######yyyyyyy###",
+            "...........#yyyyyyyyyyyyy#aa#",
+            "............###############aa#",
+            "............#hbbhhbb#bb#bbb#a#",
+            "............#hbbhbbb#bb#bbb###",
+            "............#hbbbbbb#bb#bbb#a#",
+            "............#bbbbbbb#yy#bbb##",
+            ".............###############",
+            "..............#####..#####",
+            "..............#bbb#..#bbb#",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "ms": 210,
+          "caption": "左斜面"
+        },
+        {
+          "rows": [
+            "",
+            "",
+            "",
+            "",
+            "...............#########",
+            ".............##hhhhhhhhh###",
+            "............#hhhhhhhhhhhhh##",
+            "...........#hhhhhhhhhhhhhhh#",
+            "...........#hhhhhhhhhhhhhhhh#",
+            "...........#yyyyhhhhhhhhhhhh##",
+            "...........#yyyyyyhhhhhhhhhhh#",
+            "...........#yyyyyysshhhhhhhhh#",
+            "...........#ywwwyyyssshhhhhhh#",
+            "...........#y#wwyyyyyssshhhhh#",
+            "...........#y#wwyyyyyyysshhh##",
+            ".........###ywwwyyryyyyyssh##",
+            ".........#ooo#yyyyryyyyyy#####",
+            "..........####yyyyyyyyyyy##aaa#",
+            "............#yyyyyyyyyyy##aa#aa#",
+            ".............#############aa#aa#",
+            ".............#hbbbb#bb#bbb######",
+            ".............#hbbbb#bb#bbb#a#aa#",
+            ".............#hbbbb#bb#bbb#a#a#",
+            ".............#bbbbb#yy#bbb####",
+            "..............############",
+            "..............#####..#####",
+            "..............#bbb#..#bbb#",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "ms": 550,
+          "caption": "左侧"
+        }
+      ]
+    },
+    {
+      "id": "turn-right",
+      "label": "向右转",
+      "group": "travel",
+      "origin": "B 版转到背面",
+      "status": "已确认",
+      "type": "sequence",
+      "frames": [
+        {
+          "rows": [
+            "",
+            "",
+            "",
+            "",
+            "...............#########",
+            ".............##hhhhhhhhh###",
+            ".............##hhhhhhhhh###",
+            "...........##hhhhhhhhhhhhhh##",
+            "...........##hhhhhhhhhhhhhh##",
+            "..........##hhhhhhhhyyyyhhhhh#",
+            "..........##hhhhhhhhyyyyhhhhh#",
+            "..........#hhhhssyyyyyyyhhhhh#",
+            "..........#hhsssswwwyyywwwhhh#",
+            "..........#hhssyyww#yyyww#hhh#",
+            "..........###ssyyww#yyyww#y###",
+            "...........##yyyrwwwyyywwwry#",
+            "...........##yyyryy#oooo#yry#",
+            "...........###yyyyy######yy##",
+            "..........#aa#yyyyyyyyyyyy#",
+            ".........#aaa###############",
+            ".........##a####bhhbbbbhhb####",
+            ".........#a##bb#bbhbbbbhbb#bb#",
+            ".........#aa#bb#bbhbbbbhbb#bb#",
+            "..........#a#bb#bbhbhhbhbb#bb#",
+            "...........##yy#bbbbbbbbbb#yy#",
+            "...............#####..#####",
+            "...............#bbb#..#bbb#",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "ms": 240,
+          "caption": "正面"
+        },
+        {
+          "rows": [
+            "",
+            "",
+            "",
+            "",
+            "...............#########",
+            ".............##hhhhhhhhh###",
+            "............##hhhhhhhhhhhhh#",
+            "...........##hhhhhhhhhhhhhhh#",
+            "...........#hhhhhhhhhhhhhhhh#",
+            "..........##hhhhhhhhhyyyyhhhh#",
+            "..........#hhhhhhhhhhyyyyhhhh#",
+            "..........#hhhhhssyyyyyyyhhhh#",
+            "..........#hhhsssyyywwwyyywwh#",
+            "..........#hhssyyyyyww#yyyw#y#",
+            "..........##hssyyyyyww#yyyw#y#",
+            "...........##ssyyyrywwwyyywwy#",
+            "............##yyyyryyy#oooo#y#",
+            "..........#####yyyyyyy######y#",
+            ".........#aaaa#yyyyyyyyyyyyy#",
+            "........#aaa################",
+            "........##aa#bbb#bb#bbhhbbh#",
+            "........#a###bbb#bb#bbbhbbh#",
+            "........#aaa#bbb#bb#bbbbbbh#",
+            ".........#aa#bbb#yy#bbbbbbb#",
+            "..........#################",
+            "..............#####..#####",
+            "..............#bbb#..#bbb#",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "ms": 180,
+          "caption": "右斜面"
+        },
+        {
+          "rows": [
+            "",
+            "",
+            "",
+            "",
+            "................#########",
+            ".............###hhhhhhhhh##",
+            "............##hhhhhhhhhhhhh#",
+            "............#hhhhhhhhhhhhhhh#",
+            "...........#hhhhhhhhhhhhhhhh#",
+            "..........##hhhhhhhhhhhhyyyy#",
+            "..........#hhhhhhhhhhhyyyyyy#",
+            "..........#hhhhhhhhhssyyyyyy#",
+            "..........#hhhhhhhsssyyywwwy#",
+            "..........#hhhhhsssyyyyyww#y#",
+            "..........##hhhssyyyyyyyww#y#",
+            "...........##hssyyyyyryywwwy###",
+            "..........#####yyyyyyryyyy#ooo#",
+            ".........#aaa##yyyyyyyyyyy####",
+            "........#aaa#a##yyyyyyyyyyy#",
+            "........##aa#a#############",
+            "........#a####bbb#bb#bbbbh#",
+            "........#aaa##bbb#bb#bbbbh#",
+            ".........#aa##bbb#bb#bbbbh#",
+            "..........####bbb#yy#bbbbb#",
+            "..............############",
+            "..............#####..#####",
+            "..............#bbb#..#bbb#",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "ms": 550,
+          "caption": "右侧面"
+        }
+      ]
+    },
+    {
+      "id": "turn-back",
+      "label": "转到背面",
+      "group": "travel",
+      "origin": "B 版转到背面",
+      "status": "已确认",
+      "type": "sequence",
+      "frames": [
+        {
+          "rows": [
+            "",
+            "",
+            "",
+            "",
+            "...............#########",
+            ".............##hhhhhhhhh###",
+            ".............##hhhhhhhhh###",
+            "...........##hhhhhhhhhhhhhh##",
+            "...........##hhhhhhhhhhhhhh##",
+            "..........##hhhhhhhhyyyyhhhhh#",
+            "..........##hhhhhhhhyyyyhhhhh#",
+            "..........#hhhhssyyyyyyyhhhhh#",
+            "..........#hhsssswwwyyywwwhhh#",
+            "..........#hhssyyww#yyyww#hhh#",
+            "..........###ssyyww#yyyww#y###",
+            "...........##yyyrwwwyyywwwry#",
+            "...........##yyyryy#oooo#yry#",
+            "...........###yyyyy######yy##",
+            "..........#aa#yyyyyyyyyyyy#",
+            ".........#aaa###############",
+            ".........##a####bhhbbbbhhb####",
+            ".........#a##bb#bbhbbbbhbb#bb#",
+            ".........#aa#bb#bbhbbbbhbb#bb#",
+            "..........#a#bb#bbhbhhbhbb#bb#",
+            "...........##yy#bbbbbbbbbb#yy#",
+            "...............#####..#####",
+            "...............#bbb#..#bbb#",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "ms": 240,
+          "caption": "正面"
+        },
+        {
+          "rows": [
+            "",
+            "",
+            "",
+            "",
+            "...............#########",
+            ".............##hhhhhhhhh###",
+            "............##hhhhhhhhhhhhh#",
+            "...........##hhhhhhhhhhhhhhh#",
+            "...........#hhhhhhhhhhhhhhhh#",
+            "..........##hhhhhhhhhyyyyhhhh#",
+            "..........#hhhhhhhhhhyyyyhhhh#",
+            "..........#hhhhhssyyyyyyyhhhh#",
+            "..........#hhhsssyyywwwyyywwh#",
+            "..........#hhssyyyyyww#yyyw#y#",
+            "..........##hssyyyyyww#yyyw#y#",
+            "...........##ssyyyrywwwyyywwy#",
+            "............##yyyyryyy#oooo#y#",
+            "..........#####yyyyyyy######y#",
+            ".........#aaaa#yyyyyyyyyyyyy#",
+            "........#aaa################",
+            "........##aa#bbb#bb#bbhhbbh#",
+            "........#a###bbb#bb#bbbhbbh#",
+            "........#aaa#bbb#bb#bbbbbbh#",
+            ".........#aa#bbb#yy#bbbbbbb#",
+            "..........#################",
+            "..............#####..#####",
+            "..............#bbb#..#bbb#",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "ms": 180,
+          "caption": "右斜面"
+        },
+        {
+          "rows": [
+            "",
+            "",
+            "",
+            "",
+            "................#########",
+            ".............###hhhhhhhhh##",
+            "............##hhhhhhhhhhhhh#",
+            "............#hhhhhhhhhhhhhhh#",
+            "...........#hhhhhhhhhhhhhhhh#",
+            "..........##hhhhhhhhhhhhyyyy#",
+            "..........#hhhhhhhhhhhyyyyyy#",
+            "..........#hhhhhhhhhssyyyyyy#",
+            "..........#hhhhhhhsssyyywwwy#",
+            "..........#hhhhhsssyyyyyww#y#",
+            "..........##hhhssyyyyyyyww#y#",
+            "...........##hssyyyyyryywwwy###",
+            "..........#####yyyyyyryyyy#ooo#",
+            ".........#aaa##yyyyyyyyyyy####",
+            "........#aaa#a##yyyyyyyyyyy#",
+            "........##aa#a#############",
+            "........#a####bbb#bb#bbbbh#",
+            "........#aaa##bbb#bb#bbbbh#",
+            ".........#aa##bbb#bb#bbbbh#",
+            "..........####bbb#yy#bbbbb#",
+            "..............############",
+            "..............#####..#####",
+            "..............#bbb#..#bbb#",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "ms": 180,
+          "caption": "右侧面"
+        },
+        {
+          "rows": [
+            "",
+            "",
+            "",
+            "",
+            "...............#########",
+            ".............###hhhhhhhhh##",
+            "............##hhhhhhhhhhhhh#",
+            "............#hhhhhhhhhhhhhhh#",
+            "...........#hhhhhhhhhhhhhhhh#",
+            "..........##hhhhhhhhhhhhhhhh#",
+            "..........#hhhhhhhhhhhhhhhhhh#",
+            "..........#hhhhhhhhhhhhhhhhhs#",
+            "..........#hhhhhhhhhhhhhhhssy#",
+            "..........#hhhhhhhhhhhhhhssyy#",
+            "..........##shhhhhhhhhhsssyyy#",
+            "...........##sshhhhhhssssyyyy#",
+            "............##ssssssssssyyyy#",
+            ".............##ssssssssyyyy#",
+            ".............###ssssss#yyy#",
+            "............#aaa#aa########",
+            "............##aa#aa###bb####",
+            "............#a########bb#bb#",
+            "............#aaa#aa###bb#bb#",
+            "............##aa#a#b##yy#bb#",
+            ".............#######b####b#",
+            "..............#####..#####",
+            "..............#bbb#..#bbb#",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "ms": 180,
+          "caption": "右斜背"
+        },
+        {
+          "rows": [
+            "",
+            "",
+            "",
+            "",
+            "...............#########",
+            ".............##hhhhhhhhh###",
+            "............##hhhhhhhhhhhhh#",
+            "...........##hhhhhhhhhhhhhh##",
+            "...........##hhhhhhhhhhhhhh##",
+            "..........##hhhhhhhhhhhhhhhhh#",
+            "..........#hhhhhhhhhhhhhhhhhh#",
+            "..........#hhhhhhhhhhhhhhhhhh#",
+            "..........#hhhhhhhhhhhhhhhhhh#",
+            "..........#hhhhhhhhhhhhhhhhhs#",
+            "..........##sshhhhhhhhhhhhhss#",
+            "...........##sshhhhhhhhhssss#",
+            "............#ssssshhhhhsssss#",
+            ".............#sssss####ssss#",
+            ".............##sss#aaaa#s##",
+            ".............#####aaa#aa###",
+            "...........########aa#aa#####",
+            "...........#bb#bb#a#######bb#",
+            "...........#bb#bb#aaa#aa##bb#",
+            "...........#bb#bbb#aa#a#b#bb#",
+            "...........#yy#bbbb####bb#yy#",
+            "..............#####..#####",
+            "..............#bbb#..#bbb#",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "ms": 550,
+          "caption": "背面"
+        }
+      ]
+    },
+    {
+      "id": "float",
+      "label": "正面浮动与阴影",
+      "group": "detail",
+      "origin": "正面浮动预览",
+      "status": "当前预览",
+      "type": "float",
+      "duration": 1800,
+      "cells": [
+        {
+          "x": 15,
+          "y": 4,
+          "color": "#18181b"
+        },
+        {
+          "x": 16,
+          "y": 4,
+          "color": "#18181b"
+        },
+        {
+          "x": 17,
+          "y": 4,
+          "color": "#18181b"
+        },
+        {
+          "x": 18,
+          "y": 4,
+          "color": "#18181b"
+        },
+        {
+          "x": 19,
+          "y": 4,
+          "color": "#18181b"
+        },
+        {
+          "x": 20,
+          "y": 4,
+          "color": "#18181b"
+        },
+        {
+          "x": 21,
+          "y": 4,
+          "color": "#18181b"
+        },
+        {
+          "x": 22,
+          "y": 4,
+          "color": "#18181b"
+        },
+        {
+          "x": 23,
+          "y": 4,
+          "color": "#18181b"
+        },
+        {
+          "x": 13,
+          "y": 5,
+          "color": "#18181b"
+        },
+        {
+          "x": 14,
+          "y": 5,
+          "color": "#18181b"
+        },
+        {
+          "x": 15,
+          "y": 5,
+          "color": "#dedde1"
+        },
+        {
+          "x": 16,
+          "y": 5,
+          "color": "#dedde1"
+        },
+        {
+          "x": 17,
+          "y": 5,
+          "color": "#dedde1"
+        },
+        {
+          "x": 18,
+          "y": 5,
+          "color": "#dedde1"
+        },
+        {
+          "x": 19,
+          "y": 5,
+          "color": "#dedde1"
+        },
+        {
+          "x": 20,
+          "y": 5,
+          "color": "#dedde1"
+        },
+        {
+          "x": 21,
+          "y": 5,
+          "color": "#dedde1"
+        },
+        {
+          "x": 22,
+          "y": 5,
+          "color": "#dedde1"
+        },
+        {
+          "x": 23,
+          "y": 5,
+          "color": "#dedde1"
+        },
+        {
+          "x": 24,
+          "y": 5,
+          "color": "#18181b"
+        },
+        {
+          "x": 25,
+          "y": 5,
+          "color": "#18181b"
+        },
+        {
+          "x": 26,
+          "y": 5,
+          "color": "#18181b"
+        },
+        {
+          "x": 13,
+          "y": 6,
+          "color": "#18181b"
+        },
+        {
+          "x": 14,
+          "y": 6,
+          "color": "#18181b"
+        },
+        {
+          "x": 15,
+          "y": 6,
+          "color": "#dedde1"
+        },
+        {
+          "x": 16,
+          "y": 6,
+          "color": "#dedde1"
+        },
+        {
+          "x": 17,
+          "y": 6,
+          "color": "#dedde1"
+        },
+        {
+          "x": 18,
+          "y": 6,
+          "color": "#dedde1"
+        },
+        {
+          "x": 19,
+          "y": 6,
+          "color": "#dedde1"
+        },
+        {
+          "x": 20,
+          "y": 6,
+          "color": "#dedde1"
+        },
+        {
+          "x": 21,
+          "y": 6,
+          "color": "#dedde1"
+        },
+        {
+          "x": 22,
+          "y": 6,
+          "color": "#dedde1"
+        },
+        {
+          "x": 23,
+          "y": 6,
+          "color": "#dedde1"
+        },
+        {
+          "x": 24,
+          "y": 6,
+          "color": "#18181b"
+        },
+        {
+          "x": 25,
+          "y": 6,
+          "color": "#18181b"
+        },
+        {
+          "x": 26,
+          "y": 6,
+          "color": "#18181b"
+        },
+        {
+          "x": 11,
+          "y": 7,
+          "color": "#18181b"
+        },
+        {
+          "x": 12,
+          "y": 7,
+          "color": "#18181b"
+        },
+        {
+          "x": 13,
+          "y": 7,
+          "color": "#dedde1"
+        },
+        {
+          "x": 14,
+          "y": 7,
+          "color": "#dedde1"
+        },
+        {
+          "x": 15,
+          "y": 7,
+          "color": "#dedde1"
+        },
+        {
+          "x": 16,
+          "y": 7,
+          "color": "#dedde1"
+        },
+        {
+          "x": 17,
+          "y": 7,
+          "color": "#dedde1"
+        },
+        {
+          "x": 18,
+          "y": 7,
+          "color": "#dedde1"
+        },
+        {
+          "x": 19,
+          "y": 7,
+          "color": "#dedde1"
+        },
+        {
+          "x": 20,
+          "y": 7,
+          "color": "#dedde1"
+        },
+        {
+          "x": 21,
+          "y": 7,
+          "color": "#dedde1"
+        },
+        {
+          "x": 22,
+          "y": 7,
+          "color": "#dedde1"
+        },
+        {
+          "x": 23,
+          "y": 7,
+          "color": "#dedde1"
+        },
+        {
+          "x": 24,
+          "y": 7,
+          "color": "#dedde1"
+        },
+        {
+          "x": 25,
+          "y": 7,
+          "color": "#dedde1"
+        },
+        {
+          "x": 26,
+          "y": 7,
+          "color": "#dedde1"
+        },
+        {
+          "x": 27,
+          "y": 7,
+          "color": "#18181b"
+        },
+        {
+          "x": 28,
+          "y": 7,
+          "color": "#18181b"
+        },
+        {
+          "x": 11,
+          "y": 8,
+          "color": "#18181b"
+        },
+        {
+          "x": 12,
+          "y": 8,
+          "color": "#18181b"
+        },
+        {
+          "x": 13,
+          "y": 8,
+          "color": "#dedde1"
+        },
+        {
+          "x": 14,
+          "y": 8,
+          "color": "#dedde1"
+        },
+        {
+          "x": 15,
+          "y": 8,
+          "color": "#dedde1"
+        },
+        {
+          "x": 16,
+          "y": 8,
+          "color": "#dedde1"
+        },
+        {
+          "x": 17,
+          "y": 8,
+          "color": "#dedde1"
+        },
+        {
+          "x": 18,
+          "y": 8,
+          "color": "#dedde1"
+        },
+        {
+          "x": 19,
+          "y": 8,
+          "color": "#dedde1"
+        },
+        {
+          "x": 20,
+          "y": 8,
+          "color": "#dedde1"
+        },
+        {
+          "x": 21,
+          "y": 8,
+          "color": "#dedde1"
+        },
+        {
+          "x": 22,
+          "y": 8,
+          "color": "#dedde1"
+        },
+        {
+          "x": 23,
+          "y": 8,
+          "color": "#dedde1"
+        },
+        {
+          "x": 24,
+          "y": 8,
+          "color": "#dedde1"
+        },
+        {
+          "x": 25,
+          "y": 8,
+          "color": "#dedde1"
+        },
+        {
+          "x": 26,
+          "y": 8,
+          "color": "#dedde1"
+        },
+        {
+          "x": 27,
+          "y": 8,
+          "color": "#18181b"
+        },
+        {
+          "x": 28,
+          "y": 8,
+          "color": "#18181b"
+        },
+        {
+          "x": 10,
+          "y": 9,
+          "color": "#18181b"
+        },
+        {
+          "x": 11,
+          "y": 9,
+          "color": "#18181b"
+        },
+        {
+          "x": 12,
+          "y": 9,
+          "color": "#dedde1"
+        },
+        {
+          "x": 13,
+          "y": 9,
+          "color": "#dedde1"
+        },
+        {
+          "x": 14,
+          "y": 9,
+          "color": "#dedde1"
+        },
+        {
+          "x": 15,
+          "y": 9,
+          "color": "#dedde1"
+        },
+        {
+          "x": 16,
+          "y": 9,
+          "color": "#dedde1"
+        },
+        {
+          "x": 17,
+          "y": 9,
+          "color": "#dedde1"
+        },
+        {
+          "x": 18,
+          "y": 9,
+          "color": "#dedde1"
+        },
+        {
+          "x": 19,
+          "y": 9,
+          "color": "#dedde1"
+        },
+        {
+          "x": 20,
+          "y": 9,
+          "color": "#ffe078"
+        },
+        {
+          "x": 21,
+          "y": 9,
+          "color": "#ffe078"
+        },
+        {
+          "x": 22,
+          "y": 9,
+          "color": "#ffe078"
+        },
+        {
+          "x": 23,
+          "y": 9,
+          "color": "#ffe078"
+        },
+        {
+          "x": 24,
+          "y": 9,
+          "color": "#dedde1"
+        },
+        {
+          "x": 25,
+          "y": 9,
+          "color": "#dedde1"
+        },
+        {
+          "x": 26,
+          "y": 9,
+          "color": "#dedde1"
+        },
+        {
+          "x": 27,
+          "y": 9,
+          "color": "#dedde1"
+        },
+        {
+          "x": 28,
+          "y": 9,
+          "color": "#dedde1"
+        },
+        {
+          "x": 29,
+          "y": 9,
+          "color": "#18181b"
+        },
+        {
+          "x": 10,
+          "y": 10,
+          "color": "#18181b"
+        },
+        {
+          "x": 11,
+          "y": 10,
+          "color": "#18181b"
+        },
+        {
+          "x": 12,
+          "y": 10,
+          "color": "#dedde1"
+        },
+        {
+          "x": 13,
+          "y": 10,
+          "color": "#dedde1"
+        },
+        {
+          "x": 14,
+          "y": 10,
+          "color": "#dedde1"
+        },
+        {
+          "x": 15,
+          "y": 10,
+          "color": "#dedde1"
+        },
+        {
+          "x": 16,
+          "y": 10,
+          "color": "#dedde1"
+        },
+        {
+          "x": 17,
+          "y": 10,
+          "color": "#dedde1"
+        },
+        {
+          "x": 18,
+          "y": 10,
+          "color": "#dedde1"
+        },
+        {
+          "x": 19,
+          "y": 10,
+          "color": "#dedde1"
+        },
+        {
+          "x": 20,
+          "y": 10,
+          "color": "#ffe078"
+        },
+        {
+          "x": 21,
+          "y": 10,
+          "color": "#ffe078"
+        },
+        {
+          "x": 22,
+          "y": 10,
+          "color": "#ffe078"
+        },
+        {
+          "x": 23,
+          "y": 10,
+          "color": "#ffe078"
+        },
+        {
+          "x": 24,
+          "y": 10,
+          "color": "#dedde1"
+        },
+        {
+          "x": 25,
+          "y": 10,
+          "color": "#dedde1"
+        },
+        {
+          "x": 26,
+          "y": 10,
+          "color": "#dedde1"
+        },
+        {
+          "x": 27,
+          "y": 10,
+          "color": "#dedde1"
+        },
+        {
+          "x": 28,
+          "y": 10,
+          "color": "#dedde1"
+        },
+        {
+          "x": 29,
+          "y": 10,
+          "color": "#18181b"
+        },
+        {
+          "x": 10,
+          "y": 11,
+          "color": "#18181b"
+        },
+        {
+          "x": 11,
+          "y": 11,
+          "color": "#dedde1"
+        },
+        {
+          "x": 12,
+          "y": 11,
+          "color": "#dedde1"
+        },
+        {
+          "x": 13,
+          "y": 11,
+          "color": "#dedde1"
+        },
+        {
+          "x": 14,
+          "y": 11,
+          "color": "#dedde1"
+        },
+        {
+          "x": 15,
+          "y": 11,
+          "color": "#a6a5ae"
+        },
+        {
+          "x": 16,
+          "y": 11,
+          "color": "#a6a5ae"
+        },
+        {
+          "x": 17,
+          "y": 11,
+          "color": "#ffe078"
+        },
+        {
+          "x": 18,
+          "y": 11,
+          "color": "#ffe078"
+        },
+        {
+          "x": 19,
+          "y": 11,
+          "color": "#ffe078"
+        },
+        {
+          "x": 20,
+          "y": 11,
+          "color": "#ffe078"
+        },
+        {
+          "x": 21,
+          "y": 11,
+          "color": "#ffe078"
+        },
+        {
+          "x": 22,
+          "y": 11,
+          "color": "#ffe078"
+        },
+        {
+          "x": 23,
+          "y": 11,
+          "color": "#ffe078"
+        },
+        {
+          "x": 24,
+          "y": 11,
+          "color": "#dedde1"
+        },
+        {
+          "x": 25,
+          "y": 11,
+          "color": "#dedde1"
+        },
+        {
+          "x": 26,
+          "y": 11,
+          "color": "#dedde1"
+        },
+        {
+          "x": 27,
+          "y": 11,
+          "color": "#dedde1"
+        },
+        {
+          "x": 28,
+          "y": 11,
+          "color": "#dedde1"
+        },
+        {
+          "x": 29,
+          "y": 11,
+          "color": "#18181b"
+        },
+        {
+          "x": 10,
+          "y": 12,
+          "color": "#18181b"
+        },
+        {
+          "x": 11,
+          "y": 12,
+          "color": "#dedde1"
+        },
+        {
+          "x": 12,
+          "y": 12,
+          "color": "#dedde1"
+        },
+        {
+          "x": 13,
+          "y": 12,
+          "color": "#a6a5ae"
+        },
+        {
+          "x": 14,
+          "y": 12,
+          "color": "#a6a5ae"
+        },
+        {
+          "x": 15,
+          "y": 12,
+          "color": "#a6a5ae"
+        },
+        {
+          "x": 16,
+          "y": 12,
+          "color": "#a6a5ae"
+        },
+        {
+          "x": 17,
+          "y": 12,
+          "color": "#ffffff"
+        },
+        {
+          "x": 18,
+          "y": 12,
+          "color": "#ffffff"
+        },
+        {
+          "x": 19,
+          "y": 12,
+          "color": "#ffffff"
+        },
+        {
+          "x": 20,
+          "y": 12,
+          "color": "#ffe078"
+        },
+        {
+          "x": 21,
+          "y": 12,
+          "color": "#ffe078"
+        },
+        {
+          "x": 22,
+          "y": 12,
+          "color": "#ffe078"
+        },
+        {
+          "x": 23,
+          "y": 12,
+          "color": "#ffffff"
+        },
+        {
+          "x": 24,
+          "y": 12,
+          "color": "#ffffff"
+        },
+        {
+          "x": 25,
+          "y": 12,
+          "color": "#ffffff"
+        },
+        {
+          "x": 26,
+          "y": 12,
+          "color": "#dedde1"
+        },
+        {
+          "x": 27,
+          "y": 12,
+          "color": "#dedde1"
+        },
+        {
+          "x": 28,
+          "y": 12,
+          "color": "#dedde1"
+        },
+        {
+          "x": 29,
+          "y": 12,
+          "color": "#18181b"
+        },
+        {
+          "x": 10,
+          "y": 13,
+          "color": "#18181b"
+        },
+        {
+          "x": 11,
+          "y": 13,
+          "color": "#dedde1"
+        },
+        {
+          "x": 12,
+          "y": 13,
+          "color": "#dedde1"
+        },
+        {
+          "x": 13,
+          "y": 13,
+          "color": "#a6a5ae"
+        },
+        {
+          "x": 14,
+          "y": 13,
+          "color": "#a6a5ae"
+        },
+        {
+          "x": 15,
+          "y": 13,
+          "color": "#ffe078"
+        },
+        {
+          "x": 16,
+          "y": 13,
+          "color": "#ffe078"
+        },
+        {
+          "x": 17,
+          "y": 13,
+          "color": "#ffffff"
+        },
+        {
+          "x": 18,
+          "y": 13,
+          "color": "#ffffff"
+        },
+        {
+          "x": 19,
+          "y": 13,
+          "color": "#18181b"
+        },
+        {
+          "x": 20,
+          "y": 13,
+          "color": "#ffe078"
+        },
+        {
+          "x": 21,
+          "y": 13,
+          "color": "#ffe078"
+        },
+        {
+          "x": 22,
+          "y": 13,
+          "color": "#ffe078"
+        },
+        {
+          "x": 23,
+          "y": 13,
+          "color": "#ffffff"
+        },
+        {
+          "x": 24,
+          "y": 13,
+          "color": "#ffffff"
+        },
+        {
+          "x": 25,
+          "y": 13,
+          "color": "#18181b"
+        },
+        {
+          "x": 26,
+          "y": 13,
+          "color": "#dedde1"
+        },
+        {
+          "x": 27,
+          "y": 13,
+          "color": "#dedde1"
+        },
+        {
+          "x": 28,
+          "y": 13,
+          "color": "#dedde1"
+        },
+        {
+          "x": 29,
+          "y": 13,
+          "color": "#18181b"
+        },
+        {
+          "x": 10,
+          "y": 14,
+          "color": "#18181b"
+        },
+        {
+          "x": 11,
+          "y": 14,
+          "color": "#18181b"
+        },
+        {
+          "x": 12,
+          "y": 14,
+          "color": "#18181b"
+        },
+        {
+          "x": 13,
+          "y": 14,
+          "color": "#a6a5ae"
+        },
+        {
+          "x": 14,
+          "y": 14,
+          "color": "#a6a5ae"
+        },
+        {
+          "x": 15,
+          "y": 14,
+          "color": "#ffe078"
+        },
+        {
+          "x": 16,
+          "y": 14,
+          "color": "#ffe078"
+        },
+        {
+          "x": 17,
+          "y": 14,
+          "color": "#ffffff"
+        },
+        {
+          "x": 18,
+          "y": 14,
+          "color": "#ffffff"
+        },
+        {
+          "x": 19,
+          "y": 14,
+          "color": "#18181b"
+        },
+        {
+          "x": 20,
+          "y": 14,
+          "color": "#ffe078"
+        },
+        {
+          "x": 21,
+          "y": 14,
+          "color": "#ffe078"
+        },
+        {
+          "x": 22,
+          "y": 14,
+          "color": "#ffe078"
+        },
+        {
+          "x": 23,
+          "y": 14,
+          "color": "#ffffff"
+        },
+        {
+          "x": 24,
+          "y": 14,
+          "color": "#ffffff"
+        },
+        {
+          "x": 25,
+          "y": 14,
+          "color": "#18181b"
+        },
+        {
+          "x": 26,
+          "y": 14,
+          "color": "#ffe078"
+        },
+        {
+          "x": 27,
+          "y": 14,
+          "color": "#18181b"
+        },
+        {
+          "x": 28,
+          "y": 14,
+          "color": "#18181b"
+        },
+        {
+          "x": 29,
+          "y": 14,
+          "color": "#18181b"
+        },
+        {
+          "x": 11,
+          "y": 15,
+          "color": "#18181b"
+        },
+        {
+          "x": 12,
+          "y": 15,
+          "color": "#18181b"
+        },
+        {
+          "x": 13,
+          "y": 15,
+          "color": "#ffe078"
+        },
+        {
+          "x": 14,
+          "y": 15,
+          "color": "#ffe078"
+        },
+        {
+          "x": 15,
+          "y": 15,
+          "color": "#ffe078"
+        },
+        {
+          "x": 16,
+          "y": 15,
+          "color": "#f04438"
+        },
+        {
+          "x": 17,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 18,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 19,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 20,
+          "y": 15,
+          "color": "#ffe078"
+        },
+        {
+          "x": 21,
+          "y": 15,
+          "color": "#ffe078"
+        },
+        {
+          "x": 22,
+          "y": 15,
+          "color": "#ffe078"
+        },
+        {
+          "x": 23,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 24,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 25,
+          "y": 15,
+          "color": "#ffffff"
+        },
+        {
+          "x": 26,
+          "y": 15,
+          "color": "#f04438"
+        },
+        {
+          "x": 27,
+          "y": 15,
+          "color": "#ffe078"
+        },
+        {
+          "x": 28,
+          "y": 15,
+          "color": "#18181b"
+        },
+        {
+          "x": 11,
+          "y": 16,
+          "color": "#18181b"
+        },
+        {
+          "x": 12,
+          "y": 16,
+          "color": "#18181b"
+        },
+        {
+          "x": 13,
+          "y": 16,
+          "color": "#ffe078"
+        },
+        {
+          "x": 14,
+          "y": 16,
+          "color": "#ffe078"
+        },
+        {
+          "x": 15,
+          "y": 16,
+          "color": "#ffe078"
+        },
+        {
+          "x": 16,
+          "y": 16,
+          "color": "#f04438"
+        },
+        {
+          "x": 17,
+          "y": 16,
+          "color": "#ffe078"
+        },
+        {
+          "x": 18,
+          "y": 16,
+          "color": "#ffe078"
+        },
+        {
+          "x": 19,
+          "y": 16,
+          "color": "#18181b"
+        },
+        {
+          "x": 20,
+          "y": 16,
+          "color": "#f4a33e"
+        },
+        {
+          "x": 21,
+          "y": 16,
+          "color": "#f4a33e"
+        },
+        {
+          "x": 22,
+          "y": 16,
+          "color": "#f4a33e"
+        },
+        {
+          "x": 23,
+          "y": 16,
+          "color": "#f4a33e"
+        },
+        {
+          "x": 24,
+          "y": 16,
+          "color": "#18181b"
+        },
+        {
+          "x": 25,
+          "y": 16,
+          "color": "#ffe078"
+        },
+        {
+          "x": 26,
+          "y": 16,
+          "color": "#f04438"
+        },
+        {
+          "x": 27,
+          "y": 16,
+          "color": "#ffe078"
+        },
+        {
+          "x": 28,
+          "y": 16,
+          "color": "#18181b"
+        },
+        {
+          "x": 11,
+          "y": 17,
+          "color": "#18181b"
+        },
+        {
+          "x": 12,
+          "y": 17,
+          "color": "#18181b"
+        },
+        {
+          "x": 13,
+          "y": 17,
+          "color": "#18181b"
+        },
+        {
+          "x": 14,
+          "y": 17,
+          "color": "#ffe078"
+        },
+        {
+          "x": 15,
+          "y": 17,
+          "color": "#ffe078"
+        },
+        {
+          "x": 16,
+          "y": 17,
+          "color": "#ffe078"
+        },
+        {
+          "x": 17,
+          "y": 17,
+          "color": "#ffe078"
+        },
+        {
+          "x": 18,
+          "y": 17,
+          "color": "#ffe078"
+        },
+        {
+          "x": 19,
+          "y": 17,
+          "color": "#18181b"
+        },
+        {
+          "x": 20,
+          "y": 17,
+          "color": "#18181b"
+        },
+        {
+          "x": 21,
+          "y": 17,
+          "color": "#18181b"
+        },
+        {
+          "x": 22,
+          "y": 17,
+          "color": "#18181b"
+        },
+        {
+          "x": 23,
+          "y": 17,
+          "color": "#18181b"
+        },
+        {
+          "x": 24,
+          "y": 17,
+          "color": "#18181b"
+        },
+        {
+          "x": 25,
+          "y": 17,
+          "color": "#ffe078"
+        },
+        {
+          "x": 26,
+          "y": 17,
+          "color": "#ffe078"
+        },
+        {
+          "x": 27,
+          "y": 17,
+          "color": "#18181b"
+        },
+        {
+          "x": 28,
+          "y": 17,
+          "color": "#18181b"
+        },
+        {
+          "x": 10,
+          "y": 18,
+          "color": "#18181b"
+        },
+        {
+          "x": 11,
+          "y": 18,
+          "color": "#de813b"
+        },
+        {
+          "x": 12,
+          "y": 18,
+          "color": "#de813b"
+        },
+        {
+          "x": 13,
+          "y": 18,
+          "color": "#18181b"
+        },
+        {
+          "x": 14,
+          "y": 18,
+          "color": "#ffe078"
+        },
+        {
+          "x": 15,
+          "y": 18,
+          "color": "#ffe078"
+        },
+        {
+          "x": 16,
+          "y": 18,
+          "color": "#ffe078"
+        },
+        {
+          "x": 17,
+          "y": 18,
+          "color": "#ffe078"
+        },
+        {
+          "x": 18,
+          "y": 18,
+          "color": "#ffe078"
+        },
+        {
+          "x": 19,
+          "y": 18,
+          "color": "#ffe078"
+        },
+        {
+          "x": 20,
+          "y": 18,
+          "color": "#ffe078"
+        },
+        {
+          "x": 21,
+          "y": 18,
+          "color": "#ffe078"
+        },
+        {
+          "x": 22,
+          "y": 18,
+          "color": "#ffe078"
+        },
+        {
+          "x": 23,
+          "y": 18,
+          "color": "#ffe078"
+        },
+        {
+          "x": 24,
+          "y": 18,
+          "color": "#ffe078"
+        },
+        {
+          "x": 25,
+          "y": 18,
+          "color": "#ffe078"
+        },
+        {
+          "x": 26,
+          "y": 18,
+          "color": "#18181b"
+        },
+        {
+          "x": 9,
+          "y": 19,
+          "color": "#18181b"
+        },
+        {
+          "x": 10,
+          "y": 19,
+          "color": "#de813b"
+        },
+        {
+          "x": 11,
+          "y": 19,
+          "color": "#de813b"
+        },
+        {
+          "x": 12,
+          "y": 19,
+          "color": "#de813b"
+        },
+        {
+          "x": 13,
+          "y": 19,
+          "color": "#18181b"
+        },
+        {
+          "x": 14,
+          "y": 19,
+          "color": "#18181b"
+        },
+        {
+          "x": 15,
+          "y": 19,
+          "color": "#18181b"
+        },
+        {
+          "x": 16,
+          "y": 19,
+          "color": "#18181b"
+        },
+        {
+          "x": 17,
+          "y": 19,
+          "color": "#18181b"
+        },
+        {
+          "x": 18,
+          "y": 19,
+          "color": "#18181b"
+        },
+        {
+          "x": 19,
+          "y": 19,
+          "color": "#18181b"
+        },
+        {
+          "x": 20,
+          "y": 19,
+          "color": "#18181b"
+        },
+        {
+          "x": 21,
+          "y": 19,
+          "color": "#18181b"
+        },
+        {
+          "x": 22,
+          "y": 19,
+          "color": "#18181b"
+        },
+        {
+          "x": 23,
+          "y": 19,
+          "color": "#18181b"
+        },
+        {
+          "x": 24,
+          "y": 19,
+          "color": "#18181b"
+        },
+        {
+          "x": 25,
+          "y": 19,
+          "color": "#18181b"
+        },
+        {
+          "x": 26,
+          "y": 19,
+          "color": "#18181b"
+        },
+        {
+          "x": 27,
+          "y": 19,
+          "color": "#18181b"
+        },
+        {
+          "x": 9,
+          "y": 20,
+          "color": "#18181b"
+        },
+        {
+          "x": 10,
+          "y": 20,
+          "color": "#18181b"
+        },
+        {
+          "x": 11,
+          "y": 20,
+          "color": "#de813b"
+        },
+        {
+          "x": 12,
+          "y": 20,
+          "color": "#18181b"
+        },
+        {
+          "x": 13,
+          "y": 20,
+          "color": "#18181b"
+        },
+        {
+          "x": 14,
+          "y": 20,
+          "color": "#18181b"
+        },
+        {
+          "x": 15,
+          "y": 20,
+          "color": "#18181b"
+        },
+        {
+          "x": 16,
+          "y": 20,
+          "color": "#39393f"
+        },
+        {
+          "x": 17,
+          "y": 20,
+          "color": "#dedde1"
+        },
+        {
+          "x": 18,
+          "y": 20,
+          "color": "#dedde1"
+        },
+        {
+          "x": 19,
+          "y": 20,
+          "color": "#39393f"
+        },
+        {
+          "x": 20,
+          "y": 20,
+          "color": "#39393f"
+        },
+        {
+          "x": 21,
+          "y": 20,
+          "color": "#39393f"
+        },
+        {
+          "x": 22,
+          "y": 20,
+          "color": "#39393f"
+        },
+        {
+          "x": 23,
+          "y": 20,
+          "color": "#dedde1"
+        },
+        {
+          "x": 24,
+          "y": 20,
+          "color": "#dedde1"
+        },
+        {
+          "x": 25,
+          "y": 20,
+          "color": "#39393f"
+        },
+        {
+          "x": 26,
+          "y": 20,
+          "color": "#18181b"
+        },
+        {
+          "x": 27,
+          "y": 20,
+          "color": "#18181b"
+        },
+        {
+          "x": 28,
+          "y": 20,
+          "color": "#18181b"
+        },
+        {
+          "x": 29,
+          "y": 20,
+          "color": "#18181b"
+        },
+        {
+          "x": 9,
+          "y": 21,
+          "color": "#18181b"
+        },
+        {
+          "x": 10,
+          "y": 21,
+          "color": "#de813b"
+        },
+        {
+          "x": 11,
+          "y": 21,
+          "color": "#18181b"
+        },
+        {
+          "x": 12,
+          "y": 21,
+          "color": "#18181b"
+        },
+        {
+          "x": 13,
+          "y": 21,
+          "color": "#39393f"
+        },
+        {
+          "x": 14,
+          "y": 21,
+          "color": "#39393f"
+        },
+        {
+          "x": 15,
+          "y": 21,
+          "color": "#18181b"
+        },
+        {
+          "x": 16,
+          "y": 21,
+          "color": "#39393f"
+        },
+        {
+          "x": 17,
+          "y": 21,
+          "color": "#39393f"
+        },
+        {
+          "x": 18,
+          "y": 21,
+          "color": "#dedde1"
+        },
+        {
+          "x": 19,
+          "y": 21,
+          "color": "#39393f"
+        },
+        {
+          "x": 20,
+          "y": 21,
+          "color": "#39393f"
+        },
+        {
+          "x": 21,
+          "y": 21,
+          "color": "#39393f"
+        },
+        {
+          "x": 22,
+          "y": 21,
+          "color": "#39393f"
+        },
+        {
+          "x": 23,
+          "y": 21,
+          "color": "#dedde1"
+        },
+        {
+          "x": 24,
+          "y": 21,
+          "color": "#39393f"
+        },
+        {
+          "x": 25,
+          "y": 21,
+          "color": "#39393f"
+        },
+        {
+          "x": 26,
+          "y": 21,
+          "color": "#18181b"
+        },
+        {
+          "x": 27,
+          "y": 21,
+          "color": "#39393f"
+        },
+        {
+          "x": 28,
+          "y": 21,
+          "color": "#39393f"
+        },
+        {
+          "x": 29,
+          "y": 21,
+          "color": "#18181b"
+        },
+        {
+          "x": 9,
+          "y": 22,
+          "color": "#18181b"
+        },
+        {
+          "x": 10,
+          "y": 22,
+          "color": "#de813b"
+        },
+        {
+          "x": 11,
+          "y": 22,
+          "color": "#de813b"
+        },
+        {
+          "x": 12,
+          "y": 22,
+          "color": "#18181b"
+        },
+        {
+          "x": 13,
+          "y": 22,
+          "color": "#39393f"
+        },
+        {
+          "x": 14,
+          "y": 22,
+          "color": "#39393f"
+        },
+        {
+          "x": 15,
+          "y": 22,
+          "color": "#18181b"
+        },
+        {
+          "x": 16,
+          "y": 22,
+          "color": "#39393f"
+        },
+        {
+          "x": 17,
+          "y": 22,
+          "color": "#39393f"
+        },
+        {
+          "x": 18,
+          "y": 22,
+          "color": "#dedde1"
+        },
+        {
+          "x": 19,
+          "y": 22,
+          "color": "#39393f"
+        },
+        {
+          "x": 20,
+          "y": 22,
+          "color": "#39393f"
+        },
+        {
+          "x": 21,
+          "y": 22,
+          "color": "#39393f"
+        },
+        {
+          "x": 22,
+          "y": 22,
+          "color": "#39393f"
+        },
+        {
+          "x": 23,
+          "y": 22,
+          "color": "#dedde1"
+        },
+        {
+          "x": 24,
+          "y": 22,
+          "color": "#39393f"
+        },
+        {
+          "x": 25,
+          "y": 22,
+          "color": "#39393f"
+        },
+        {
+          "x": 26,
+          "y": 22,
+          "color": "#18181b"
+        },
+        {
+          "x": 27,
+          "y": 22,
+          "color": "#39393f"
+        },
+        {
+          "x": 28,
+          "y": 22,
+          "color": "#39393f"
+        },
+        {
+          "x": 29,
+          "y": 22,
+          "color": "#18181b"
+        },
+        {
+          "x": 10,
+          "y": 23,
+          "color": "#18181b"
+        },
+        {
+          "x": 11,
+          "y": 23,
+          "color": "#de813b"
+        },
+        {
+          "x": 12,
+          "y": 23,
+          "color": "#18181b"
+        },
+        {
+          "x": 13,
+          "y": 23,
+          "color": "#39393f"
+        },
+        {
+          "x": 14,
+          "y": 23,
+          "color": "#39393f"
+        },
+        {
+          "x": 15,
+          "y": 23,
+          "color": "#18181b"
+        },
+        {
+          "x": 16,
+          "y": 23,
+          "color": "#39393f"
+        },
+        {
+          "x": 17,
+          "y": 23,
+          "color": "#39393f"
+        },
+        {
+          "x": 18,
+          "y": 23,
+          "color": "#dedde1"
+        },
+        {
+          "x": 19,
+          "y": 23,
+          "color": "#39393f"
+        },
+        {
+          "x": 20,
+          "y": 23,
+          "color": "#dedde1"
+        },
+        {
+          "x": 21,
+          "y": 23,
+          "color": "#dedde1"
+        },
+        {
+          "x": 22,
+          "y": 23,
+          "color": "#39393f"
+        },
+        {
+          "x": 23,
+          "y": 23,
+          "color": "#dedde1"
+        },
+        {
+          "x": 24,
+          "y": 23,
+          "color": "#39393f"
+        },
+        {
+          "x": 25,
+          "y": 23,
+          "color": "#39393f"
+        },
+        {
+          "x": 26,
+          "y": 23,
+          "color": "#18181b"
+        },
+        {
+          "x": 27,
+          "y": 23,
+          "color": "#39393f"
+        },
+        {
+          "x": 28,
+          "y": 23,
+          "color": "#39393f"
+        },
+        {
+          "x": 29,
+          "y": 23,
+          "color": "#18181b"
+        },
+        {
+          "x": 11,
+          "y": 24,
+          "color": "#18181b"
+        },
+        {
+          "x": 12,
+          "y": 24,
+          "color": "#18181b"
+        },
+        {
+          "x": 13,
+          "y": 24,
+          "color": "#ffe078"
+        },
+        {
+          "x": 14,
+          "y": 24,
+          "color": "#ffe078"
+        },
+        {
+          "x": 15,
+          "y": 24,
+          "color": "#18181b"
+        },
+        {
+          "x": 16,
+          "y": 24,
+          "color": "#39393f"
+        },
+        {
+          "x": 17,
+          "y": 24,
+          "color": "#39393f"
+        },
+        {
+          "x": 18,
+          "y": 24,
+          "color": "#39393f"
+        },
+        {
+          "x": 19,
+          "y": 24,
+          "color": "#39393f"
+        },
+        {
+          "x": 20,
+          "y": 24,
+          "color": "#39393f"
+        },
+        {
+          "x": 21,
+          "y": 24,
+          "color": "#39393f"
+        },
+        {
+          "x": 22,
+          "y": 24,
+          "color": "#39393f"
+        },
+        {
+          "x": 23,
+          "y": 24,
+          "color": "#39393f"
+        },
+        {
+          "x": 24,
+          "y": 24,
+          "color": "#39393f"
+        },
+        {
+          "x": 25,
+          "y": 24,
+          "color": "#39393f"
+        },
+        {
+          "x": 26,
+          "y": 24,
+          "color": "#18181b"
+        },
+        {
+          "x": 27,
+          "y": 24,
+          "color": "#ffe078"
+        },
+        {
+          "x": 28,
+          "y": 24,
+          "color": "#ffe078"
+        },
+        {
+          "x": 29,
+          "y": 24,
+          "color": "#18181b"
+        },
+        {
+          "x": 15,
+          "y": 25,
+          "color": "#18181b"
+        },
+        {
+          "x": 16,
+          "y": 25,
+          "color": "#18181b"
+        },
+        {
+          "x": 17,
+          "y": 25,
+          "color": "#18181b"
+        },
+        {
+          "x": 18,
+          "y": 25,
+          "color": "#18181b"
+        },
+        {
+          "x": 19,
+          "y": 25,
+          "color": "#18181b"
+        },
+        {
+          "x": 22,
+          "y": 25,
+          "color": "#18181b"
+        },
+        {
+          "x": 23,
+          "y": 25,
+          "color": "#18181b"
+        },
+        {
+          "x": 24,
+          "y": 25,
+          "color": "#18181b"
+        },
+        {
+          "x": 25,
+          "y": 25,
+          "color": "#18181b"
+        },
+        {
+          "x": 26,
+          "y": 25,
+          "color": "#18181b"
+        },
+        {
+          "x": 15,
+          "y": 26,
+          "color": "#18181b"
+        },
+        {
+          "x": 16,
+          "y": 26,
+          "color": "#39393f"
+        },
+        {
+          "x": 17,
+          "y": 26,
+          "color": "#39393f"
+        },
+        {
+          "x": 18,
+          "y": 26,
+          "color": "#39393f"
+        },
+        {
+          "x": 19,
+          "y": 26,
+          "color": "#18181b"
+        },
+        {
+          "x": 22,
+          "y": 26,
+          "color": "#18181b"
+        },
+        {
+          "x": 23,
+          "y": 26,
+          "color": "#39393f"
+        },
+        {
+          "x": 24,
+          "y": 26,
+          "color": "#39393f"
+        },
+        {
+          "x": 25,
+          "y": 26,
+          "color": "#39393f"
+        },
+        {
+          "x": 26,
+          "y": 26,
+          "color": "#18181b"
+        }
+      ]
+    },
+    {
+      "id": "route",
+      "label": "连续走位",
+      "group": "detail",
+      "origin": "B 版连续走位",
+      "status": "已确认",
+      "type": "route",
+      "frames": [
+        {
+          "part": 0,
+          "label": "正面站定",
+          "rows": [
+            "",
+            "",
+            "",
+            "",
+            "...............#########",
+            ".............##hhhhhhhhh###",
+            ".............##hhhhhhhhh###",
+            "...........##hhhhhhhhhhhhhh##",
+            "...........##hhhhhhhhhhhhhh##",
+            "..........##hhhhhhhhyyyyhhhhh#",
+            "..........##hhhhhhhhyyyyhhhhh#",
+            "..........#hhhhssyyyyyyyhhhhh#",
+            "..........#hhsssswwwyyywwwhhh#",
+            "..........#hhssyyww#yyyww#hhh#",
+            "..........###ssyyww#yyyww#y###",
+            "...........##yyyrwwwyyywwwry#",
+            "...........##yyyryy#oooo#yry#",
+            "...........###yyyyy######yy##",
+            "..........#aa#yyyyyyyyyyyy#",
+            ".........#aaa###############",
+            ".........##a####bhhbbbbhhb####",
+            ".........#a##bb#bbhbbbbhbb#bb#",
+            ".........#aa#bb#bbhbbbbhbb#bb#",
+            "..........#a#bb#bbhbhhbhbb#bb#",
+            "...........##yy#bbbbbbbbbb#yy#",
+            "...............#####..#####",
+            "...............#bbb#..#bbb#",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "x": 16,
+          "y": 8,
+          "duration": 320
+        },
+        {
+          "part": 1,
+          "label": "第一步起步",
+          "rows": [
+            "",
+            "",
+            "",
+            "",
+            "...............#########",
+            ".............##hhhhhhhhh###",
+            ".............##hhhhhhhhh###",
+            "...........##hhhhhhhhhhhhhh##",
+            "...........##hhhhhhhhhhhhhh##",
+            "..........##hhhhhhhhyyyyhhhhh#",
+            "..........##hhhhhhhhyyyyhhhhh#",
+            "..........#hhhhssyyyyyyyhhhhh#",
+            "..........#hhsssswwwyyywwwhhh#",
+            "..........#hhssyyww#yyyww#hhh#",
+            "..........###ssyyww#yyyww#y###",
+            "...........##yyyrwwwyyywwwry#",
+            "...........##yyyryy#oooo#yry#",
+            "...........###yyyyy######yy##",
+            "..........#aa#yyyyyyyyyyyy#",
+            ".........#aaa###############",
+            ".........##a####bhhbbbbhhb####",
+            ".........#a##bb#bbhbbbbhbb#bb#",
+            ".........#aa#bb#bbhbbbbhbb#bb#",
+            "..........#a#bb#bbhbhhbhbb#bb#",
+            "...........##yy#bbbbbbbbbb#yy#",
+            "...............#####..#####",
+            "...............#bbb#..#bbb#",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "x": 16,
+          "y": 8,
+          "duration": 100
+        },
+        {
+          "part": 1,
+          "label": "第一步抬脚",
+          "rows": [
+            "",
+            "",
+            "",
+            "",
+            "...............#########",
+            ".............##hhhhhhhhh###",
+            ".............##hhhhhhhhh###",
+            "...........##hhhhhhhhhhhhhh##",
+            "...........##hhhhhhhhhhhhhh##",
+            "..........##hhhhhhhhyyyyhhhhh#",
+            "..........##hhhhhhhhyyyyhhhhh#",
+            "..........#hhhhssyyyyyyyhhhhh#",
+            "..........#hhsssswwwyyywwwhhh#",
+            "..........#hhssyyww#yyyww#hhh#",
+            "..........###ssyyww#yyyww#y###",
+            "...........##yyyrwwwyyywwwry#",
+            "...........##yyyryy#oooo#yry#",
+            "...........###yyyyy######yy##",
+            "..........#aa#yyyyyyyyyyyy#",
+            ".........#aaa###############",
+            ".........##a####bhhbbbbhhb####",
+            ".........#a##bb#bbhbbbbhb##bb#",
+            ".........#a#bb##bbhbbbbhb#bb#",
+            "..........##bb##bbhbhhbhb#yy#",
+            "...........#yy##bbbbbbbbb####",
+            "...........#####bbb#..#####",
+            "......................#bbb#",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "x": 16,
+          "y": 9,
+          "duration": 175
+        },
+        {
+          "part": 1,
+          "label": "第一步落地",
+          "rows": [
+            "",
+            "",
+            "",
+            "",
+            "...............#########",
+            ".............##hhhhhhhhh###",
+            ".............##hhhhhhhhh###",
+            "...........##hhhhhhhhhhhhhh##",
+            "...........##hhhhhhhhhhhhhh##",
+            "..........##hhhhhhhhyyyyhhhhh#",
+            "..........##hhhhhhhhyyyyhhhhh#",
+            "..........#hhhhssyyyyyyyhhhhh#",
+            "..........#hhsssswwwyyywwwhhh#",
+            "..........#hhssyyww#yyyww#hhh#",
+            "..........###ssyyww#yyyww#y###",
+            "...........##yyyrwwwyyywwwry#",
+            "...........##yyyryy#oooo#yry#",
+            "...........###yyyyy######yy##",
+            "..........#aa#yyyyyyyyyyyy#",
+            ".........#aaa###############",
+            ".........##a####bhhbbbbhhb####",
+            ".........#a##bb#bbhbbbbhbb#bb#",
+            ".........#aa#bb#bbhbbbbhbb#bb#",
+            "..........#a#bb#bbhbhhbhbb#bb#",
+            "...........##yy#bbbbbbbbbb#yy#",
+            "...............#####..#####",
+            "...............#bbb#..#bbb#",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "x": 16,
+          "y": 11,
+          "duration": 130
+        },
+        {
+          "part": 1,
+          "label": "第二步抬脚",
+          "rows": [
+            "",
+            "",
+            "",
+            "",
+            "...............#########",
+            ".............##hhhhhhhhh###",
+            ".............##hhhhhhhhh###",
+            "...........##hhhhhhhhhhhhhh##",
+            "...........##hhhhhhhhhhhhhh##",
+            "..........##hhhhhhhhyyyyhhhhh#",
+            "..........##hhhhhhhhyyyyhhhhh#",
+            "..........#hhhhssyyyyyyyhhhhh#",
+            "..........#hhsssswwwyyywwwhhh#",
+            "..........#hhssyyww#yyyww#hhh#",
+            "..........###ssyyww#yyyww#y###",
+            "...........##yyyrwwwyyywwwry#",
+            "...........##yyyryy#oooo#yry#",
+            "...........###yyyyy######yy##",
+            "..........#aa#yyyyyyyyyyyy#",
+            ".........#aaa###############",
+            ".........##a####bhhbbbbhhb####",
+            ".........#a##bb##bhbbbbhbb#bb##",
+            ".........#aa##bb#bhbbbbhbb##bb#",
+            "..........#a##yy#bhbhhbhbb##bb#",
+            "...........######bbbbbbbbb##yy#",
+            "...............#####..#bbb#####",
+            "...............#bbb#",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "x": 16,
+          "y": 12,
+          "duration": 175
+        },
+        {
+          "part": 1,
+          "label": "第二步落地",
+          "rows": [
+            "",
+            "",
+            "",
+            "",
+            "...............#########",
+            ".............##hhhhhhhhh###",
+            ".............##hhhhhhhhh###",
+            "...........##hhhhhhhhhhhhhh##",
+            "...........##hhhhhhhhhhhhhh##",
+            "..........##hhhhhhhhyyyyhhhhh#",
+            "..........##hhhhhhhhyyyyhhhhh#",
+            "..........#hhhhssyyyyyyyhhhhh#",
+            "..........#hhsssswwwyyywwwhhh#",
+            "..........#hhssyyww#yyyww#hhh#",
+            "..........###ssyyww#yyyww#y###",
+            "...........##yyyrwwwyyywwwry#",
+            "...........##yyyryy#oooo#yry#",
+            "...........###yyyyy######yy##",
+            "..........#aa#yyyyyyyyyyyy#",
+            ".........#aaa###############",
+            ".........##a####bhhbbbbhhb####",
+            ".........#a##bb#bbhbbbbhbb#bb#",
+            ".........#aa#bb#bbhbbbbhbb#bb#",
+            "..........#a#bb#bbhbhhbhbb#bb#",
+            "...........##yy#bbbbbbbbbb#yy#",
+            "...............#####..#####",
+            "...............#bbb#..#bbb#",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "x": 16,
+          "y": 14,
+          "duration": 125
+        },
+        {
+          "part": 2,
+          "label": "右斜面",
+          "rows": [
+            "",
+            "",
+            "",
+            "",
+            "...............#########",
+            ".............##hhhhhhhhh###",
+            "............##hhhhhhhhhhhhh#",
+            "...........##hhhhhhhhhhhhhhh#",
+            "...........#hhhhhhhhhhhhhhhh#",
+            "..........##hhhhhhhhhyyyyhhhh#",
+            "..........#hhhhhhhhhhyyyyhhhh#",
+            "..........#hhhhhssyyyyyyyhhhh#",
+            "..........#hhhsssyyywwwyyywwh#",
+            "..........#hhssyyyyyww#yyyw#y#",
+            "..........##hssyyyyyww#yyyw#y#",
+            "...........##ssyyyrywwwyyywwy#",
+            "............##yyyyryyy#oooo#y#",
+            "..........#####yyyyyyy######y#",
+            ".........#aaaa#yyyyyyyyyyyyy#",
+            "........#aaa################",
+            "........##aa#bbb#bb#bbhhbbh#",
+            "........#a###bbb#bb#bbbhbbh#",
+            "........#aaa#bbb#bb#bbbbbbh#",
+            ".........#aa#bbb#yy#bbbbbbb#",
+            "..........#################",
+            "..............#####..#####",
+            "..............#bbb#..#bbb#",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "x": 17,
+          "y": 14,
+          "duration": 180
+        },
+        {
+          "part": 2,
+          "label": "右侧面站稳",
+          "rows": [
+            "",
+            "",
+            "",
+            "",
+            "................#########",
+            ".............###hhhhhhhhh##",
+            "............##hhhhhhhhhhhhh#",
+            "............#hhhhhhhhhhhhhhh#",
+            "...........#hhhhhhhhhhhhhhhh#",
+            "..........##hhhhhhhhhhhhyyyy#",
+            "..........#hhhhhhhhhhhyyyyyy#",
+            "..........#hhhhhhhhhssyyyyyy#",
+            "..........#hhhhhhhsssyyywwwy#",
+            "..........#hhhhhsssyyyyyww#y#",
+            "..........##hhhssyyyyyyyww#y#",
+            "...........##hssyyyyyryywwwy###",
+            "..........#####yyyyyyryyyy#ooo#",
+            ".........#aaa##yyyyyyyyyyy####",
+            "........#aaa#a##yyyyyyyyyyy#",
+            "........##aa#a#############",
+            "........#a####bbb#bb#bbbbh#",
+            "........#aaa##bbb#bb#bbbbh#",
+            ".........#aa##bbb#bb#bbbbh#",
+            "..........####bbb#yy#bbbbb#",
+            "..............############",
+            "..............#####..#####",
+            "..............#bbb#..#bbb#",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "x": 17,
+          "y": 14,
+          "duration": 160
+        },
+        {
+          "part": 3,
+          "label": "第一步伸脚",
+          "rows": [
+            "",
+            "",
+            "",
+            "",
+            "................#########",
+            ".............###hhhhhhhhh##",
+            "............##hhhhhhhhhhhhh#",
+            "............#hhhhhhhhhhhhhhh#",
+            "...........#hhhhhhhhhhhhhhhh#",
+            "..........##hhhhhhhhhhhhyyyy#",
+            "..........#hhhhhhhhhhhyyyyyy#",
+            "..........#hhhhhhhhhssyyyyyy#",
+            "..........#hhhhhhhsssyyywwwy#",
+            "..........#hhhhhsssyyyyyww#y#",
+            "..........##hhhssyyyyyyyww#y#",
+            "...........##hssyyyyyryywwwy###",
+            "..........#####yyyyyyryyyy#ooo#",
+            ".........#aaa##yyyyyyyyyyy####",
+            "........#aaa#a##yyyyyyyyyyy#",
+            "........##aa#a#############",
+            "........#a####bbb#bb#bbbbh###",
+            "........#aaa##bb#bb#bbbbbh#b#",
+            ".........#aa##b#bb#bbbbbbh#bb#",
+            "..........####b#yy#bbbbbbb#yy#",
+            "..............################",
+            ".............##bb#...#bbb##",
+            "...............#bb#...#bbbb#",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "x": 17,
+          "y": 14,
+          "duration": 180
+        },
+        {
+          "part": 3,
+          "label": "第一步支撑",
+          "rows": [
+            "",
+            "",
+            "",
+            "",
+            "................#########",
+            ".............###hhhhhhhhh##",
+            "............##hhhhhhhhhhhhh#",
+            "............#hhhhhhhhhhhhhhh#",
+            "...........#hhhhhhhhhhhhhhhh#",
+            "..........##hhhhhhhhhhhhyyyy#",
+            "..........#hhhhhhhhhhhyyyyyy#",
+            "..........#hhhhhhhhhssyyyyyy#",
+            "..........#hhhhhhhsssyyywwwy#",
+            "..........#hhhhhsssyyyyyww#y#",
+            "..........##hhhssyyyyyyyww#y#",
+            "...........##hssyyyyyryywwwy###",
+            "..........#####yyyyyyryyyy#ooo#",
+            ".........#aaa##yyyyyyyyyyy####",
+            "........#aaa#a##yyyyyyyyyyy#",
+            "........##aa#a#############",
+            "........#a####bbb#bb#bbbbh##",
+            "........#aaa##bbb#bb#bbbbh#b#",
+            ".........#aa##bbb#bb#bbbbh#b#",
+            "..........####bbb#yy#bbbbb#y#",
+            "..............###############",
+            "................#b#bbb##",
+            "...................#bbbb#",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "x": 20,
+          "y": 14,
+          "duration": 155
+        },
+        {
+          "part": 3,
+          "label": "第二步伸脚",
+          "rows": [
+            "",
+            "",
+            "",
+            "",
+            "................#########",
+            ".............###hhhhhhhhh##",
+            "............##hhhhhhhhhhhhh#",
+            "............#hhhhhhhhhhhhhhh#",
+            "...........#hhhhhhhhhhhhhhhh#",
+            "..........##hhhhhhhhhhhhyyyy#",
+            "..........#hhhhhhhhhhhyyyyyy#",
+            "..........#hhhhhhhhhssyyyyyy#",
+            "..........#hhhhhhhsssyyywwwy#",
+            "..........#hhhhhsssyyyyyww#y#",
+            "..........##hhhssyyyyyyyww#y#",
+            "...........##hssyyyyyryywwwy###",
+            "..........#####yyyyyyryyyy#ooo#",
+            ".........#aaa##yyyyyyyyyyy####",
+            "........#aaa#a##yyyyyyyyyyy#",
+            "........##aa#a#############",
+            "........#a####bbb#bb#bbbbh#",
+            "........#aaa##bbbb#bb#bbbh#",
+            ".........#aa##bbbbb#bb#bbh#",
+            "..........####bbbbb#yy#bbb#",
+            "..............############",
+            "..............##bb##.#bb##",
+            "..............#bbbb#.#bb#",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "x": 25,
+          "y": 14,
+          "duration": 180
+        },
+        {
+          "part": 3,
+          "label": "第二步支撑",
+          "rows": [
+            "",
+            "",
+            "",
+            "",
+            "................#########",
+            ".............###hhhhhhhhh##",
+            "............##hhhhhhhhhhhhh#",
+            "............#hhhhhhhhhhhhhhh#",
+            "...........#hhhhhhhhhhhhhhhh#",
+            "..........##hhhhhhhhhhhhyyyy#",
+            "..........#hhhhhhhhhhhyyyyyy#",
+            "..........#hhhhhhhhhssyyyyyy#",
+            "..........#hhhhhhhsssyyywwwy#",
+            "..........#hhhhhsssyyyyyww#y#",
+            "..........##hhhssyyyyyyyww#y#",
+            "...........##hssyyyyyryywwwy###",
+            "..........#####yyyyyyryyyy#ooo#",
+            ".........#aaa##yyyyyyyyyyy####",
+            "........#aaa#a##yyyyyyyyyyy#",
+            "........##aa#a#############",
+            "........#a####bbb#bb#bbbbh#",
+            "........#aaa##bbb#bb#bbbbh#",
+            ".........#aa##bbb#bb#bbbbh#",
+            "..........####bbb#yy#bbbbb#",
+            "..............#############",
+            "..................#bbbb#",
+            "..................#bb#",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "x": 28,
+          "y": 14,
+          "duration": 150
+        },
+        {
+          "part": 3,
+          "label": "右侧面收脚",
+          "rows": [
+            "",
+            "",
+            "",
+            "",
+            "................#########",
+            ".............###hhhhhhhhh##",
+            "............##hhhhhhhhhhhhh#",
+            "............#hhhhhhhhhhhhhhh#",
+            "...........#hhhhhhhhhhhhhhhh#",
+            "..........##hhhhhhhhhhhhyyyy#",
+            "..........#hhhhhhhhhhhyyyyyy#",
+            "..........#hhhhhhhhhssyyyyyy#",
+            "..........#hhhhhhhsssyyywwwy#",
+            "..........#hhhhhsssyyyyyww#y#",
+            "..........##hhhssyyyyyyyww#y#",
+            "...........##hssyyyyyryywwwy###",
+            "..........#####yyyyyyryyyy#ooo#",
+            ".........#aaa##yyyyyyyyyyy####",
+            "........#aaa#a##yyyyyyyyyyy#",
+            "........##aa#a#############",
+            "........#a####bbb#bb#bbbbh#",
+            "........#aaa##bbb#bb#bbbbh#",
+            ".........#aa##bbb#bb#bbbbh#",
+            "..........####bbb#yy#bbbbb#",
+            "..............############",
+            "..............#####..#####",
+            "..............#bbb#..#bbb#",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "x": 28,
+          "y": 14,
+          "duration": 140
+        },
+        {
+          "part": 4,
+          "label": "斜背面",
+          "rows": [
+            "",
+            "",
+            "",
+            "",
+            "...............#########",
+            ".............###hhhhhhhhh##",
+            "............##hhhhhhhhhhhhh#",
+            "............#hhhhhhhhhhhhhhh#",
+            "...........#hhhhhhhhhhhhhhhh#",
+            "..........##hhhhhhhhhhhhhhhh#",
+            "..........#hhhhhhhhhhhhhhhhhh#",
+            "..........#hhhhhhhhhhhhhhhhhs#",
+            "..........#hhhhhhhhhhhhhhhssy#",
+            "..........#hhhhhhhhhhhhhhssyy#",
+            "..........##shhhhhhhhhhsssyyy#",
+            "...........##sshhhhhhssssyyyy#",
+            "............##ssssssssssyyyy#",
+            ".............##ssssssssyyyy#",
+            ".............###ssssss#yyy#",
+            "............#aaa#aa########",
+            "............##aa#aa###bb####",
+            "............#a########bb#bb#",
+            "............#aaa#aa###bb#bb#",
+            "............##aa#a#b##yy#bb#",
+            ".............#######b####b#",
+            "..............#####..#####",
+            "..............#bbb#..#bbb#",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "x": 28,
+          "y": 14,
+          "duration": 180
+        },
+        {
+          "part": 4,
+          "label": "背面站稳",
+          "rows": [
+            "",
+            "",
+            "",
+            "",
+            "...............#########",
+            ".............##hhhhhhhhh###",
+            "............##hhhhhhhhhhhhh#",
+            "...........##hhhhhhhhhhhhhh##",
+            "...........##hhhhhhhhhhhhhh##",
+            "..........##hhhhhhhhhhhhhhhhh#",
+            "..........#hhhhhhhhhhhhhhhhhh#",
+            "..........#hhhhhhhhhhhhhhhhhh#",
+            "..........#hhhhhhhhhhhhhhhhhh#",
+            "..........#hhhhhhhhhhhhhhhhhs#",
+            "..........##sshhhhhhhhhhhhhss#",
+            "...........##sshhhhhhhhhssss#",
+            "............#ssssshhhhhsssss#",
+            ".............#sssss####ssss#",
+            ".............##sss#aaaa#s##",
+            ".............#####aaa#aa###",
+            "...........########aa#aa#####",
+            "...........#bb#bb#a#######bb#",
+            "...........#bb#bb#aaa#aa##bb#",
+            "...........#bb#bbb#aa#a#b#bb#",
+            "...........#yy#bbbb####bb#yy#",
+            "..............#####..#####",
+            "..............#bbb#..#bbb#",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "x": 28,
+          "y": 14,
+          "duration": 160
+        },
+        {
+          "part": 5,
+          "label": "第一步抬脚",
+          "rows": [
+            "",
+            "",
+            "",
+            "",
+            "...............#########",
+            ".............##hhhhhhhhh###",
+            "............##hhhhhhhhhhhhh#",
+            "...........##hhhhhhhhhhhhhh##",
+            "...........##hhhhhhhhhhhhhh##",
+            "..........##hhhhhhhhhhhhhhhhh#",
+            "..........#hhhhhhhhhhhhhhhhhh#",
+            "..........#hhhhhhhhhhhhhhhhhh#",
+            "..........#hhhhhhhhhhhhhhhhhh#",
+            "..........#hhhhhhhhhhhhhhhhhs#",
+            "..........##sshhhhhhhhhhhhhss#",
+            "...........##sshhhhhhhhhssss#",
+            "............#ssssshhhhhsssss#",
+            ".............#sssss####ssss#",
+            ".............##sss#aaaa#s##",
+            ".............#####aaa#aa###",
+            "...........#bb#####aa#aa##bb#",
+            "...........#bb#bb#a#######bb#",
+            "..........#bb##bb#aaa#aa##yy#",
+            "..........#bb##bbb#aa#a#b####",
+            "..........#yy##bbbb####bb#",
+            "..............#bb#...#####",
+            ".....................#bbb#",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "x": 28,
+          "y": 14,
+          "duration": 165
+        },
+        {
+          "part": 5,
+          "label": "第一步落地",
+          "rows": [
+            "",
+            "",
+            "",
+            "",
+            "...............#########",
+            ".............##hhhhhhhhh###",
+            "............##hhhhhhhhhhhhh#",
+            "...........##hhhhhhhhhhhhhh##",
+            "...........##hhhhhhhhhhhhhh##",
+            "..........##hhhhhhhhhhhhhhhhh#",
+            "..........#hhhhhhhhhhhhhhhhhh#",
+            "..........#hhhhhhhhhhhhhhhhhh#",
+            "..........#hhhhhhhhhhhhhhhhhh#",
+            "..........#hhhhhhhhhhhhhhhhhs#",
+            "..........##sshhhhhhhhhhhhhss#",
+            "...........##sshhhhhhhhhssss#",
+            "............#ssssshhhhhsssss#",
+            ".............#sssss####ssss#",
+            ".............##sss#aaaa#s##",
+            ".............#####aaa#aa###",
+            "...........#bb#####aa#aa##bb#",
+            "...........#bb#bb#a#######bb#",
+            "...........#bb#bb#aaa#aa##bb#",
+            "...........#yy#bbb#aa#a#b#yy#",
+            "...........####bbbb####bb####",
+            "...............######bb#",
+            "...............#bbb#",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "x": 28,
+          "y": 12,
+          "duration": 150
+        },
+        {
+          "part": 5,
+          "label": "第二步抬脚",
+          "rows": [
+            "",
+            "",
+            "",
+            "",
+            "...............#########",
+            ".............##hhhhhhhhh###",
+            "............##hhhhhhhhhhhhh#",
+            "...........##hhhhhhhhhhhhhh##",
+            "...........##hhhhhhhhhhhhhh##",
+            "..........##hhhhhhhhhhhhhhhhh#",
+            "..........#hhhhhhhhhhhhhhhhhh#",
+            "..........#hhhhhhhhhhhhhhhhhh#",
+            "..........#hhhhhhhhhhhhhhhhhh#",
+            "..........#hhhhhhhhhhhhhhhhhs#",
+            "..........##sshhhhhhhhhhhhhss#",
+            "...........##sshhhhhhhhhssss#",
+            "............#ssssshhhhhsssss#",
+            ".............#sssss####ssss#",
+            ".............##sss#aaaa#s##",
+            ".............#####aaa#aa###",
+            "...........#bb#####aa#aa##bb#",
+            "...........#bb#bb#a#######bb#",
+            "...........#yy#bb#aaa#aa###bb#",
+            "...........####bbb#aa#a#b##bb#",
+            "..............#bbbb####bb##yy#",
+            "..............#####...#bb#",
+            "..............#bbb#",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "x": 28,
+          "y": 10,
+          "duration": 165
+        },
+        {
+          "part": 5,
+          "label": "第二步落地",
+          "rows": [
+            "",
+            "",
+            "",
+            "",
+            "...............#########",
+            ".............##hhhhhhhhh###",
+            "............##hhhhhhhhhhhhh#",
+            "...........##hhhhhhhhhhhhhh##",
+            "...........##hhhhhhhhhhhhhh##",
+            "..........##hhhhhhhhhhhhhhhhh#",
+            "..........#hhhhhhhhhhhhhhhhhh#",
+            "..........#hhhhhhhhhhhhhhhhhh#",
+            "..........#hhhhhhhhhhhhhhhhhh#",
+            "..........#hhhhhhhhhhhhhhhhhs#",
+            "..........##sshhhhhhhhhhhhhss#",
+            "...........##sshhhhhhhhhssss#",
+            "............#ssssshhhhhsssss#",
+            ".............#sssss####ssss#",
+            ".............##sss#aaaa#s##",
+            ".............#####aaa#aa###",
+            "...........#bb#####aa#aa##bb#",
+            "...........#bb#bb#a#######bb#",
+            "...........#bb#bb#aaa#aa##bb#",
+            "...........#yy#bbb#aa#a#b#yy#",
+            "...........####bbbb####bb####",
+            "................#bb######",
+            "....................#bbb#",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "x": 28,
+          "y": 8,
+          "duration": 150
+        },
+        {
+          "part": 6,
+          "label": "背面停住",
+          "rows": [
+            "",
+            "",
+            "",
+            "",
+            "...............#########",
+            ".............##hhhhhhhhh###",
+            "............##hhhhhhhhhhhhh#",
+            "...........##hhhhhhhhhhhhhh##",
+            "...........##hhhhhhhhhhhhhh##",
+            "..........##hhhhhhhhhhhhhhhhh#",
+            "..........#hhhhhhhhhhhhhhhhhh#",
+            "..........#hhhhhhhhhhhhhhhhhh#",
+            "..........#hhhhhhhhhhhhhhhhhh#",
+            "..........#hhhhhhhhhhhhhhhhhs#",
+            "..........##sshhhhhhhhhhhhhss#",
+            "...........##sshhhhhhhhhssss#",
+            "............#ssssshhhhhsssss#",
+            ".............#sssss####ssss#",
+            ".............##sss#aaaa#s##",
+            ".............#####aaa#aa###",
+            "...........########aa#aa#####",
+            "...........#bb#bb#a#######bb#",
+            "...........#bb#bb#aaa#aa##bb#",
+            "...........#bb#bbb#aa#a#b#bb#",
+            "...........#yy#bbbb####bb#yy#",
+            "..............#####..#####",
+            "..............#bbb#..#bbb#",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "x": 28,
+          "y": 8,
+          "duration": 380
+        }
+      ]
+    },
+    {
+      "id": "sit",
+      "label": "一屁股坐地",
+      "group": "detail",
+      "origin": "B 版坐地与递手",
+      "status": "已确认",
+      "type": "sequence",
+      "frames": [
+        {
+          "rows": [
+            "....................................",
+            "....................................",
+            "....................................",
+            "....................................",
+            "................#########...........",
+            ".............###hhhhhhhhh##.........",
+            "............##hhhhhhhhhhhhh#........",
+            "............#hhhhhhhhhhhhhhh#.......",
+            "...........#hhhhhhhhhhhhhhhh#.......",
+            "..........##hhhhhhhhhhhhyyyy#.......",
+            "..........#hhhhhhhhhhhyyyyyy#.......",
+            "..........#hhhhhhhhhssyyyyyy#.......",
+            "..........#hhhhhhhsssyyywwwy#.......",
+            "..........#hhhhhsssyyyyyww#y#.......",
+            "..........##hhhssyyyyyyyww#y#.......",
+            "...........##hssyyyyyryywwwy###.....",
+            "..........#####yyyyyyryyyy#ooo#.....",
+            ".........#aaa##yyyyyyyyyyy####......",
+            "........#aa#aa##yyyyyyyyyyy#........",
+            "........#aa#aa#############.........",
+            "........######bbb#bb#bbbbh#.........",
+            "........#aa#a#bbb#bb#bbbbh#.........",
+            ".........#a#a#bbb#bb#bbbbh#.........",
+            "..........####bbb#yy#bbbbb#.........",
+            "..............############..........",
+            "..............#####..#####..........",
+            "..............#bbb#..#bbb#..........",
+            "....................................",
+            "....................................",
+            "....................................",
+            "....................................",
+            "...................................."
+          ],
+          "ms": 380,
+          "caption": "站立"
+        },
+        {
+          "rows": [
+            "....................................",
+            "....................................",
+            "....................................",
+            "....................................",
+            "....................................",
+            "....................................",
+            "................#########...........",
+            ".............###hhhhhhhhh##.........",
+            "............##hhhhhhhhhhhhh#........",
+            "............#hhhhhhhhhhhhhhh#.......",
+            "...........#hhhhhhhhhhhhhhhh#.......",
+            "..........##hhhhhhhhhhhhyyyy#.......",
+            "..........#hhhhhhhhhhhyyyyyy#.......",
+            "..........#hhhhhhhhhssyyyyyy#.......",
+            "..........#hhhhhhhsssyyywwwy#.......",
+            "..........#hhhhhsssyyyyyww#y#.......",
+            "..........##hhhssyyyyyyyww#y#.......",
+            "...........##hssyyyyyryywwwy###.....",
+            "..........#####yyyyyyryyyy#ooo#.....",
+            ".........#aaa##yyyyyyyyyyy####......",
+            "........#aa#aa##yyyyyyyyyyy#........",
+            "........#aa#aa#############.........",
+            "........######bbb#bb#bbbbh#.........",
+            "........#aa#a#bbb#bb#bbbbh#.##......",
+            ".........#a#a#bbb#bb#bbbbh###b#.....",
+            "..........####bbb#yy#bbbbbbbbb#.....",
+            "..............#################.....",
+            "....................................",
+            "....................................",
+            "....................................",
+            "....................................",
+            "...................................."
+          ],
+          "ms": 550,
+          "caption": "坐实"
+        }
+      ]
+    },
+    {
+      "id": "offer",
+      "label": "俯身递手",
+      "group": "detail",
+      "origin": "B 版坐地与递手",
+      "status": "已确认",
+      "type": "sequence",
+      "frames": [
+        {
+          "rows": [
+            "",
+            "",
+            "",
+            "",
+            "...............#########",
+            ".............##hhhhhhhhh###",
+            "............#hhhhhhhhhhhhh##",
+            "...........#hhhhhhhhhhhhhhh#",
+            "...........#hhhhhhhhhhhhhhhh#",
+            "...........#yyyyhhhhhhhhhhhh##",
+            "...........#yyyyyyhhhhhhhhhhh#",
+            "...........#yyyyyysshhhhhhhhh#",
+            "...........#ywwwyyyssshhhhhhh#",
+            "...........#y#wwyyyyyssshhhhh#",
+            "...........#y#wwyyyyyyysshhh##",
+            ".........###ywwwyyryyyyyssh##",
+            ".........#ooo#yyyyryyyyyy#####",
+            "..........####yyyyyyyyyyy##aaa#",
+            "............#yyyyyyyyyyy##aa#aa#",
+            ".............#############aa#aa#",
+            ".............#hbbbb#bb#bbb######",
+            ".............#hbbbb#bb#bbb#a#aa#",
+            ".............#hbbbb#bb#bbb#a#a#",
+            ".............#bbbbb#yy#bbb####",
+            "..............############",
+            "..............#####..#####",
+            "..............#bbb#..#bbb#",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "ms": 380,
+          "caption": "站立"
+        },
+        {
+          "rows": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "..............#########",
+            "............##hhhhhhhhh###",
+            "...........#hhhhhhhhhhhhh##",
+            "..........#hhhhhhhhhhhhhhh#",
+            "..........#hhhhhhhhhhhhhhhh#",
+            "..........#yyyyhhhhhhhhhhhh##",
+            "..........#yyyyyyhhhhhhhhhhh#",
+            "..........#yyyyyysshhhhhhhhh#",
+            "..........#ywwwyyyssshhhhhhh#",
+            "..........#y#wwyyyyyssshhhhh#",
+            "..........#y#wwyyyyyyysshhh##",
+            "........###ywwwyyryyyyyssh##",
+            "........#ooo#yyyyryyyyyy#####a#",
+            ".........####yyyyyyyyyyy#.aa#aa#",
+            "...........#yyyy######y##.aa#aa#",
+            "............#####bbbb####b######",
+            "............##bbbbbb##b#bb#a#aa#",
+            "............#yybb####bb#bb#a#a#",
+            "............#######bbbb#bb####",
+            "..............############",
+            "..............#####..#####",
+            "..............#bbb#..#bbb#",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "ms": 180,
+          "caption": "俯身"
+        },
+        {
+          "rows": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "..............#########",
+            "............##hhhhhhhhh###",
+            "...........#hhhhhhhhhhhhh##",
+            "..........#hhhhhhhhhhhhhhh#",
+            "..........#hhhhhhhhhhhhhhhh#",
+            "..........#yyyyhhhhhhhhhhhh##",
+            "..........#yyyyyyhhhhhhhhhhh#",
+            "..........#yyyyyysshhhhhhhhh#",
+            "..........#ywwwyyyssshhhhhhh#",
+            "..........#y#wwyyyyyssshhhhh#",
+            "..........#y#wwyyyyyyysshhh##",
+            "........###ywwwyyryyyyyssh##",
+            "........#ooo#yyyyryyyyyy#####a#",
+            ".........####yyyyyyyyyyy#.aa#aa#",
+            "...........#y########yy##.aa#aa#",
+            "...........###bbbbbb#####b######",
+            ".........###bbbb#####bb#bb#a#aa#",
+            "........#yybbb###b#bbbb#bb#a#a#",
+            "........#######bbb#bbbb#bb####",
+            "..............############",
+            "..............#####..#####",
+            "..............#bbb#..#bbb#",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "ms": 550,
+          "caption": "递出手"
+        }
+      ]
+    },
+    {
+      "id": "together",
+      "label": "坐地与递手同框",
+      "group": "detail",
+      "origin": "B 版坐地与递手",
+      "status": "已确认",
+      "type": "sequence",
+      "frames": [
+        {
+          "rows": [
+            "....................................",
+            "....................................",
+            "....................................",
+            "....................................",
+            "................#########...........",
+            ".............###hhhhhhhhh##.........",
+            "............##hhhhhhhhhhhhh#........",
+            "............#hhhhhhhhhhhhhhh#.......",
+            "...........#hhhhhhhhhhhhhhhh#.......",
+            "..........##hhhhhhhhhhhhyyyy#.......",
+            "..........#hhhhhhhhhhhyyyyyy#.......",
+            "..........#hhhhhhhhhssyyyyyy#.......",
+            "..........#hhhhhhhsssyyywwwy#.......",
+            "..........#hhhhhsssyyyyyww#y#.......",
+            "..........##hhhssyyyyyyyww#y#.......",
+            "...........##hssyyyyyryywwwy###.....",
+            "..........#####yyyyyyryyyy#ooo#.....",
+            ".........#aaa##yyyyyyyyyyy####......",
+            "........#aa#aa##yyyyyyyyyyy#........",
+            "........#aa#aa#############.........",
+            "........######bbb#bb#bbbbh#.........",
+            "........#aa#a#bbb#bb#bbbbh#.........",
+            ".........#a#a#bbb#bb#bbbbh#.........",
+            "..........####bbb#yy#bbbbb#.........",
+            "..............############..........",
+            "..............#####..#####..........",
+            "..............#bbb#..#bbb#..........",
+            "....................................",
+            "....................................",
+            "....................................",
+            "....................................",
+            "...................................."
+          ],
+          "extra": [
+            "",
+            "",
+            "",
+            "",
+            "...............#########",
+            ".............##hhhhhhhhh###",
+            "............#hhhhhhhhhhhhh##",
+            "...........#hhhhhhhhhhhhhhh#",
+            "...........#hhhhhhhhhhhhhhhh#",
+            "...........#yyyyhhhhhhhhhhhh##",
+            "...........#yyyyyyhhhhhhhhhhh#",
+            "...........#yyyyyysshhhhhhhhh#",
+            "...........#ywwwyyyssshhhhhhh#",
+            "...........#y#wwyyyyyssshhhhh#",
+            "...........#y#wwyyyyyyysshhh##",
+            ".........###ywwwyyryyyyyssh##",
+            ".........#ooo#yyyyryyyyyy#####",
+            "..........####yyyyyyyyyyy##aaa#",
+            "............#yyyyyyyyyyy##aa#aa#",
+            ".............#############aa#aa#",
+            ".............#hbbbb#bb#bbb######",
+            ".............#hbbbb#bb#bbb#a#aa#",
+            ".............#hbbbb#bb#bbb#a#a#",
+            ".............#bbbbb#yy#bbb####",
+            "..............############",
+            "..............#####..#####",
+            "..............#bbb#..#bbb#",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "ms": 380,
+          "caption": "两人站立"
+        },
+        {
+          "rows": [
+            "....................................",
+            "....................................",
+            "....................................",
+            "....................................",
+            "....................................",
+            "....................................",
+            "................#########...........",
+            ".............###hhhhhhhhh##.........",
+            "............##hhhhhhhhhhhhh#........",
+            "............#hhhhhhhhhhhhhhh#.......",
+            "...........#hhhhhhhhhhhhhhhh#.......",
+            "..........##hhhhhhhhhhhhyyyy#.......",
+            "..........#hhhhhhhhhhhyyyyyy#.......",
+            "..........#hhhhhhhhhssyyyyyy#.......",
+            "..........#hhhhhhhsssyyywwwy#.......",
+            "..........#hhhhhsssyyyyyww#y#.......",
+            "..........##hhhssyyyyyyyww#y#.......",
+            "...........##hssyyyyyryywwwy###.....",
+            "..........#####yyyyyyryyyy#ooo#.....",
+            ".........#aaa##yyyyyyyyyyy####......",
+            "........#aa#aa##yyyyyyyyyyy#........",
+            "........#aa#aa#############.........",
+            "........######bbb#bb#bbbbh#.........",
+            "........#aa#a#bbb#bb#bbbbh#.##......",
+            ".........#a#a#bbb#bb#bbbbh###b#.....",
+            "..........####bbb#yy#bbbbbbbbb#.....",
+            "..............#################.....",
+            "....................................",
+            "....................................",
+            "....................................",
+            "....................................",
+            "...................................."
+          ],
+          "extra": [
+            "",
+            "",
+            "",
+            "",
+            "...............#########",
+            ".............##hhhhhhhhh###",
+            "............#hhhhhhhhhhhhh##",
+            "...........#hhhhhhhhhhhhhhh#",
+            "...........#hhhhhhhhhhhhhhhh#",
+            "...........#yyyyhhhhhhhhhhhh##",
+            "...........#yyyyyyhhhhhhhhhhh#",
+            "...........#yyyyyysshhhhhhhhh#",
+            "...........#ywwwyyyssshhhhhhh#",
+            "...........#y#wwyyyyyssshhhhh#",
+            "...........#y#wwyyyyyyysshhh##",
+            ".........###ywwwyyryyyyyssh##",
+            ".........#ooo#yyyyryyyyyy#####",
+            "..........####yyyyyyyyyyy##aaa#",
+            "............#yyyyyyyyyyy##aa#aa#",
+            ".............#############aa#aa#",
+            ".............#hbbbb#bb#bbb######",
+            ".............#hbbbb#bb#bbb#a#aa#",
+            ".............#hbbbb#bb#bbb#a#a#",
+            ".............#bbbbb#yy#bbb####",
+            "..............############",
+            "..............#####..#####",
+            "..............#bbb#..#bbb#",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "ms": 450,
+          "caption": "左边坐地"
+        },
+        {
+          "rows": [
+            "....................................",
+            "....................................",
+            "....................................",
+            "....................................",
+            "....................................",
+            "....................................",
+            "................#########...........",
+            ".............###hhhhhhhhh##.........",
+            "............##hhhhhhhhhhhhh#........",
+            "............#hhhhhhhhhhhhhhh#.......",
+            "...........#hhhhhhhhhhhhhhhh#.......",
+            "..........##hhhhhhhhhhhhyyyy#.......",
+            "..........#hhhhhhhhhhhyyyyyy#.......",
+            "..........#hhhhhhhhhssyyyyyy#.......",
+            "..........#hhhhhhhsssyyywwwy#.......",
+            "..........#hhhhhsssyyyyyww#y#.......",
+            "..........##hhhssyyyyyyyww#y#.......",
+            "...........##hssyyyyyryywwwy###.....",
+            "..........#####yyyyyyryyyy#ooo#.....",
+            ".........#aaa##yyyyyyyyyyy####......",
+            "........#aa#aa##yyyyyyyyyyy#........",
+            "........#aa#aa#############.........",
+            "........######bbb#bb#bbbbh#.........",
+            "........#aa#a#bbb#bb#bbbbh#.##......",
+            ".........#a#a#bbb#bb#bbbbh###b#.....",
+            "..........####bbb#yy#bbbbbbbbb#.....",
+            "..............#################.....",
+            "....................................",
+            "....................................",
+            "....................................",
+            "....................................",
+            "...................................."
+          ],
+          "extra": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "..............#########",
+            "............##hhhhhhhhh###",
+            "...........#hhhhhhhhhhhhh##",
+            "..........#hhhhhhhhhhhhhhh#",
+            "..........#hhhhhhhhhhhhhhhh#",
+            "..........#yyyyhhhhhhhhhhhh##",
+            "..........#yyyyyyhhhhhhhhhhh#",
+            "..........#yyyyyysshhhhhhhhh#",
+            "..........#ywwwyyyssshhhhhhh#",
+            "..........#y#wwyyyyyssshhhhh#",
+            "..........#y#wwyyyyyyysshhh##",
+            "........###ywwwyyryyyyyssh##",
+            "........#ooo#yyyyryyyyyy#####a#",
+            ".........####yyyyyyyyyyy#.aa#aa#",
+            "...........#yyyy######y##.aa#aa#",
+            "............#####bbbb####b######",
+            "............##bbbbbb##b#bb#a#aa#",
+            "............#yybb####bb#bb#a#a#",
+            "............#######bbbb#bb####",
+            "..............############",
+            "..............#####..#####",
+            "..............#bbb#..#bbb#",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "ms": 180,
+          "caption": "右边俯身"
+        },
+        {
+          "rows": [
+            "....................................",
+            "....................................",
+            "....................................",
+            "....................................",
+            "....................................",
+            "....................................",
+            "................#########...........",
+            ".............###hhhhhhhhh##.........",
+            "............##hhhhhhhhhhhhh#........",
+            "............#hhhhhhhhhhhhhhh#.......",
+            "...........#hhhhhhhhhhhhhhhh#.......",
+            "..........##hhhhhhhhhhhhyyyy#.......",
+            "..........#hhhhhhhhhhhyyyyyy#.......",
+            "..........#hhhhhhhhhssyyyyyy#.......",
+            "..........#hhhhhhhsssyyywwwy#.......",
+            "..........#hhhhhsssyyyyyww#y#.......",
+            "..........##hhhssyyyyyyyww#y#.......",
+            "...........##hssyyyyyryywwwy###.....",
+            "..........#####yyyyyyryyyy#ooo#.....",
+            ".........#aaa##yyyyyyyyyyy####......",
+            "........#aa#aa##yyyyyyyyyyy#........",
+            "........#aa#aa#############.........",
+            "........######bbb#bb#bbbbh#.........",
+            "........#aa#a#bbb#bb#bbbbh#.##......",
+            ".........#a#a#bbb#bb#bbbbh###b#.....",
+            "..........####bbb#yy#bbbbbbbbb#.....",
+            "..............#################.....",
+            "....................................",
+            "....................................",
+            "....................................",
+            "....................................",
+            "...................................."
+          ],
+          "extra": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "..............#########",
+            "............##hhhhhhhhh###",
+            "...........#hhhhhhhhhhhhh##",
+            "..........#hhhhhhhhhhhhhhh#",
+            "..........#hhhhhhhhhhhhhhhh#",
+            "..........#yyyyhhhhhhhhhhhh##",
+            "..........#yyyyyyhhhhhhhhhhh#",
+            "..........#yyyyyysshhhhhhhhh#",
+            "..........#ywwwyyyssshhhhhhh#",
+            "..........#y#wwyyyyyssshhhhh#",
+            "..........#y#wwyyyyyyysshhh##",
+            "........###ywwwyyryyyyyssh##",
+            "........#ooo#yyyyryyyyyy#####a#",
+            ".........####yyyyyyyyyyy#.aa#aa#",
+            "...........#y########yy##.aa#aa#",
+            "...........###bbbbbb#####b######",
+            ".........###bbbb#####bb#bb#a#aa#",
+            "........#yybbb###b#bbbb#bb#a#a#",
+            "........#######bbb#bbbb#bb####",
+            "..............############",
+            "..............#####..#####",
+            "..............#bbb#..#bbb#",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "ms": 550,
+          "caption": "右边递手"
+        }
+      ]
+    }
+  ]
+}

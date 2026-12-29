@@ -1,0 +1,40 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>B 版 · 转到背面</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f6f5f2;color:#242423;font:15px/1.5 system-ui,sans-serif}main{max-width:980px;margin:auto;padding:24px}h1{font-size:25px;margin:0 0 14px}h2{font-size:17px;margin:22px 0 9px}.stage,button,select{background:#fff;border:1px solid #dedbd5;border-radius:8px}.stage{text-align:center;padding:12px}canvas{display:block;margin:auto;image-rendering:pixelated;max-width:100%;height:auto}.stage strong{font-size:15px}.controls{display:flex;justify-content:center;align-items:center;gap:10px;padding:10px;flex-wrap:wrap}button,select{font:inherit;padding:6px 12px;color:inherit;cursor:pointer}button:hover,button:focus-visible,select:focus-visible{border-color:#696456}.frames{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:7px}.frames button{padding:3px 0 8px}.frames button[aria-pressed=true]{outline:2px solid #585246;outline-offset:-2px}.frames canvas{width:144px}a{color:#504e48}p{color:#55534e}@media(max-width:650px){main{padding:16px 10px}.frames{grid-template-columns:repeat(3,minmax(0,1fr))}}
+</style></head><body><main><h1>B 版 · 转到背面</h1>
+<div class="stage"><canvas id="main" width="288" height="256" aria-label="转身主画面"></canvas><strong id="label"></strong></div>
+<div class="controls"><button id="play">播放转身</button><label>速度 <select id="speed"><option value="1">原速</option><option value="2">半速</option></select></label></div>
+<h2>逐帧查看</h2><div class="frames" id="poses"></div></main>
+<script>
+const frames=[["","","","","...............#########",".............##hhhhhhhhh###",".............##hhhhhhhhh###","...........##hhhhhhhhhhhhhh##","...........##hhhhhhhhhhhhhh##","..........##hhhhhhhhyyyyhhhhh#","..........##hhhhhhhhyyyyhhhhh#","..........#hhhhssyyyyyyyhhhhh#","..........#hhsssswwwyyywwwhhh#","..........#hhssyyww#yyyww#hhh#","..........###ssyyww#yyyww#y###","...........##yyyrwwwyyywwwry#","...........##yyyryy#oooo#yry#","...........###yyyyy######yy##","..........#aa#yyyyyyyyyyyy#",".........#aaa###############",".........##a####bhhbbbbhhb####",".........#a##bb#bbhbbbbhbb#bb#",".........#aa#bb#bbhbbbbhbb#bb#","..........#a#bb#bbhbhhbhbb#bb#","...........##yy#bbbbbbbbbb#yy#","...............#####..#####","...............#bbb#..#bbb#","","","","",""],["","","","","...............#########",".............##hhhhhhhhh###","............##hhhhhhhhhhhhh#","...........##hhhhhhhhhhhhhhh#","...........#hhhhhhhhhhhhhhhh#","..........##hhhhhhhhhyyyyhhhh#","..........#hhhhhhhhhhyyyyhhhh#","..........#hhhhhssyyyyyyyhhhh#","..........#hhhsssyyywwwyyywwh#","..........#hhssyyyyyww#yyyw#y#","..........##hssyyyyyww#yyyw#y#","...........##ssyyyrywwwyyywwy#","............##yyyyryyy#oooo#y#","..........#####yyyyyyy######y#",".........#aaaa#yyyyyyyyyyyyy#","........#aaa################","........##aa#bbb#bb#bbhhbbh#","........#a###bbb#bb#bbbhbbh#","........#aaa#bbb#bb#bbbbbbh#",".........#aa#bbb#yy#bbbbbbb#","..........#################","..............#####..#####","..............#bbb#..#bbb#","","","","",""],["","","","","................#########",".............###hhhhhhhhh##","............##hhhhhhhhhhhhh#","............#hhhhhhhhhhhhhhh#","...........#hhhhhhhhhhhhhhhh#","..........##hhhhhhhhhhhhyyyy#","..........#hhhhhhhhhhhyyyyyy#","..........#hhhhhhhhhssyyyyyy#","..........#hhhhhhhsssyyywwwy#","..........#hhhhhsssyyyyyww#y#","..........##hhhssyyyyyyyww#y#","...........##hssyyyyyryywwwy###","..........#####yyyyyyryyyy#ooo#",".........#aaa##yyyyyyyyyyy####","........#aaa#a##yyyyyyyyyyy#","........##aa#a#############","........#a####bbb#bb#bbbbh#","........#aaa##bbb#bb#bbbbh#",".........#aa##bbb#bb#bbbbh#","..........####bbb#yy#bbbbb#","..............############","..............#####..#####","..............#bbb#..#bbb#","","","","",""],["","","","","...............#########",".............###hhhhhhhhh##","............##hhhhhhhhhhhhh#","............#hhhhhhhhhhhhhhh#","...........#hhhhhhhhhhhhhhhh#","..........##hhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhs#","..........#hhhhhhhhhhhhhhhssy#","..........#hhhhhhhhhhhhhhssyy#","..........##shhhhhhhhhhsssyyy#","...........##sshhhhhhssssyyyy#","............##ssssssssssyyyy#",".............##ssssssssyyyy#",".............###ssssss#yyy#","............#aaa#aa########","............##aa#aa###bb####","............#a########bb#bb#","............#aaa#aa###bb#bb#","............##aa#a#b##yy#bb#",".............#######b####b#","..............#####..#####","..............#bbb#..#bbb#","","","","",""],["","","","","...............#########",".............##hhhhhhhhh###","............##hhhhhhhhhhhhh#","...........##hhhhhhhhhhhhhh##","...........##hhhhhhhhhhhhhh##","..........##hhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhs#","..........##sshhhhhhhhhhhhhss#","...........##sshhhhhhhhhssss#","............#ssssshhhhhsssss#",".............#sssss####ssss#",".............##sss#aaaa#s##",".............#####aaa#aa###","...........########aa#aa#####","...........#bb#bb#a#######bb#","...........#bb#bb#aaa#aa##bb#","...........#bb#bbb#aa#a#b#bb#","...........#yy#bbbb####bb#yy#","..............#####..#####","..............#bbb#..#bbb#","","","","",""]], palette={"#": "#18181b", "h": "#dedde1", "s": "#a6a5ae", "y": "#ffe078", "w": "#ffffff", "r": "#f04438", "o": "#f4a33e", "a": "#de813b", "b": "#39393f"};
+const labels=['正面','右斜面','右侧面','斜背面','背面'];
+const hold=[240,180,180,180];
+const byId=id=>document.getElementById(id);
+let timer, active=0, playing=false;
+function paint(c,i){
+ const g=c.getContext('2d'),scale=c.width/36;
+ g.clearRect(0,0,c.width,c.height);
+ frames[i].forEach((row,y)=>[...row].forEach((code,x)=>{
+  if(code!=='.'){g.fillStyle=palette[code];g.fillRect(x*scale,y*scale,scale,scale);}
+ }));
+}
+function show(i){
+ active=i;paint(byId('main'),i);
+ byId('label').textContent=(i+1)+' / 5　'+labels[i];
+ [...byId('poses').children].forEach((b,j)=>b.setAttribute('aria-pressed',i===j));
+}
+function stop(){
+ clearTimeout(timer);playing=false;
+ byId('play').textContent=active===4?'重播转身':'播放转身';
+}
+function advance(i){
+ show(i);
+ if(i===4){stop();return;}
+ timer=setTimeout(()=>advance(i+1),hold[i]*Number(byId('speed').value));
+}
+for(const [i,label] of labels.entries()){
+ const b=document.createElement('button'),c=document.createElement('canvas');c.width=144;c.height=128;
+ paint(c,i);b.append(c,document.createTextNode(label));b.onclick=()=>{show(i);stop()};byId('poses').append(b);
+}
+byId('play').onclick=()=>{if(playing){stop();return;}playing=true;byId('play').textContent='暂停';advance(active===4?0:active);};
+show(0);
+</script></body></html>

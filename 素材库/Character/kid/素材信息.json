@@ -1,0 +1,86 @@
+{
+  "id": "pixel-kid",
+  "name": "你家娃（棕发、浅蓝上衣）",
+  "category": "IP",
+  "grid": [
+    24,
+    23
+  ],
+  "palette": {
+    "#": {
+      "hex": "#18181b",
+      "role": ""
+    },
+    "b": {
+      "hex": "#a8805f",
+      "role": ""
+    },
+    "h": {
+      "hex": "#ffe078",
+      "role": ""
+    },
+    "s": {
+      "hex": "#6cb6e8",
+      "role": ""
+    },
+    "e": {
+      "hex": "#ffffff",
+      "role": ""
+    },
+    "w": {
+      "hex": "#7d5a40",
+      "role": ""
+    },
+    "g": {
+      "hex": "#de813b",
+      "role": ""
+    },
+    "y": {
+      "hex": "#39393f",
+      "role": ""
+    },
+    "o": {
+      "hex": "#f04438",
+      "role": ""
+    },
+    "k": {
+      "hex": "#f4a33e",
+      "role": ""
+    }
+  },
+  "rows": [
+    "......#########.........",
+    "....##bbbbbbbbb###......",
+    "....##bbbbbbbbb###......",
+    "..##bbbbbbbbbbbbbb##....",
+    "..##bbbbbbbbbbbbbb##....",
+    ".##bbbbbbbbhhhhbbbbb#...",
+    ".##bbbbbbbbhhhhbbbbb#...",
+    ".#bbbbwwhhhhhhhbbbbb#...",
+    ".#bbwwwweeehhheeebbb#...",
+    ".#bbwwhhee#hhhee#bbb#...",
+    ".###wwhhee#hhhee#h###...",
+    "..##hhhoeeehhheeeoh#....",
+    "..##hhhohh#kkkk#hoh#....",
+    "..###hhhhh######hh##....",
+    ".#gg#hhhhhhhhhhhh#......",
+    "#ggg###############.....",
+    "##g####seessssees####...",
+    "#g##ss#ssessssess#ss#...",
+    "#gg#ss#ssessssess#ss#...",
+    ".#g#ss#sseseesess#ss#...",
+    "..##hh#ssssssssss#hh#...",
+    "......#####..#####......",
+    "......#yyy#..#yyy#......"
+  ],
+  "用途": "AI 调侃「你家娃」的小孩：front 正面、left 朝左、walk_left_* 向左走。所有帧同一裁切框，脚底对齐，可直接逐帧播放",
+  "来源": "和懂AI女生恋爱 · group4.kid_pose + KID_PAL",
+  "帧": [
+    "front",
+    "left",
+    "walk_left_0",
+    "walk_left_1",
+    "walk_left_2",
+    "walk_left_3"
+  ]
+}

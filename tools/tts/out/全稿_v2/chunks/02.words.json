@@ -1,0 +1,97 @@
+[
+ {
+  "word": "第",
+  "startTime": 0.24,
+  "endTime": 0.36
+ },
+ {
+  "word": "二",
+  "startTime": 0.36,
+  "endTime": 0.48
+ },
+ {
+  "word": "天",
+  "startTime": 0.48,
+  "endTime": 0.64
+ },
+ {
+  "word": "你",
+  "startTime": 0.64,
+  "endTime": 0.84
+ },
+ {
+  "endTime": 0.96,
+  "word": "兴",
+  "startTime": 0.88
+ },
+ {
+  "startTime": 1.12,
+  "endTime": 1.28,
+  "word": "冲"
+ },
+ {
+  "endTime": 1.36,
+  "word": "冲",
+  "startTime": 1.32
+ },
+ {
+  "word": "建",
+  "startTime": 1.52,
+  "endTime": 1.64
+ },
+ {
+  "word": "个",
+  "startTime": 1.68,
+  "endTime": 1.84
+ },
+ {
+  "word": "造",
+  "startTime": 1.84,
+  "endTime": 2
+ },
+ {
+  "word": "神",
+  "startTime": 2.04,
+  "endTime": 2.24
+ },
+ {
+  "word": "计",
+  "startTime": 2.24,
+  "endTime": 2.4
+ },
+ {
+  "word": "划",
+  "startTime": 2.4,
+  "endTime": 2.56
+ },
+ {
+  "word": "项",
+  "startTime": 2.56,
+  "endTime": 2.76
+ },
+ {
+  "word": "目",
+  "startTime": 2.76,
+  "endTime": 2.88
+ },
+ {
+  "word": "文",
+  "startTime": 2.88,
+  "endTime": 3.04
+ },
+ {
+  "word": "件",
+  "startTime": 3.04,
+  "endTime": 3.08
+ },
+ {
+  "word": "夹",
+  "startTime": 3.08,
+  "endTime": 3.28
+ },
+ {
+  "word": "，",
+  "startTime": 3.28,
+  "endTime": 3.28
+ }
+]

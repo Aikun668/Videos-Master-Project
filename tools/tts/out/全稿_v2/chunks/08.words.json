@@ -1,0 +1,42 @@
+[
+ {
+  "endTime": 0.44,
+  "word": "最",
+  "startTime": 0.2
+ },
+ {
+  "word": "后",
+  "startTime": 0.44,
+  "endTime": 0.56
+ },
+ {
+  "word": "什",
+  "startTime": 0.6,
+  "endTime": 0.76
+ },
+ {
+  "word": "么",
+  "startTime": 0.76,
+  "endTime": 0.84
+ },
+ {
+  "word": "也",
+  "startTime": 0.84,
+  "endTime": 0.96
+ },
+ {
+  "word": "没",
+  "startTime": 0.96,
+  "endTime": 1.12
+ },
+ {
+  "endTime": 1.32,
+  "word": "做",
+  "startTime": 1.12
+ },
+ {
+  "word": "。",
+  "startTime": 1.32,
+  "endTime": 1.32
+ }
+]

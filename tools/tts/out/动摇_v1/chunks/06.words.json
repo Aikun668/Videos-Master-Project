@@ -1,0 +1,42 @@
+[
+ {
+  "startTime": 0.13,
+  "endTime": 0.37,
+  "word": "其"
+ },
+ {
+  "word": "实",
+  "startTime": 0.37,
+  "endTime": 0.53
+ },
+ {
+  "word": "早",
+  "startTime": 0.57,
+  "endTime": 0.77
+ },
+ {
+  "word": "就",
+  "startTime": 0.77,
+  "endTime": 0.93
+ },
+ {
+  "endTime": 1.09,
+  "word": "动",
+  "startTime": 1.01
+ },
+ {
+  "word": "摇",
+  "startTime": 1.29,
+  "endTime": 1.37
+ },
+ {
+  "word": "了",
+  "startTime": 1.49,
+  "endTime": 1.65
+ },
+ {
+  "endTime": 1.65,
+  "word": "。",
+  "startTime": 1.65
+ }
+]

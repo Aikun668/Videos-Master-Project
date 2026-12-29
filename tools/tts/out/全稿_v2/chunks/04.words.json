@@ -1,0 +1,67 @@
+[
+ {
+  "endTime": 0.36,
+  "word": "当",
+  "startTime": 0.12
+ },
+ {
+  "startTime": 0.36,
+  "endTime": 0.48,
+  "word": "你"
+ },
+ {
+  "word": "又",
+  "startTime": 0.48,
+  "endTime": 0.68
+ },
+ {
+  "word": "想",
+  "startTime": 0.68,
+  "endTime": 0.84
+ },
+ {
+  "word": "做",
+  "startTime": 0.84,
+  "endTime": 1.04
+ },
+ {
+  "word": "个",
+  "startTime": 1.08,
+  "endTime": 1.24
+ },
+ {
+  "startTime": 1.24,
+  "endTime": 1.4,
+  "word": "人"
+ },
+ {
+  "word": "网",
+  "startTime": 1.4,
+  "endTime": 1.64
+ },
+ {
+  "word": "站",
+  "startTime": 1.64,
+  "endTime": 1.76
+ },
+ {
+  "word": "的",
+  "startTime": 1.84,
+  "endTime": 1.96
+ },
+ {
+  "word": "时",
+  "startTime": 1.96,
+  "endTime": 2.04
+ },
+ {
+  "word": "候",
+  "startTime": 2.04,
+  "endTime": 2.12
+ },
+ {
+  "word": "，",
+  "startTime": 2.12,
+  "endTime": 2.12
+ }
+]

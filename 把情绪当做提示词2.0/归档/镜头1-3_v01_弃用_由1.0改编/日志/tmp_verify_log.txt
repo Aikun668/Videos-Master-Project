@@ -1,0 +1,33 @@
+{'track': 'sfx_only', 'event': 'sfx_slam_1', 'expected_audio_time': 5.24, 'expected_visual_time': 5.24, 'detected_time': 5.241, 'delta_vs_visual_anchor_frames': 0.03, 'pass_1frame': True}
+{'track': 'sfx_only', 'event': 'sfx_slam_2', 'expected_audio_time': 7.16, 'expected_visual_time': 7.16, 'detected_time': 7.1673, 'delta_vs_visual_anchor_frames': 0.22, 'pass_1frame': True}
+{'track': 'sfx_only', 'event': 'sfx_slam_3(提前1帧)', 'expected_audio_time': 8.0867, 'expected_visual_time': 8.12, 'detected_time': 8.0947, 'delta_vs_visual_anchor_frames': -0.76, 'pass_1frame': True}
+{'track': 'sfx_only', 'event': 'sfx_sigh_slump', 'expected_audio_time': 10.12, 'expected_visual_time': 10.12, 'detected_time': 10.1565, 'delta_vs_visual_anchor_frames': 1.09, 'pass_1frame': False}
+{'track': 'final_mix', 'event': 'sfx_slam_1', 'expected_audio_time': 5.24, 'expected_visual_time': 5.24, 'detected_time': 5.241, 'delta_vs_visual_anchor_frames': 0.03, 'pass_1frame': True}
+{'track': 'final_mix', 'event': 'sfx_slam_2', 'expected_audio_time': 7.16, 'expected_visual_time': 7.16, 'detected_time': 6.9822, 'delta_vs_visual_anchor_frames': -5.33, 'pass_1frame': False}
+{'track': 'final_mix', 'event': 'sfx_slam_3(提前1帧)', 'expected_audio_time': 8.0867, 'expected_visual_time': 8.12, 'detected_time': 7.909, 'delta_vs_visual_anchor_frames': -6.33, 'pass_1frame': False}
+{'track': 'final_mix', 'event': 'sfx_sigh_slump', 'expected_audio_time': 10.12, 'expected_visual_time': 10.12, 'detected_time': 10.1877, 'delta_vs_visual_anchor_frames': 2.03, 'pass_1frame': False}
+Traceback (most recent call last):
+  File "D:\My_Grand_Projects2026\Videos-Master-Project\把情绪当做提示词2.0\scripts\verify_audio_cues.py", line 67, in <module>
+    main()
+  File "D:\My_Grand_Projects2026\Videos-Master-Project\把情绪当做提示词2.0\scripts\verify_audio_cues.py", line 61, in main
+    (root / '视频/检查/音效卡点核对.json').write_text(json.dumps(report, ensure_ascii=False, indent=1), encoding='utf8')
+                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Anaconda\Lib\json\__init__.py", line 238, in dumps
+    **kw).encode(obj)
+          ^^^^^^^^^^^
+  File "D:\Anaconda\Lib\json\encoder.py", line 202, in encode
+    chunks = list(chunks)
+             ^^^^^^^^^^^^
+  File "D:\Anaconda\Lib\json\encoder.py", line 430, in _iterencode
+    yield from _iterencode_list(o, _current_indent_level)
+  File "D:\Anaconda\Lib\json\encoder.py", line 326, in _iterencode_list
+    yield from chunks
+  File "D:\Anaconda\Lib\json\encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "D:\Anaconda\Lib\json\encoder.py", line 439, in _iterencode
+    o = _default(o)
+        ^^^^^^^^^^^
+  File "D:\Anaconda\Lib\json\encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type bool_ is not JSON serializable
+EXIT=1

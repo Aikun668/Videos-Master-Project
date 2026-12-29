@@ -1,0 +1,89 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>风格一 · 镜09 · 原则成了主人</title>
+<script src="common.js"></script>
+<body></body>
+<script>
+// 风格一：电影剪影 · 体积光 —— 冷灰蓝，顶光，大面积暗部，胶片颗粒
+const g = statueGeometry(540, 620);
+const r = rng(3);
+
+const links = chainLinks(548, 1712, 640, 1762, 742, 1738, 14, 8)
+  .map(l => `<ellipse cx="${l.x}" cy="${l.y}" rx="${l.rx}" ry="${l.ry}" transform="rotate(${l.ang} ${l.x} ${l.y})" fill="none" stroke="#7d8a8f" stroke-width="3"/>`).join('');
+
+let fog = '';
+for (let i = 0; i < 16; i++) {
+  fog += `<ellipse cx="${r() * 1080}" cy="${1500 + r() * 320}" rx="${220 + r() * 260}" ry="${30 + r() * 40}" fill="#9fb3bb" opacity="${0.04 + r() * 0.05}" filter="url(#blur30)"/>`;
+}
+
+let dust = '';
+for (let i = 0; i < 140; i++) {
+  const y = r() * 1600, spread = 110 + y * 0.3;
+  dust += `<circle cx="${540 + (r() - 0.5) * 2 * spread}" cy="${y}" r="${0.8 + r() * 1.8}" fill="#dfe8ea" opacity="${0.12 + r() * 0.4}"/>`;
+}
+
+// 鞭子：从拳头垂下，在人物头顶上方打一个弧
+const whip = 'M905,1060 C950,1250 800,1330 720,1370 C620,1420 500,1390 455,1450 C420,1500 480,1530 540,1505';
+
+mount(`
+<defs>
+  ${reliefFilter('relief', { azimuth: 270, elevation: 28, color: '#cbd8dc', surface: 20, spec: 0.35, ambient: 0.2, noise: 0.05, diffuse: 1.5 })}
+  <filter id="blur30" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="30"/></filter>
+  <filter id="blur8" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  <linearGradient id="cone" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#d9e6ea" stop-opacity=".26"/><stop offset=".7" stop-color="#9fb6bd" stop-opacity=".07"/><stop offset="1" stop-color="#9fb6bd" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="falloff" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#05070a" stop-opacity="0"/><stop offset=".18" stop-color="#05070a" stop-opacity=".05"/>
+    <stop offset=".4" stop-color="#05070a" stop-opacity=".62"/><stop offset=".56" stop-color="#05070a" stop-opacity=".96"/>
+    <stop offset=".75" stop-color="#05070a" stop-opacity=".93"/><stop offset="1" stop-color="#05070a" stop-opacity=".7"/>
+  </linearGradient>
+  <radialGradient id="pool" cx=".5" cy=".5" r=".5">
+    <stop offset="0" stop-color="#c6d6db" stop-opacity=".45"/><stop offset="1" stop-color="#c6d6db" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="vig" cx=".5" cy=".45" r=".75">
+    <stop offset=".45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".85"/>
+  </radialGradient>
+  <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#07090b" stop-opacity="0"/><stop offset=".3" stop-color="#0d1215"/><stop offset="1" stop-color="#121a1d"/>
+  </linearGradient>
+  <linearGradient id="whipLit" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#1b2124"/><stop offset=".6" stop-color="#3a4549"/><stop offset="1" stop-color="#7f9196"/>
+  </linearGradient>
+</defs>
+
+<rect width="1080" height="1920" fill="#07090b"/>
+<rect y="1300" width="1080" height="620" fill="url(#floor)"/>
+
+<!-- 雕像：高度图 + 顶光 -->
+<g filter="url(#relief)">${statueHeightmap(g)}</g>
+
+
+<!-- 顶光的明暗衰减 -->
+<rect width="1080" height="1920" fill="url(#falloff)"/>
+
+<!-- 鞭子在衰减层之上，越接近人物越被地面光照亮 -->
+<path d="${whip}" fill="none" stroke="#0e1214" stroke-width="10" stroke-linecap="round"/>
+<path d="${whip}" fill="none" stroke="url(#whipLit)" stroke-width="3" stroke-linecap="round" transform="translate(-3,-3)"/>
+
+<polygon points="440,0 640,0 980,1560 100,1560" fill="url(#cone)" filter="url(#blur30)"/>
+${dust}
+
+<!-- 地面 -->
+${fog}
+<ellipse cx="540" cy="1715" rx="320" ry="72" fill="url(#pool)"/>
+${links}
+<g transform="translate(742,1738)">
+  <polygon points="-52,-8 40,-22 64,4 -28,18" fill="#161c1f"/>
+  <polygon points="-52,-8 40,-22 40,-38 -52,-24" fill="#5c6a70"/>
+  <polygon points="40,-22 64,4 64,-12 40,-38" fill="#2a3236"/>
+</g>
+${renderBackFigure(FIG.backStandParts, { x: 540, y: 1716, s: 0.68, fill: '#0a0d0f' })}
+<path d="M526,1554 Q540,1546 554,1554" stroke="#a9bcc2" stroke-width="2" fill="none" opacity=".7"/>
+<path d="M509,1578 Q540,1566 571,1578" stroke="#a9bcc2" stroke-width="2" fill="none" opacity=".45"/>
+
+<rect width="1080" height="1920" fill="url(#vig)"/>
+<rect width="1080" height="1920" fill="#16323d" opacity=".3" style="mix-blend-mode:soft-light"/>
+${grainLayer('grain', 0.22)}
+`);
+</script>

@@ -1,0 +1,148 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>风格一 · 镜01 · 深夜书桌</title>
+<script src="common.js"></script>
+<script src="s1kit.js"></script>
+<body></body>
+<script>
+// 风格一：深夜书桌 —— 侧面，冷台灯，墙上便利贴，人物趴在桌上
+const pal = S1_PALETTE.act1;
+
+const farY = 1200, frontY = 1250;
+const deskL = 80, deskR = 1020;
+const LX = 731, LY = 943;          // 灯罩开口（光锥顶点）
+const targetX = 560, targetY = 1200;
+const coneAngle = Math.atan2(targetX - LX, targetY - LY) * 180 / Math.PI;
+const PX = 570, PY = 1170;         // 人物局部坐标原点（头部附近）
+
+function wallNotes() {
+  const rnd = rng(8);
+  const colorsFar = ['#14191c', '#181e22', '#1a2226'];
+  const colorsNear = ['#3a4a50', '#4c5d64', '#5e7078', '#6a7d84', '#334045'];
+  const lampX = 731, lampY = 1020, R = 620;
+  const rows = 6, y0 = 70, y1 = 1130;
+  let s = '';
+  for (let row = 0; row < rows; row++) {
+    const yBase = y0 + (row + 0.5) * (y1 - y0) / rows + (rnd() - 0.5) * 16;
+    const n = 7 + Math.floor(rnd() * 3);
+    for (let i = 0; i < n; i++) {
+      const x = 50 + (i + 0.5 + (rnd() - 0.5) * 0.35) * (1030 - 50) / n;
+      const y = yBase + (rnd() - 0.5) * 20;
+      if (y > farY - 16) continue;
+      const w = 70 + rnd() * 40;
+      const h = 70 + rnd() * 40;
+      const rot = (rnd() - 0.5) * 12;
+      const d = Math.hypot(x - lampX, y - lampY);
+      const near = 1 - Math.min(1, d / R);
+      const palette = near > 0.4 ? colorsNear : colorsFar;
+      const c = palette[Math.floor(rnd() * palette.length)];
+      const o = 0.16 + near * 0.78;
+      const peel = rnd() < 0.16;
+      let body = `<rect x="${-w / 2}" y="${-h / 2}" width="${w}" height="${h}" fill="${c}"/>`;
+      let tri = '';
+      if (peel) {
+        const fold = Math.min(w, h) * 0.22;
+        const tfill = near > 0.4 ? '#c5d2d6' : '#3a454a';
+        body = `<path d="M${-w / 2},${-h / 2} L${w / 2 - fold},${-h / 2} L${w / 2},${-h / 2 + fold} L${w / 2},${h / 2} L${-w / 2},${h / 2} Z" fill="${c}"/>`;
+        tri = `<path d="M${w / 2 - fold},${-h / 2} L${w / 2 - fold * 0.15},${-h / 2 - fold * 0.4} L${w / 2},${-h / 2 + fold} Z" fill="${tfill}"/>`;
+      }
+      s += `<g transform="translate(${x},${y}) rotate(${rot})" opacity="${o}">
+        <rect x="${-w / 2 + 3}" y="${-h / 2 + 3}" width="${w}" height="${h}" fill="#000" opacity=".35" filter="url(#noteSh)"/>
+        ${body}${tri}
+      </g>`;
+    }
+  }
+  return s;
+}
+
+const fig = renderSlumpDesk(FIG_S1.slumpDesk, { x: PX, y: PY, s: 1, fill: '#0a0d0f' });
+const paper = FIG_S1.slumpDesk.paper;
+
+mount(`
+<defs>
+  ${s1Defs()}
+  <linearGradient id="deskFace" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#1a2226"/>
+    <stop offset="1" stop-color="#10161a"/>
+  </linearGradient>
+  <radialGradient id="pool" cx=".5" cy=".5" r=".5">
+    <stop offset="0" stop-color="#c6d6db" stop-opacity=".55"/>
+    <stop offset=".55" stop-color="#c6d6db" stop-opacity=".18"/>
+    <stop offset="1" stop-color="#c6d6db" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="wallShade" gradientUnits="userSpaceOnUse" cx="731" cy="1020" r="680">
+    <stop offset="0" stop-color="#2a363b"/>
+    <stop offset=".5" stop-color="#12181c"/>
+    <stop offset="1" stop-color="#07090b"/>
+  </radialGradient>
+  <filter id="noteSh" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="2"/></filter>
+  <clipPath id="deskClip">
+    <polygon points="${deskL},${farY} ${deskR},${farY} 1070,${frontY} 30,${frontY}"/>
+  </clipPath>
+</defs>
+
+<rect width="1080" height="1920" fill="${pal.bg}"/>
+<rect width="1080" height="${farY}" fill="url(#wallShade)"/>
+${wallNotes()}
+
+<!-- 桌面：很扁的梯形，能看见一点台面 -->
+<polygon points="${deskL},${farY} ${deskR},${farY} 1070,${frontY} 30,${frontY}" fill="url(#deskFace)"/>
+<!-- 桌子正面和桌下：近黑，隐约的桌腿、椅腿 -->
+<rect y="${frontY}" width="1080" height="${1920 - frontY}" fill="#05070a"/>
+<g fill="#080a0c">
+  <path d="M140,${frontY} L168,${frontY} L172,1680 L136,1680 Z"/>
+  <path d="M900,${frontY} L930,${frontY} L934,1680 L896,1680 Z"/>
+  <path d="M232,1242 L246,1244 L250,1480 L236,1480 Z"/>
+  <path d="M386,1250 L400,1252 L398,1480 L384,1480 Z"/>
+</g>
+
+<!-- 台灯底座在桌面上的一小圈接触影，其余灯体放到衰减层之后 -->
+<ellipse cx="820" cy="1210" rx="40" ry="8" fill="#0a0d0f" opacity=".5"/>
+
+${radialFalloff({ cx: LX, cy: LY, r: 860, color: '#05070a' })}
+
+${lightCone({ x: LX, y: LY, topW: 58, bottomW: 520, length: 430, color: pal.lightAlt, opacity: 0.30, angle: coneAngle })}
+${glow({ x: LX, y: LY, rx: 48, ry: 28, color: pal.lightAlt, opacity: 0.85, blur: 30 })}
+${glow({ x: LX, y: LY, rx: 130, ry: 80, color: pal.light, opacity: 0.28, blur: 80 })}
+
+${dustInLight({ seed: 3, n: 110, cx: LX, cy: LY, spreadTop: 24, spreadBottom: 200, yTop: LY, yBottom: farY + 20 })}
+<g clip-path="url(#deskClip)">
+  <ellipse cx="560" cy="1210" rx="300" ry="35" fill="url(#pool)"/>
+</g>
+<!-- 桌面上沿的亮线，画在光层之后以免被压暗 -->
+<path d="M${deskL},${farY} L${deskR},${farY}" stroke="#9fb0b5" stroke-width="2.4" opacity=".95" filter="url(#b3)"/>
+<path d="M${deskL},${farY} L${deskR},${farY}" stroke="#c6d6db" stroke-width="1" opacity=".55"/>
+
+<!-- 台灯主体：画在衰减层之后，底座、折臂、灯罩才不会被压没 -->
+<ellipse cx="820" cy="1205" rx="34" ry="10" fill="#15191c"/>
+<ellipse cx="820" cy="1200" rx="22" ry="6" fill="#1c2226"/>
+<path d="M820,1195 L832,1065 L760,900" fill="none" stroke="#2a3236" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" transform="translate(-1.5,-1.5)"/>
+<path d="M820,1195 L832,1065 L760,900" fill="none" stroke="#14181c" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="832" cy="1065" r="7" fill="#14181c"/>
+<path d="M753.1,883.4 L778.0,900.0 L757.8,961.0 L704.5,925.5 Z" fill="#101417"/>
+<path d="M711.7,925.5 L706.2,926.6 L756.1,959.9 L755.0,954.4 Z" fill="${pal.lightAlt}" opacity=".7"/>
+
+<!-- 椅背：同样放在衰减之后，右侧加一点轮廓光，避免隐进墙里 -->
+<g fill="#0a0d0f">
+  <path d="M234,1008 C232,1000 240,996 254,998 L262,1008 L270,1218 L226,1216 Z" fill="#1a2226" transform="translate(2,-1.5)"/>
+  <path d="M232,1008 C230,1000 238,996 252,998 L260,1008 L268,1218 L224,1216 Z"/>
+  <path d="M224,1216 L410,1226 L408,1252 L222,1242 Z"/>
+</g>
+
+${rimSilhouette(fig, { fill: '#0a0d0f', rim: pal.light, dx: 2, dy: -2 })}
+<!-- 背、肩、头顶朝台灯一侧再勾一笔亮边，写法参考 S1_09 肩线 -->
+<g fill="none" stroke="${pal.lightAlt}" stroke-linecap="round">
+  <path d="M 390,1088 C 430,1076 470,1096 508,1136" stroke-width="2.2" opacity=".7"/>
+  <path d="M 586,1130 C 608,1140 618,1162 610,1184" stroke-width="1.8" opacity=".65"/>
+</g>
+<!-- 纸团：不规则折皱的多边形，落在桌面上，被台灯照得较亮 -->
+<g transform="translate(${PX},${PY})">
+  <path d="M78,4 L96,-6 L118,2 L132,14 L128,32 L110,42 L88,38 L74,22 Z" fill="#c6d6db" opacity=".88"/>
+  <path d="M86,8 L108,16 L100,30" fill="none" stroke="#e8f0f2" stroke-width="1.4" opacity=".7" stroke-linecap="round"/>
+  <path d="M112,6 L120,22" fill="none" stroke="#e8f0f2" stroke-width="1.2" opacity=".55" stroke-linecap="round"/>
+  <path d="M92,20 L118,28" fill="none" stroke="#f4f8f9" stroke-width="1" opacity=".45" stroke-linecap="round"/>
+</g>
+
+${finish({ tint: pal.tint, tintOpacity: pal.tintOpacity, vigOpacity: 0.84, grain: 0.22 })}
+`);
+</script>

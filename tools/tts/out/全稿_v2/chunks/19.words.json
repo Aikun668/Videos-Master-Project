@@ -1,0 +1,42 @@
+[
+ {
+  "word": "人",
+  "startTime": 0.24,
+  "endTime": 0.48
+ },
+ {
+  "word": "其",
+  "startTime": 0.52,
+  "endTime": 0.68
+ },
+ {
+  "endTime": 0.8,
+  "word": "实",
+  "startTime": 0.68
+ },
+ {
+  "endTime": 0.96,
+  "word": "也",
+  "startTime": 0.84
+ },
+ {
+  "word": "是",
+  "startTime": 0.96,
+  "endTime": 1.04
+ },
+ {
+  "word": "一",
+  "startTime": 1.04,
+  "endTime": 1.16
+ },
+ {
+  "word": "样",
+  "startTime": 1.16,
+  "endTime": 1.28
+ },
+ {
+  "word": "。",
+  "startTime": 1.28,
+  "endTime": 1.28
+ }
+]

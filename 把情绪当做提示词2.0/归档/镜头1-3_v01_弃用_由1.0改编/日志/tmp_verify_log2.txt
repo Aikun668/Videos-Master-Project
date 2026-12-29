@@ -1,0 +1,12 @@
+{'track': 'sfx_only', 'event': 'sfx_sigh_tense(憋气)', 'expected_audio_time': 4.2, 'expected_visual_time': 4.2, 'detected_time': 4.2192, 'delta_vs_visual_anchor_frames': 0.57, 'pass_1frame': True}
+{'track': 'sfx_only', 'event': 'sfx_slam_1', 'expected_audio_time': 5.24, 'expected_visual_time': 5.24, 'detected_time': 5.241, 'delta_vs_visual_anchor_frames': 0.03, 'pass_1frame': True}
+{'track': 'sfx_only', 'event': 'sfx_slam_2', 'expected_audio_time': 7.16, 'expected_visual_time': 7.16, 'detected_time': 7.1673, 'delta_vs_visual_anchor_frames': 0.22, 'pass_1frame': True}
+{'track': 'sfx_only', 'event': 'sfx_slam_3(提前1帧)', 'expected_audio_time': 8.0867, 'expected_visual_time': 8.12, 'detected_time': 8.0947, 'delta_vs_visual_anchor_frames': -0.76, 'pass_1frame': True}
+{'track': 'final_mix', 'event': 'sfx_sigh_tense(憋气)', 'expected_audio_time': 4.2, 'expected_visual_time': 4.2, 'detected_time': 4.0226, 'delta_vs_visual_anchor_frames': -5.32, 'pass_1frame': False}
+{'track': 'final_mix', 'event': 'sfx_slam_1', 'expected_audio_time': 5.24, 'expected_visual_time': 5.24, 'detected_time': 5.241, 'delta_vs_visual_anchor_frames': 0.03, 'pass_1frame': True}
+{'track': 'final_mix', 'event': 'sfx_slam_2', 'expected_audio_time': 7.16, 'expected_visual_time': 7.16, 'detected_time': 6.9822, 'delta_vs_visual_anchor_frames': -5.33, 'pass_1frame': False}
+{'track': 'final_mix', 'event': 'sfx_slam_3(提前1帧)', 'expected_audio_time': 8.0867, 'expected_visual_time': 8.12, 'detected_time': 7.909, 'delta_vs_visual_anchor_frames': -6.33, 'pass_1frame': False}
+ALL_SFX_ONLY_PASS= True
+说明：final_mix 轨道上的简单能量阈值检测会被同一时间窗口内响亮的旁白人声带偏，
+因此以 sfx_only（混音前的纯音效环境轨）为准；混音过程是纯相加、不做时移，sfx_only 测得的采样位置在最终混音里原样保留。
+EXIT=0

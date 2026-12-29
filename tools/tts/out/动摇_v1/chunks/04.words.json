@@ -1,0 +1,87 @@
+[
+ {
+  "word": "后",
+  "startTime": 0.25,
+  "endTime": 0.41
+ },
+ {
+  "word": "面",
+  "startTime": 0.41,
+  "endTime": 0.61
+ },
+ {
+  "word": "居",
+  "startTime": 0.65,
+  "endTime": 0.81
+ },
+ {
+  "word": "然",
+  "startTime": 0.81,
+  "endTime": 0.93
+ },
+ {
+  "word": "直",
+  "startTime": 0.93,
+  "endTime": 1.05
+ },
+ {
+  "word": "接",
+  "startTime": 1.05,
+  "endTime": 1.13
+ },
+ {
+  "word": "把",
+  "startTime": 1.13,
+  "endTime": 1.29
+ },
+ {
+  "word": "数",
+  "startTime": 1.37,
+  "endTime": 1.49
+ },
+ {
+  "word": "学",
+  "startTime": 1.57,
+  "endTime": 1.81
+ },
+ {
+  "word": "家",
+  "startTime": 1.81,
+  "endTime": 1.97
+ },
+ {
+  "word": "按",
+  "startTime": 2.01,
+  "endTime": 2.21
+ },
+ {
+  "word": "在",
+  "startTime": 2.21,
+  "endTime": 2.33
+ },
+ {
+  "word": "地",
+  "startTime": 2.33,
+  "endTime": 2.49
+ },
+ {
+  "word": "上",
+  "startTime": 2.49,
+  "endTime": 2.61
+ },
+ {
+  "word": "暴",
+  "startTime": 2.73,
+  "endTime": 2.77
+ },
+ {
+  "word": "打",
+  "startTime": 2.89,
+  "endTime": 2.97
+ },
+ {
+  "word": "。",
+  "startTime": 2.97,
+  "endTime": 2.97
+ }
+]

@@ -1,0 +1,74 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>风格一 · 镜12 · 医者敷眼</title>
+<script src="common.js"></script>
+<script src="s1kit.js"></script>
+<body></body>
+<script>
+// 风格一：医者敷眼 —— 全片情绪转折。晨光打在两人身后的墙上，剪影叠在暖亮背景上。
+const pal = S1_PALETTE.act4;
+// 光束从左上斜向右下，落在人物背后的墙面中心 (540,980)
+const ang = Math.atan2(980 - 160, 540 - 0) * 180 / Math.PI;
+
+const healer = renderHealerUpper(FIG_S1.healerUpper, {
+  x: 330, y: 930, fill: '#0a0705', includeHand: false
+});
+const patient = renderPatientProfile(FIG_S1.patientProfile, {
+  x: 690, y: 1000, fill: '#0a0705', rim: pal.light, rimWidth: 3, rimOpacity: 0.8
+});
+
+// renderHand（镜 06 那版）缩放到手指朝右、托着海绵。只露出掌和指，前臂由医者自己的闭合手臂承担。
+const HS = 0.52;
+const handX = 628 - 650 * HS;
+const handY = 968 - 680 * HS;
+
+mount(`
+<defs>
+  ${s1Defs()}
+  <radialGradient id="wallLit" gradientUnits="userSpaceOnUse" cx="540" cy="980" r="420">
+    <stop offset="0" stop-color="#a77a46"/>
+    <stop offset=".45" stop-color="#2a1c10"/>
+    <stop offset="1" stop-color="#0b0806"/>
+  </radialGradient>
+  <clipPath id="handOnly">
+    <rect x="360" y="600" width="340" height="220"/>
+  </clipPath>
+</defs>
+
+<rect width="1080" height="1920" fill="${pal.bg}"/>
+<!-- 大块柔和暖亮墙面，在两个人身后 -->
+<rect width="1080" height="1920" fill="url(#wallLit)"/>
+<!-- 上下留黑，暗部 ≥ 50% -->
+<rect width="1080" height="420" fill="#0b0806" opacity=".55"/>
+<rect y="1500" width="1080" height="420" fill="#0b0806" opacity=".7"/>
+
+<!-- 窗棂十字影叠在这块亮墙上，位置跟光束一致 -->
+<g transform="rotate(${ang * 0.28} 540,980)" opacity=".22">
+  <rect x="532" y="720" width="16" height="520" fill="#1a120c"/>
+  <rect x="360" y="900" width="360" height="13" fill="#1a120c"/>
+  <rect x="380" y="1080" width="320" height="11" fill="#1a120c"/>
+</g>
+
+${morningBeam({ x: -40, y: 80, topW: 100, bottomW: 780, length: 1400, color: pal.light, opacity: 0.28, angle: ang, blur: 16 })}
+${glow({ x: 540, y: 980, rx: 360, ry: 300, color: pal.light, opacity: 0.14, blur: 80 })}
+${warmDust({ seed: 23, n: 60, cx: 540, cy: 980, spreadX: 280, yTop: 500, yBottom: 1300, color: '#ffe2b0' })}
+
+${healer}
+${patient}
+
+<!-- 米色小海绵，本体不发光 -->
+${renderBeigeSponge({ x: 618, y: 972, w: 70, h: 50 })}
+<!-- 只在海绵与眼睛接触处放一点清凉高光，全图唯一青色 -->
+<g>
+  <ellipse cx="640" cy="972" rx="20" ry="16" fill="${pal.cool}" opacity=".7" filter="url(#b8)"/>
+  <path d="M628,968 Q640,962 654,970" fill="none" stroke="${pal.cool}" stroke-width="2" stroke-linecap="round" opacity=".7"/>
+</g>
+
+<!-- 合格的手（renderHand）画在海绵之上，才能数出四指 -->
+<g transform="translate(${handX},${handY}) scale(${HS})" clip-path="url(#handOnly)" fill="#0a0705">
+  ${renderHand({ fill: '#0a0705' })}
+</g>
+
+${finish({ tint: pal.tint, tintOpacity: pal.tintOpacity, vigOpacity: 0.8, grain: 0.21 })}
+`);
+</script>

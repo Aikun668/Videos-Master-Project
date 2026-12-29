@@ -1,0 +1,116 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>风格一 · 帧C · 散步回家</title>
+<script src="common.js"></script>
+<body></body>
+<script>
+// 风格一：黄昏剪影，透视小路，湿路面反光，胶片颗粒
+const VX = 560, VY = 1180, D = 740;
+const r = rng(21);
+const gx = (X, z) => VX + X / z, gy = z => VY + D / z;
+
+// 远处偏亮偏紫，近处偏黑：大气透视
+const lerp = (a, b, t) => a.map((v, i) => Math.round(v + (b[i] - v) * t));
+const far = [126, 84, 98], near = [22, 17, 20];
+const tone = z => `rgb(${lerp(near, far, Math.min(1, (z - 1) / 11)).join(',')})`;
+
+function house(X, w, h, z, lit) {
+  const x0 = gx(X, z), x1 = gx(X + w, z), y = gy(z), hh = h / z, roof = Math.min(h * 0.22, 160) / z;
+  let s = `<path d="M${x0},${y} L${x0},${y - hh} L${(x0 + x1) / 2},${y - hh - roof} L${x1},${y - hh} L${x1},${y} Z" fill="${tone(z)}"/>`;
+  if (lit) {
+    const wx = x0 + (x1 - x0) * lit.at, wy = y - hh * 0.55, ww = 110 / z, wh = 140 / z;
+    s += `<rect x="${wx - ww * 2}" y="${wy - wh * 2}" width="${ww * 4}" height="${wh * 4}" fill="#ffc36b" opacity="${lit.glow * 0.6}" filter="url(#b40)"/>
+          <rect x="${wx - ww / 2}" y="${wy - wh / 2}" width="${ww}" height="${wh}" fill="${lit.color}"/>`;
+  }
+  return s;
+}
+
+function tree(X, z, size) {
+  let s = '';
+  const x = gx(X, z), y = gy(z), k = size / z;
+  s += `<rect x="${x - 10 / z}" y="${y - 260 * k / size * size / 1}" width="${20 / z}" height="${260 * k / size * size}" fill="${tone(z)}"/>`;
+  for (let i = 0; i < 9; i++) {
+    s += `<circle cx="${x + (r() - 0.5) * 220 * k}" cy="${y - 300 * k - r() * 200 * k}" r="${(70 + r() * 60) * k}" fill="${tone(z)}"/>`;
+  }
+  return s;
+}
+
+// 由远到近绘制
+let scene = '';
+const items = [];
+for (let z = 14; z >= 1.05; z /= 1.32) {
+  const w = 300 + r() * 260, h = 620 + r() * 420;
+  items.push({ z, draw: () => house(-460 - w - r() * 40, w, h, z, r() < 0.3 ? { at: 0.5, glow: 0.35, color: '#e8a35c' } : null) });
+  if (r() < 0.5) items.push({ z: z * 0.98, draw: () => tree(-430 - r() * 60, z * 0.98, 1) });
+  const w2 = 320 + r() * 240, h2 = 560 + r() * 460;
+  items.push({ z, draw: () => house(470 + r() * 40, w2, h2, z, r() < 0.25 ? { at: 0.4, glow: 0.3, color: '#e09a58' } : null) });
+}
+// 路尽头的家：最亮的那扇窗
+items.push({ z: 9, draw: () => house(-200, 420, 520, 9, { at: 0.55, glow: 1, color: '#ffe6ad' }) });
+items.sort((a, b) => b.z - a.z).forEach(it => { scene += it.draw(); });
+
+// 电线杆 + 电线
+const poles = [1.25, 2.1, 3.6, 6.2, 10.5].map(z => ({ x: gx(420, z), top: gy(z) - 1500 / z, y: gy(z), z }));
+let wires = '';
+for (let i = 0; i < poles.length - 1; i++) {
+  const a = poles[i], b = poles[i + 1];
+  for (const off of [0, 1]) {
+    const ya = a.top + off * 40 / a.z, yb = b.top + off * 40 / b.z;
+    wires += `<path d="M${a.x},${ya} Q${(a.x + b.x) / 2},${(ya + yb) / 2 + 60 / a.z} ${b.x},${yb}" fill="none" stroke="#1a1316" stroke-width="${1 + 2 / a.z}" opacity=".85"/>`;
+  }
+}
+const poleSvg = poles.map(p => `<rect x="${p.x - 9 / p.z}" y="${p.top}" width="${18 / p.z}" height="${p.y - p.top}" fill="${tone(p.z)}"/>
+  <rect x="${p.x - 70 / p.z}" y="${p.top + 18 / p.z}" width="${140 / p.z}" height="${10 / p.z}" fill="${tone(p.z)}"/>`).join('');
+
+const fig = renderBackFigure(FIG.backWalkParts, { x: 525, y: 1640, s: 0.78, fill: '#120d10' });
+const rim = renderBackFigure(FIG.backWalkParts, { x: 525, y: 1638, s: 0.78, fill: '#f2b673' });
+
+mount(`
+<defs>
+  <filter id="b40" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="40"/></filter>
+  <filter id="b12" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="12"/></filter>
+  <filter id="b80" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="80"/></filter>
+  <filter id="ripple" x="-10%" y="-10%" width="120%" height="120%">
+    <feTurbulence type="fractalNoise" baseFrequency=".004 .09" numOctaves="2" seed="3"/>
+    <feDisplacementMap in="SourceGraphic" scale="30"/>
+  </filter>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#1c1a31"/><stop offset=".35" stop-color="#3b2f4f"/><stop offset=".62" stop-color="#874f66"/>
+    <stop offset=".82" stop-color="#d4855f"/><stop offset=".94" stop-color="#f1b26b"/><stop offset="1" stop-color="#f8d08f"/>
+  </linearGradient>
+  <linearGradient id="road" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#5a3c48"/><stop offset=".25" stop-color="#2b1f26"/><stop offset="1" stop-color="#110d10"/>
+  </linearGradient>
+  <linearGradient id="reflect" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#f6c886" stop-opacity=".9"/><stop offset=".5" stop-color="#d4855f" stop-opacity=".45"/><stop offset="1" stop-color="#874f66" stop-opacity=".15"/>
+  </linearGradient>
+  <radialGradient id="vig" cx=".5" cy=".55" r=".78">
+    <stop offset=".5" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".75"/>
+  </radialGradient>
+</defs>
+
+<rect width="1080" height="${VY}" fill="url(#sky)"/>
+<ellipse cx="${VX}" cy="${VY - 20}" rx="520" ry="200" fill="#ffd79a" opacity=".45" filter="url(#b80)"/>
+<rect y="${VY}" width="1080" height="${1920 - VY}" fill="#120e11"/>
+<polygon points="${VX - 14},${VY} ${VX + 14},${VY} 900,1920 180,1920" fill="url(#road)"/>
+<g filter="url(#ripple)" opacity=".75">
+  <polygon points="${VX - 10},${VY} ${VX + 10},${VY} 640,1920 420,1920" fill="url(#reflect)" filter="url(#b12)"/>
+  <rect x="${gx(-200 + 231, 9) - 10}" y="${VY + 6}" width="20" height="700" fill="#ffd38a" opacity=".55" filter="url(#b12)"/>
+</g>
+<rect y="${VY - 40}" width="1080" height="80" fill="#e9a674" opacity=".35" filter="url(#b40)"/>
+<path d="${(() => { let d = `M0,${VY + 6}`; for (let x = 0; x <= 1080; x += 18) d += ` L${x},${VY - 10 - Math.abs(Math.sin(x * 0.03) * 22) - r() * 12}`; return d + ` L1080,${VY + 6} Z`; })()}" fill="#9a6670"/>
+${scene}
+${poleSvg}
+${wires}
+<rect y="${VY - 120}" width="1080" height="220" fill="#d99a7a" opacity=".18" filter="url(#b40)"/>
+
+<!-- 主角与倒影 -->
+<g transform="translate(0,3280) scale(1,-1)" opacity=".22" filter="url(#b12)">${fig}</g>
+${rim}
+${fig}
+
+<rect width="1080" height="1920" fill="url(#vig)"/>
+<rect width="1080" height="1920" fill="#ff9a5a" opacity=".12" style="mix-blend-mode:soft-light"/>
+${grainLayer('grain', 0.2)}
+`);
+</script>

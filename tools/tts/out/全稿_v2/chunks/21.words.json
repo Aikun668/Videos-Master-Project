@@ -1,0 +1,112 @@
+[
+ {
+  "word": "什",
+  "startTime": 0.2,
+  "endTime": 0.4
+ },
+ {
+  "word": "么",
+  "startTime": 0.4,
+  "endTime": 0.48
+ },
+ {
+  "endTime": 0.68,
+  "word": "是",
+  "startTime": 0.48
+ },
+ {
+  "word": "真",
+  "startTime": 0.68,
+  "endTime": 0.88
+ },
+ {
+  "endTime": 1.2,
+  "word": "好",
+  "startTime": 0.88
+ },
+ {
+  "startTime": 1.2,
+  "endTime": 1.2,
+  "word": "，"
+ },
+ {
+  "word": "什",
+  "startTime": 1.28,
+  "endTime": 1.4
+ },
+ {
+  "word": "么",
+  "startTime": 1.4,
+  "endTime": 1.48
+ },
+ {
+  "startTime": 1.48,
+  "endTime": 1.64,
+  "word": "是"
+ },
+ {
+  "startTime": 1.72,
+  "endTime": 1.8,
+  "word": "凑"
+ },
+ {
+  "endTime": 2.08,
+  "word": "合",
+  "startTime": 2.04
+ },
+ {
+  "word": "，",
+  "startTime": 2.08,
+  "endTime": 2.08
+ },
+ {
+  "endTime": 2.6,
+  "word": "什",
+  "startTime": 2.48
+ },
+ {
+  "word": "么",
+  "startTime": 2.6,
+  "endTime": 2.72
+ },
+ {
+  "word": "才",
+  "startTime": 2.72,
+  "endTime": 2.92
+ },
+ {
+  "word": "是",
+  "startTime": 2.92,
+  "endTime": 3.04
+ },
+ {
+  "endTime": 3.2,
+  "word": "你",
+  "startTime": 3.04
+ },
+ {
+  "word": "真",
+  "startTime": 3.2,
+  "endTime": 3.36
+ },
+ {
+  "startTime": 3.36,
+  "endTime": 3.52,
+  "word": "正"
+ },
+ {
+  "startTime": 3.52,
+  "endTime": 3.72,
+  "word": "要"
+ },
+ {
+  "word": "的",
+  "startTime": 3.72,
+  "endTime": 3.88
+ },
+ {
+  "word": "。",
+  "startTime": 3.88,
+  "endTime": 3.88
+ }
+]

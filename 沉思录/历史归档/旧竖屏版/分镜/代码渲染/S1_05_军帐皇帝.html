@@ -1,0 +1,98 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>风格一 · 镜05 · 军帐皇帝</title>
+<script src="common.js"></script>
+<script src="s1kit.js"></script>
+<body></body>
+<script>
+// 风格一：军帐里的皇帝 —— 侧面，唯一光源是烛火
+const pal = S1_PALETTE.act2;
+const CX = 720, CY = 1180; // 光晕中心
+const flameX = 720, flameY = 1170;
+const deskY = 1330;
+
+const emperor = renderEmperorProfile(FIG_S1.emperorProfile, {
+  x: 470, y: 1040, s: 1, fill: '#120d0a'
+});
+
+// 帐篷竖直褶皱：不均匀的明暗竖条，靠近烛火更看得出
+const foldRng = rng(21);
+let folds = '';
+for (let i = 0; i < 36; i++) {
+  const x = 60 + i * 28 + (foldRng() - 0.5) * 14;
+  const w = 3 + foldRng() * 7;
+  const op = 0.04 + foldRng() * 0.1;
+  const dark = foldRng() > 0.45;
+  folds += `<path d="M${x},280 L${x + (x < 540 ? -8 : 8)},1330" stroke="${dark ? '#0b0705' : '#ffb75e'}" stroke-width="${w}" opacity="${op}"/>`;
+}
+
+mount(`
+<defs>
+  ${s1Defs()}
+  <clipPath id="tentClip">
+    <path d="M540,260 L40,1330 L1040,1330 Z"/>
+  </clipPath>
+  <radialGradient id="tentLight" gradientUnits="userSpaceOnUse" cx="${CX}" cy="${CY}" r="780">
+    <stop offset="0" stop-color="#e8a45a" stop-opacity=".95"/>
+    <stop offset=".28" stop-color="#a85a22" stop-opacity=".85"/>
+    <stop offset=".58" stop-color="#3a1808" stop-opacity=".9"/>
+    <stop offset="1" stop-color="#0b0705" stop-opacity="1"/>
+  </radialGradient>
+  <linearGradient id="deskWood" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#140e0a"/>
+    <stop offset=".55" stop-color="#3a2414"/>
+    <stop offset=".68" stop-color="#5a3820"/>
+    <stop offset="1" stop-color="#1a100a"/>
+  </linearGradient>
+  <linearGradient id="deskEdge" gradientUnits="userSpaceOnUse" x1="120" y1="${deskY}" x2="960" y2="${deskY}">
+    <stop offset="0" stop-color="#ffb75e" stop-opacity="0"/>
+    <stop offset=".5" stop-color="#ffb75e" stop-opacity=".25"/>
+    <stop offset=".72" stop-color="#ffe2a6" stop-opacity=".9"/>
+    <stop offset=".9" stop-color="#ffb75e" stop-opacity=".3"/>
+    <stop offset="1" stop-color="#ffb75e" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="scrollLit" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#6a5438"/>
+    <stop offset="1" stop-color="#e8d2a8"/>
+  </linearGradient>
+</defs>
+
+<rect width="1080" height="1920" fill="${pal.bg}"/>
+
+<!-- 帐篷：从顶部垂下的三角形帆布，越靠近烛火越暖、越往外越黑 -->
+<g clip-path="url(#tentClip)">
+  <path d="M540,260 L40,1330 L1040,1330 Z" fill="url(#tentLight)"/>
+  ${folds}
+</g>
+<!-- 帐顶一条极淡的被照亮的棱 -->
+<path d="M540,260 L1040,1330" fill="none" stroke="#ffb75e" stroke-width="1.2" opacity=".12"/>
+<path d="M540,260 L40,1330" fill="none" stroke="#ffb75e" stroke-width="1.2" opacity=".06"/>
+
+<!-- 桌面：窄长平面，上沿被烛光勾亮；桌下全黑 -->
+<rect y="${deskY + 8}" width="1080" height="${1920 - deskY}" fill="#050302"/>
+<path d="M120,${deskY} L960,${deskY} L940,${deskY + 36} L140,${deskY + 36} Z" fill="url(#deskWood)"/>
+<path d="M120,${deskY} L960,${deskY}" stroke="url(#deskEdge)" stroke-width="2.2" fill="none"/>
+
+<!-- 一卷纸，落在手边 -->
+${contactShadow({ x: 620, y: deskY + 8, rx: 90, ry: 8, blur: 8, opacity: 0.4 })}
+<g transform="translate(620,${deskY - 10}) rotate(-8)">
+  <rect x="-90" y="-7" width="180" height="16" rx="2" fill="url(#scrollLit)"/>
+  <ellipse cx="-90" cy="1" rx="9" ry="10" fill="#c4ae8a"/>
+  <ellipse cx="-90" cy="1" rx="4" ry="5" fill="#3a2a18"/>
+</g>
+
+${renderCandle({ x: 720, yBase: 1325, height: 130 })}
+
+${radialFalloff({ cx: CX, cy: CY, r: 980, color: '#080503' })}
+
+<!-- 烛火光晕：大而柔，没有清晰光锥 -->
+${glow({ x: CX, y: CY, rx: 360, ry: 360, color: pal.glow, opacity: 0.42, blur: 80 })}
+${glow({ x: flameX, y: flameY, rx: 90, ry: 110, color: pal.light, opacity: 0.45, blur: 40 })}
+${warmDust({ seed: 17, n: 55, cx: CX, cy: CY, spreadX: 220, yTop: 900, yBottom: 1320, color: '#ffd08a' })}
+
+<!-- 皇帝剪影，轮廓光沿脸的右侧、手、肩背上沿，朝向烛火 -->
+${rimSilhouette(emperor, { fill: '#120d0a', rim: pal.light, dx: 3, dy: 0 })}
+
+${finish({ tint: pal.tint, tintOpacity: pal.tintOpacity, vigOpacity: 0.84, grain: 0.22 })}
+`);
+</script>

@@ -1,0 +1,47 @@
+{
+  "id": "pixel-handbag",
+  "name": "名牌包（深棕包身、金扣）",
+  "category": "摆件道具",
+  "grid": [
+    13,
+    12
+  ],
+  "palette": {
+    "#": {
+      "hex": "#18181b",
+      "role": ""
+    },
+    "b": {
+      "hex": "#8a5a3c",
+      "role": ""
+    },
+    "h": {
+      "hex": "#a8714b",
+      "role": ""
+    },
+    "s": {
+      "hex": "#ffe078",
+      "role": ""
+    },
+    "e": {
+      "hex": "#c79a6a",
+      "role": ""
+    }
+  },
+  "rows": [
+    "...#######...",
+    "...#.....#...",
+    "#############",
+    "#hhhhhhhhhhh#",
+    "#hhhhhhhhhhh#",
+    "#hhhhhsshhhh#",
+    "######ss#####",
+    "#bbbbbbbbbbb#",
+    "#bbebbbbbebb#",
+    "#bbbbbbbbbbb#",
+    "#bbbbbebbbbb#",
+    "#############"
+  ],
+  "用途": "AI 调侃里「送的包」。另有盖了红色「智商税」印的版本（像素版_智商税印）",
+  "来源": "和懂AI女生恋爱 · props3.draw_handbag"
+}

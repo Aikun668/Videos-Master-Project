@@ -1,0 +1,81 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>风格二 · 帧A · 原则成了主人</title>
+<script src="common.js"></script>
+<body></body>
+<script>
+// 风格二：温柔水彩绘本 —— 灰蓝湿画法压出沉重感，人物用干净铅笔线
+const g = statueGeometry(540, 640);
+const r = rng(17);
+const M = 'style="mix-blend-mode:multiply"';
+
+const wash = (shape, color, op, f = 'wc') => `<g filter="url(#${f})" opacity="${op}" ${M}>${shape.replace('/>', ` fill="${color}"/>`)}</g>`;
+const ell = (o, rx = o.rx, ry = o.ry) => `<ellipse cx="${o.x ?? o.cx}" cy="${o.y ?? o.cy}" rx="${rx}" ry="${ry}"/>`;
+const circ = c => `<circle cx="${c.x}" cy="${c.y}" r="${c.r}"/>`;
+
+// 卷发：每个卷用一小段螺旋铅笔线
+const spiral = c => {
+  let d = '';
+  for (let t = 0; t <= 5.5; t += 0.35) {
+    const rr = c.r * 0.75 * (1 - t / 11), a = t + r() * 0.2;
+    d += `${d ? 'L' : 'M'}${(c.x + rr * Math.cos(a)).toFixed(1)},${(c.y + rr * Math.sin(a)).toFixed(1)} `;
+  }
+  return `<path d="${d}"/>`;
+};
+const pencil = (inner, w = 2.2, op = 0.62) => `<g filter="url(#pencil)" fill="none" stroke="#3b3a3c" stroke-width="${w}" stroke-linecap="round" opacity="${op}">${inner}</g>`;
+
+const links = chainLinks(548, 1712, 640, 1758, 742, 1736, 13, 8)
+  .map(l => `<ellipse cx="${l.x}" cy="${l.y}" rx="${l.rx}" ry="${l.ry}" transform="rotate(${l.ang} ${l.x} ${l.y})"/>`).join('');
+
+const figParts = FIG.backStandParts;
+const figure = renderBackFigure(figParts, { x: 540, y: 1716, s: 0.68, fill: '#000' });
+
+mount(`
+<defs>${wcDefs()}</defs>
+${paperLayer()}
+<g mask="url(#deckleMask)">
+  <!-- 背景：上方冷灰晕染，向下渐渐露出纸白 -->
+  <g filter="url(#wet)" opacity=".32" ${M}>
+    <ellipse cx="540" cy="700" rx="760" ry="760" fill="#8796a8"/>
+  </g>
+  <g filter="url(#wet)" opacity=".22" ${M}><ellipse cx="560" cy="1720" rx="420" ry="110" fill="#97a2ad"/></g>
+
+  <!-- 雕像：三层晕染 -->
+  ${wash(`<path d="${g.shoulders}"/>`, '#6f8299', 0.42, 'wcSoft')}
+  ${wash(ell(g.head), '#b3c0cc', 0.5)}
+  ${wash(g.hair.map(circ).join(''), '#9fb2c8', 0.3)}
+  ${wash(`<ellipse cx="540" cy="930" rx="250" ry="170"/>`, '#8193a8', 0.3, 'wc2')}
+  ${wash(g.beard.map(circ).join(''), '#94a8c0', 0.32)}
+  ${wash(g.sockets.map(s => ell(s, s.rx * 0.9, s.ry * 0.85)).join(''), '#5a6c82', 0.4, 'wc2')}
+  ${wash(`<path d="M520,600 L500,780 Q540,800 580,780 L560,600 Z"/>`, '#8193a8', 0.3, 'wc2')}
+  ${wash(`<path d="${g.moustache}"/>`, '#64768c', 0.4, 'wc2')}
+  <!-- 空白的眼睛：留出纸色 -->
+  ${g.eyes.map(e => `<ellipse cx="${e.x}" cy="${e.y}" rx="${e.rx}" ry="${e.ry}" fill="#e6e2da" opacity=".75" filter="url(#wc2)"/>`).join('')}
+
+  ${pencil(`
+    ${g.hair.concat(g.beard).filter((_, i) => i % 2 === 0).map(spiral).join('')}
+    ${g.brows.map(d => `<path d="${d}"/>`).join('')}
+    ${g.lids.map(d => `<path d="${d}"/>`).join('')}
+    ${g.eyes.map(e => `<ellipse cx="${e.x}" cy="${e.y}" rx="${e.rx}" ry="${e.ry}"/>`).join('')}
+    <path d="M522,610 L502,770 Q540,795 578,770"/>
+    <path d="${g.mouth}" stroke-width="3"/>
+    ${g.folds.map(d => `<path d="${d}"/>`).join('')}
+    <path d="${g.shoulders}"/>
+  `, 2.6, 0.78)}
+
+  <!-- 握鞭的手（简笔）与鞭子 -->
+  <g filter="url(#wc2)" opacity=".85" ${M}>
+    <path d="M915,1060 C960,1250 800,1330 720,1370 C620,1420 500,1390 455,1450 C420,1500 480,1530 540,1505"
+      fill="none" stroke="#2d3a57" stroke-width="7" stroke-linecap="round"/>
+  </g>
+
+  <!-- 人物：干净的线 + 一层暖灰 -->
+  ${wash(`<ellipse cx="555" cy="1722" rx="90" ry="14"/>`, '#6d7a88', 0.45, 'wc2')}
+  <g opacity=".7" ${M} filter="url(#wc2)">${figure.replaceAll('#000', '#a99b8e')}</g>
+  <g filter="url(#pencil)" opacity=".8">${figure.replace('stroke="#000" stroke-width="19"', 'stroke="#2f2e30" stroke-width="3"').replaceAll('stroke="#000" stroke-width="19"', 'stroke="#2f2e30" stroke-width="3"').replace('fill="#000"', 'fill="none" stroke="#2f2e30" stroke-width="3.2"')}</g>
+  ${pencil(links, 2.4, 0.75)}
+  ${wash(`<polygon points="690,1730 782,1716 806,1742 714,1756"/>`, '#8a7766', 0.7, 'wc2')}
+  ${pencil(`<polygon points="690,1730 782,1716 806,1742 714,1756"/><path d="M690,1730 L690,1716 L782,1702 L782,1716"/>`)}
+</g>
+`, '#f3eee4');
+</script>

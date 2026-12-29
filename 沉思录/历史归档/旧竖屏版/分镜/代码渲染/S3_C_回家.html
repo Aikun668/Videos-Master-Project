@@ -1,0 +1,92 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>风格三 · 帧C · 把自己接回来</title>
+<script src="common.js"></script>
+<body></body>
+<script>
+// 风格三：暖象牙色黄昏，笔直小路通向一扇发光的门；蹲下的自己向坐着、有裂纹的自己伸手
+const VX = 540, HY = 1180;
+const TEAL = '#3fa59a';
+const door = { x: 540, y: 1250, w: 150, h: 300, t: 22 };
+
+const sit = { x: 430, y: 1650, s: 1 };
+const cr = { x: 700, y: 1662, s: 1 };
+const hand = { x: cr.x - 114 * cr.s, y: cr.y - 115 * cr.s };
+
+const cracks = [
+  'M392,1530 L404,1556 L396,1580 L410,1606',
+  'M404,1556 L424,1566',
+  'M452,1590 L466,1572 L462,1548',
+  'M470,1500 L480,1520 L474,1534',
+].map(d => `<path d="${d}"/>`).join('');
+
+const shadow = (d, x, y) => `<g transform="translate(${x},${y}) scale(1,-.5) skewX(14)" opacity=".2" filter="url(#b10)"><path d="${d}" fill="#5c4e3c"/></g>`;
+
+mount(`
+<defs>
+  <radialGradient id="hDome" cx=".42" cy=".38" r=".62"><stop offset="0" stop-color="#fff"/><stop offset=".7" stop-color="#9a9a9a"/><stop offset="1" stop-color="#3a3a3a"/></radialGradient>
+  ${reliefFilter('marble', { azimuth: 235, elevation: 52, color: '#fff3df', surface: 12, spec: 0.45, ambient: 0.62, noise: 0.012, grain: 0.35, diffuse: 1.2 })}
+  ${veinFilter('veins', { seed: 4, strength: 0.4 })}
+  <filter id="b10" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="10"/></filter>
+  <filter id="b30" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="30"/></filter>
+  <filter id="b80" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="80"/></filter>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#d8c6a8"/><stop offset=".55" stop-color="#ecdcbf"/><stop offset="1" stop-color="#f7e2b2"/>
+  </linearGradient>
+  <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#e2d5bf"/><stop offset="1" stop-color="#efe7da"/>
+  </linearGradient>
+  <linearGradient id="road" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#f4e6c8"/><stop offset="1" stop-color="#f6f0e6"/>
+  </linearGradient>
+  <linearGradient id="doorLight" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#fff7dd"/><stop offset="1" stop-color="#ffd98e"/>
+  </linearGradient>
+  <linearGradient id="spill" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#ffd98e" stop-opacity=".75"/><stop offset="1" stop-color="#ffd98e" stop-opacity="0"/>
+  </linearGradient>
+  <radialGradient id="glint" cx=".5" cy=".5" r=".5">
+    <stop offset="0" stop-color="#e8fffa"/><stop offset=".25" stop-color="${TEAL}" stop-opacity=".9"/><stop offset="1" stop-color="${TEAL}" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+
+<rect width="1080" height="${HY}" fill="url(#sky)"/>
+<ellipse cx="${VX}" cy="${HY}" rx="460" ry="260" fill="#ffe4a8" opacity=".55" filter="url(#b80)"/>
+<rect y="${HY}" width="1080" height="${1920 - HY}" fill="url(#floor)"/>
+<polygon points="${VX - 8},${HY} ${VX + 8},${HY} 730,1920 350,1920" fill="url(#road)"/>
+<polygon points="${VX - 8},${HY} ${VX - 6},${HY} 352,1920 340,1920" fill="#cdbd9f" opacity=".6"/>
+<polygon points="${VX + 6},${HY} ${VX + 8},${HY} 740,1920 728,1920" fill="#cdbd9f" opacity=".6"/>
+
+<!-- 门里的光洒到路上 -->
+<polygon points="${door.x - door.w / 2 + 10},${door.y} ${door.x + door.w / 2 - 10},${door.y} 640,1500 440,1500" fill="url(#spill)" filter="url(#b10)"/>
+<ellipse cx="${door.x}" cy="${door.y - door.h / 2}" rx="200" ry="260" fill="#ffe1a0" opacity=".6" filter="url(#b80)"/>
+<rect x="${door.x - door.w / 2}" y="${door.y - door.h}" width="${door.w}" height="${door.h}" fill="url(#doorLight)"/>
+
+<!-- 门框（大理石） -->
+<g filter="url(#marble)">
+  <rect x="${door.x - door.w / 2 - door.t}" y="${door.y - door.h - door.t}" width="${door.t}" height="${door.h + door.t}" fill="#b0b0b0"/>
+  <rect x="${door.x + door.w / 2}" y="${door.y - door.h - door.t}" width="${door.t}" height="${door.h + door.t}" fill="#b0b0b0"/>
+  <rect x="${door.x - door.w / 2 - door.t - 8}" y="${door.y - door.h - door.t - 14}" width="${door.w + door.t * 2 + 16}" height="${door.t + 6}" fill="#c8c8c8"/>
+</g>
+<polygon points="${door.x + door.w / 2 + door.t},${door.y} ${door.x + door.w / 2},${door.y} ${door.x + door.w / 2 + 20},1330 ${door.x + door.w / 2 + 50},1330" fill="#6f5f48" opacity=".12" filter="url(#b10)"/>
+
+<!-- 两个自己与长影 -->
+${shadow(SIT_SHADOW, sit.x, sit.y)}
+${shadow(CROUCH_SHADOW, cr.x, cr.y)}
+<g filter="url(#marble)">
+  ${sitHeight(sit)}
+  ${crouchHeight(cr)}
+</g>
+<g filter="url(#veins)" opacity=".5">
+  <ellipse cx="${sit.x}" cy="${sit.y - 90}" rx="110" ry="120"/><ellipse cx="${cr.x}" cy="${cr.y - 110}" rx="120" ry="130"/>
+</g>
+<g fill="none" stroke="#5a5048" stroke-width="2.4" stroke-linejoin="round" opacity=".75">${cracks}</g>
+<g fill="none" stroke="${TEAL}" stroke-width="1.2" opacity=".55">${cracks}</g>
+
+<!-- 两手之间的一点青绿光 -->
+<circle cx="${hand.x - 22}" cy="${hand.y + 6}" r="44" fill="url(#glint)"/>
+<circle cx="${hand.x - 22}" cy="${hand.y + 6}" r="5" fill="#f2fffc"/>
+
+${grainLayer('grain', 0.06, 0.9, 'multiply')}
+`, '#efe7da');
+</script>

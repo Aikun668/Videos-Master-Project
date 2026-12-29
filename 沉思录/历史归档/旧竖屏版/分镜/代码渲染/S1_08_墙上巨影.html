@@ -1,0 +1,64 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>风格一 · 镜08 · 墙上巨影</title>
+<script src="common.js"></script>
+<script src="s1kit.js"></script>
+<body></body>
+<script>
+// 风格一：墙上的巨影 —— 冷调，画外右下大面积冷光照亮墙，雕像头影罩着渺小的人
+const pal = S1_PALETTE.act3;
+const wallY = 1560;
+const px = 430, py = 1700;
+
+const fig = renderStandProfile(FIG_S1.standProfile, { x: px, y: py, s: 1, fill: '#0a0d0f' });
+const sponge = FIG_S1.standProfile.sponge;
+
+mount(`
+<defs>
+  ${s1Defs()}
+  <radialGradient id="wallLit" gradientUnits="userSpaceOnUse" cx="1100" cy="1500" r="1600">
+    <stop offset="0" stop-color="#5a6c74"/>
+    <stop offset=".22" stop-color="#4a5a60"/>
+    <stop offset=".48" stop-color="#33444c"/>
+    <stop offset=".72" stop-color="#1c282e"/>
+    <stop offset="1" stop-color="#0a0e12"/>
+  </radialGradient>
+  <linearGradient id="floorLit" gradientUnits="userSpaceOnUse" x1="1080" y1="${wallY}" x2="0" y2="1920">
+    <stop offset="0" stop-color="#2a363c"/>
+    <stop offset=".35" stop-color="#161c20"/>
+    <stop offset="1" stop-color="#07090b"/>
+  </linearGradient>
+  <linearGradient id="floorEdge" gradientUnits="userSpaceOnUse" x1="200" y1="${wallY}" x2="1080" y2="${wallY}">
+    <stop offset="0" stop-color="#cbd8dc" stop-opacity="0"/>
+    <stop offset=".7" stop-color="#cbd8dc" stop-opacity=".22"/>
+    <stop offset="1" stop-color="#cbd8dc" stop-opacity=".4"/>
+  </linearGradient>
+</defs>
+
+<rect width="1080" height="1920" fill="${pal.bg}"/>
+
+<!-- 墙：右下最亮，向左上渐暗，没有清晰光边界；亮区覆盖巨影范围 -->
+<rect width="1080" height="${wallY}" fill="url(#wallLit)"/>
+<!-- 地板 -->
+<rect y="${wallY}" width="1080" height="${1920 - wallY}" fill="url(#floorLit)"/>
+<path d="M0,${wallY} L1080,${wallY}" fill="none" stroke="url(#floorEdge)" stroke-width="2"/>
+
+<!-- 雕像头影：只有外轮廓，边缘模糊，头顶出画，下巴约 1250；比人大 5 倍以上 -->
+${renderStatueHeadShadow({ cx: 540, cy: 720, scale: 1.55, chinY: 1250, fill: '#05080a', blur: 8, jagged: true })}
+
+<!-- 人物在地板上被拉长的接触影，光从右下来，影子朝左上 -->
+<path d="M390,1700 C300,1660 200,1610 120,1572 C180,1564 320,1574 480,1706 C455,1716 420,1716 390,1700 Z" fill="#000" opacity=".72" filter="url(#b12)"/>
+
+${radialFalloff({ cx: 1100, cy: 1500, r: 2100, color: '#05070a' })}
+
+${glow({ x: 1100, y: 1580, rx: 420, ry: 360, color: pal.light, opacity: 0.16, blur: 80 })}
+${dustInLight({ seed: 19, n: 70, cx: 900, cy: 1400, spreadTop: 280, spreadBottom: 520, yTop: 900, yBottom: 1680 })}
+
+<!-- 人物剪影，细亮边朝右下（光来的方向） -->
+${rimSilhouette(fig, { fill: '#0a0d0f', rim: pal.light, dx: 3, dy: 2 })}
+<!-- 海绵画在轮廓光之后，才不会被重染成剪影色 -->
+${renderSmallSponge({ x: px + sponge.x, y: py + sponge.y, w: 50, h: 36 })}
+
+${finish({ tint: pal.tint, tintOpacity: pal.tintOpacity, vigOpacity: 0.82, grain: 0.22 })}
+`);
+</script>

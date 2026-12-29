@@ -1,0 +1,140 @@
+[
+ {
+  "event": "键帽",
+  "time": 0.08,
+  "frame": 2,
+  "peak_db": -31.12885641950794
+ },
+ {
+  "event": "键帽",
+  "time": 0.2094,
+  "frame": 6,
+  "peak_db": -31.736988284152524
+ },
+ {
+  "event": "键帽",
+  "time": 0.3228,
+  "frame": 10,
+  "peak_db": -31.66355732888387
+ },
+ {
+  "event": "键帽",
+  "time": 0.4393,
+  "frame": 13,
+  "peak_db": -31.126256432319746
+ },
+ {
+  "event": "键帽",
+  "time": 0.562,
+  "frame": 17,
+  "peak_db": -32.21377210384119
+ },
+ {
+  "event": "键帽",
+  "time": 0.6649,
+  "frame": 20,
+  "peak_db": -32.918142938825184
+ },
+ {
+  "event": "键帽",
+  "time": 0.7649,
+  "frame": 23,
+  "peak_db": -33.36460924460943
+ },
+ {
+  "event": "键帽",
+  "time": 0.9094,
+  "frame": 27,
+  "peak_db": -31.303560048196907
+ },
+ {
+  "event": "键帽",
+  "time": 1.0357,
+  "frame": 31,
+  "peak_db": -32.13789962365106
+ },
+ {
+  "event": "键帽",
+  "time": 1.1811,
+  "frame": 35,
+  "peak_db": -31.497224790979097
+ },
+ {
+  "event": "键帽",
+  "time": 1.3188,
+  "frame": 40,
+  "peak_db": -33.00585107459875
+ },
+ {
+  "event": "键帽",
+  "time": 1.4298,
+  "frame": 43,
+  "peak_db": -32.75674531285797
+ },
+ {
+  "event": "键帽",
+  "time": 1.5563,
+  "frame": 47,
+  "peak_db": -32.03580522004236
+ },
+ {
+  "event": "键帽",
+  "time": 1.6747,
+  "frame": 50,
+  "peak_db": -32.92819671519348
+ },
+ {
+  "event": "sfx_bubble_pop_calm",
+  "time": 1.76,
+  "frame": 53,
+  "peak_db": -18
+ },
+ {
+  "event": "键帽",
+  "time": 1.8145,
+  "frame": 54,
+  "peak_db": -31.00074647472404
+ },
+ {
+  "event": "键帽",
+  "time": 1.9468,
+  "frame": 58,
+  "peak_db": -33.35215209386273
+ },
+ {
+  "event": "sfx_sigh_tense(憋气)",
+  "time": 4.2,
+  "frame": 126,
+  "peak_db": -19
+ },
+ {
+  "event": "sfx_slam_1",
+  "time": 5.24,
+  "frame": 157,
+  "peak_db": -8
+ },
+ {
+  "event": "sfx_bubble_pop_angry_1",
+  "time": 5.24,
+  "frame": 157,
+  "peak_db": -10
+ },
+ {
+  "event": "sfx_slam_2",
+  "time": 7.16,
+  "frame": 215,
+  "peak_db": -7.5
+ },
+ {
+  "event": "sfx_slam_3(提前1帧)",
+  "time": 8.0867,
+  "frame": 243,
+  "peak_db": -6
+ },
+ {
+  "event": "sfx_sigh_slump",
+  "time": 10.12,
+  "frame": 304,
+  "peak_db": -20
+ }
+]

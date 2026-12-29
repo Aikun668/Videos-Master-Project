@@ -1,0 +1,62 @@
+[
+ {
+  "word": "看",
+  "startTime": 0.04,
+  "endTime": 0.28
+ },
+ {
+  "word": "得",
+  "startTime": 0.28,
+  "endTime": 0.4
+ },
+ {
+  "endTime": 0.64,
+  "word": "够",
+  "startTime": 0.48
+ },
+ {
+  "word": "多",
+  "startTime": 0.64,
+  "endTime": 0.88
+ },
+ {
+  "word": "，",
+  "startTime": 0.88,
+  "endTime": 0.88
+ },
+ {
+  "word": "你",
+  "startTime": 0.96,
+  "endTime": 1.12
+ },
+ {
+  "word": "才",
+  "startTime": 1.12,
+  "endTime": 1.32
+ },
+ {
+  "startTime": 1.32,
+  "endTime": 1.44,
+  "word": "开"
+ },
+ {
+  "startTime": 1.44,
+  "endTime": 1.52,
+  "word": "始"
+ },
+ {
+  "word": "分",
+  "startTime": 1.52,
+  "endTime": 1.68
+ },
+ {
+  "word": "清",
+  "startTime": 1.84,
+  "endTime": 1.88
+ },
+ {
+  "word": "：",
+  "startTime": 1.88,
+  "endTime": 1.88
+ }
+]

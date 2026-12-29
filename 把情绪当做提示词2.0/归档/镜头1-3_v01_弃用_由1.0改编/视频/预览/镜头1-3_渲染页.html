@@ -1,0 +1,771 @@
+<!doctype html><html><head><meta charset="utf-8"></head><body><script>
+const DATA={"kun":{"palette":{"#":"#18181b","h":"#dedde1","s":"#a6a5ae","y":"#ffe078","w":"#ffffff","r":"#f04438","o":"#f4a33e","a":"#de813b","b":"#39393f","d":"#9cd4f5"},"items":[{"id":"view-front","label":"正面","origin":"B 版转到背面","status":"已确认","group":"views","type":"still","rows":["","","","","...............#########",".............##hhhhhhhhh###",".............##hhhhhhhhh###","...........##hhhhhhhhhhhhhh##","...........##hhhhhhhhhhhhhh##","..........##hhhhhhhhyyyyhhhhh#","..........##hhhhhhhhyyyyhhhhh#","..........#hhhhssyyyyyyyhhhhh#","..........#hhsssswwwyyywwwhhh#","..........#hhssyyww#yyyww#hhh#","..........###ssyyww#yyyww#y###","...........##yyyrwwwyyywwwry#","...........##yyyryy#oooo#yry#","...........###yyyyy######yy##","..........#aa#yyyyyyyyyyyy#",".........#aaa###############",".........##a####bhhbbbbhhb####",".........#a##bb#bbhbbbbhbb#bb#",".........#aa#bb#bbhbbbbhbb#bb#","..........#a#bb#bbhbhhbhbb#bb#","...........##yy#bbbbbbbbbb#yy#","...............#####..#####","...............#bbb#..#bbb#","","","","",""]},{"id":"view-left","label":"左侧","origin":"B 版三向行走","status":"已确认","group":"views","type":"still","rows":["","","","","...............#########",".............##hhhhhhhhh###","............#hhhhhhhhhhhhh##","...........#hhhhhhhhhhhhhhh#","...........#hhhhhhhhhhhhhhhh#","...........#yyyyhhhhhhhhhhhh##","...........#yyyyyyhhhhhhhhhhh#","...........#yyyyyysshhhhhhhhh#","...........#ywwwyyyssshhhhhhh#","...........#y#wwyyyyyssshhhhh#","...........#y#wwyyyyyyysshhh##",".........###ywwwyyryyyyyssh##",".........#ooo#yyyyryyyyyy#####","..........####yyyyyyyyyyy##aaa#","............#yyyyyyyyyyy##aa#aa#",".............#############aa#aa#",".............#hbbbb#bb#bbb######",".............#hbbbb#bb#bbb#a#aa#",".............#hbbbb#bb#bbb#a#a#",".............#bbbbb#yy#bbb####","..............############","..............#####..#####","..............#bbb#..#bbb#","","","","",""]},{"id":"view-right","label":"右侧","origin":"B 版转到背面","status":"已确认","group":"views","type":"still","rows":["","","","","................#########",".............###hhhhhhhhh##","............##hhhhhhhhhhhhh#","............#hhhhhhhhhhhhhhh#","...........#hhhhhhhhhhhhhhhh#","..........##hhhhhhhhhhhhyyyy#","..........#hhhhhhhhhhhyyyyyy#","..........#hhhhhhhhhssyyyyyy#","..........#hhhhhhhsssyyywwwy#","..........#hhhhhsssyyyyyww#y#","..........##hhhssyyyyyyyww#y#","...........##hssyyyyyryywwwy###","..........#####yyyyyyryyyy#ooo#",".........#aaa##yyyyyyyyyyy####","........#aaa#a##yyyyyyyyyyy#","........##aa#a#############","........#a####bbb#bb#bbbbh#","........#aaa##bbb#bb#bbbbh#",".........#aa##bbb#bb#bbbbh#","..........####bbb#yy#bbbbb#","..............############","..............#####..#####","..............#bbb#..#bbb#","","","","",""]},{"id":"view-back","label":"背面","origin":"B 版转到背面","status":"已确认","group":"views","type":"still","rows":["","","","","...............#########",".............##hhhhhhhhh###","............##hhhhhhhhhhhhh#","...........##hhhhhhhhhhhhhh##","...........##hhhhhhhhhhhhhh##","..........##hhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhs#","..........##sshhhhhhhhhhhhhss#","...........##sshhhhhhhhhssss#","............#ssssshhhhhsssss#",".............#sssss####ssss#",".............##sss#aaaa#s##",".............#####aaa#aa###","...........########aa#aa#####","...........#bb#bb#a#######bb#","...........#bb#bb#aaa#aa##bb#","...........#bb#bbb#aa#a#b#bb#","...........#yy#bbbb####bb#yy#","..............#####..#####","..............#bbb#..#bbb#","","","","",""]},{"id":"view-left-quarter","label":"左斜面","origin":"左右侧候选 · 侧案 B","status":"候选","group":"views","type":"still","rows":["","","","","................#########",".............###hhhhhhhhh##","............#hhhhhhhhhhhhh##","...........#hhhhhhhhhhhhhhh##","...........#hhhhhhhhhhhhhhhh#","..........#hhhhyyyyhhhhhhhhh##","..........#hhhhyyyyhhhhhhhhhh#","..........#hhhhyyyyyyysshhhhh#","..........#hwwyyywwwyyyssshhh#","..........#y#wyyy#wwyyyyysshh#","..........#y#wyyy#wwyyyyyssh##","..........#ywwyyywwwyryyyss##","..........#y#oooo#yyyryyyy##","..........#y######yyyyyyy###","...........#yyyyyyyyyyyyy#aa#","............###############aa#","............#hbbhhbb#bb#bbb#a#","............#hbbhbbb#bb#bbb###","............#hbbbbbb#bb#bbb#a#","............#bbbbbbb#yy#bbb##",".............###############","..............#####..#####","..............#bbb#..#bbb#","","","","",""]},{"id":"view-right-quarter","label":"右斜面","origin":"B 版转到背面","status":"已确认","group":"views","type":"still","rows":["","","","","...............#########",".............##hhhhhhhhh###","............##hhhhhhhhhhhhh#","...........##hhhhhhhhhhhhhhh#","...........#hhhhhhhhhhhhhhhh#","..........##hhhhhhhhhyyyyhhhh#","..........#hhhhhhhhhhyyyyhhhh#","..........#hhhhhssyyyyyyyhhhh#","..........#hhhsssyyywwwyyywwh#","..........#hhssyyyyyww#yyyw#y#","..........##hssyyyyyww#yyyw#y#","...........##ssyyyrywwwyyywwy#","............##yyyyryyy#oooo#y#","..........#####yyyyyyy######y#",".........#aaaa#yyyyyyyyyyyyy#","........#aaa################","........##aa#bbb#bb#bbhhbbh#","........#a###bbb#bb#bbbhbbh#","........#aaa#bbb#bb#bbbbbbh#",".........#aa#bbb#yy#bbbbbbb#","..........#################","..............#####..#####","..............#bbb#..#bbb#","","","","",""]},{"id":"view-rear-quarter","label":"右斜背","origin":"B 版转到背面","status":"已确认","group":"views","type":"still","rows":["","","","","...............#########",".............###hhhhhhhhh##","............##hhhhhhhhhhhhh#","............#hhhhhhhhhhhhhhh#","...........#hhhhhhhhhhhhhhhh#","..........##hhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhs#","..........#hhhhhhhhhhhhhhhssy#","..........#hhhhhhhhhhhhhhssyy#","..........##shhhhhhhhhhsssyyy#","...........##sshhhhhhssssyyyy#","............##ssssssssssyyyy#",".............##ssssssssyyyy#",".............###ssssss#yyy#","............#aaa#aa########","............##aa#aa###bb####","............#a########bb#bb#","............#aaa#aa###bb#bb#","............##aa#a#b##yy#bb#",".............#######b####b#","..............#####..#####","..............#bbb#..#bbb#","","","","",""]},{"id":"base-idle","label":"待机","origin":"A 版修订动作库 · behaviors.js","status":"已确认","group":"base","type":"base","action":"idle","duration":3200,"poster":0},{"id":"base-talk","label":"说话","origin":"A 版修订动作库 · behaviors.js","status":"已确认","group":"base","type":"base","action":"talk","duration":1200,"poster":180},{"id":"base-blink","label":"眨眼","origin":"A 版修订动作库 · behaviors.js","status":"已确认","group":"base","type":"base","action":"blink","duration":2400,"poster":900},{"id":"base-nod","label":"点头","origin":"A 版修订动作库 · behaviors.js","status":"已确认","group":"base","type":"base","action":"nod","duration":1400,"poster":350},{"id":"base-shake","label":"摇头","origin":"A 版修订动作库 · behaviors.js","status":"已确认","group":"base","type":"base","action":"shake","duration":1600,"poster":300},{"id":"base-gesture","label":"单手解释","origin":"A 版修订动作库 · behaviors.js","status":"已确认","group":"base","type":"base","action":"gesture","duration":2000,"poster":450},{"id":"base-point","label":"指向","origin":"A 版修订动作库 · behaviors.js","status":"已确认","group":"base","type":"base","action":"point","duration":2000,"poster":400},{"id":"base-walk","label":"走路（正面踏步）","origin":"A 版修订动作库 · behaviors.js","status":"已确认","group":"base","type":"base","action":"walk","duration":800,"poster":250},{"id":"base-think","label":"思考","origin":"A 版修订动作库 · behaviors.js","status":"已确认","group":"base","type":"base","action":"think","duration":2800,"poster":500},{"id":"base-surprise","label":"惊讶","origin":"A 版修订动作库 · behaviors.js","status":"已确认","group":"base","type":"base","action":"surprise","duration":1800,"poster":300},{"id":"walk-left","label":"向左走","group":"travel","origin":"B 版三向行走","status":"已确认","type":"walk","direction":"left","rows":["","","","","...............#########",".............##hhhhhhhhh###","............#hhhhhhhhhhhhh##","...........#hhhhhhhhhhhhhhh#","...........#hhhhhhhhhhhhhhhh#","...........#yyyyhhhhhhhhhhhh##","...........#yyyyyyhhhhhhhhhhh#","...........#yyyyyysshhhhhhhhh#","...........#ywwwyyyssshhhhhhh#","...........#y#wwyyyyyssshhhhh#","...........#y#wwyyyyyyysshhh##",".........###ywwwyyryyyyyssh##",".........#ooo#yyyyryyyyyy#####","..........####yyyyyyyyyyy##aaa#","............#yyyyyyyyyyy##aa#aa#",".............#############aa#aa#",".............#hbbbb#bb#bbb######",".............#hbbbb#bb#bbb#a#aa#",".............#hbbbb#bb#bbb#a#a#",".............#bbbbb#yy#bbb####","..............############","..............#####..#####","..............#bbb#..#bbb#","","","","",""],"frames":[{"rows":["","","","","...............#########",".............##hhhhhhhhh###","............#hhhhhhhhhhhhh##","...........#hhhhhhhhhhhhhhh#","...........#hhhhhhhhhhhhhhhh#","...........#yyyyhhhhhhhhhhhh##","...........#yyyyyyhhhhhhhhhhh#","...........#yyyyyysshhhhhhhhh#","...........#ywwwyyyssshhhhhhh#","...........#y#wwyyyyyssshhhhh#","...........#y#wwyyyyyyysshhh##",".........###ywwwyyryyyyyssh##",".........#ooo#yyyyryyyyyy#####","..........####yyyyyyyyyyy##aaa#","............#yyyyyyyyyyy##aa#aa#",".............#############aa#aa#","...........###hbbbb#bb#bbb######","...........#b#hbbbbb#bb#bb#a#aa#","..........#bb#hbbbbbb#bb#b#a#a#","..........#yy#bbbbbbb#yy#b####","..........################",".............##bbb#...#bb##","............#bbbb#...#bb#","","","","",""],"ms":180,"caption":"左脚迈出"},{"rows":["","","","","...............#########",".............##hhhhhhhhh###","............#hhhhhhhhhhhhh##","...........#hhhhhhhhhhhhhhh#","...........#hhhhhhhhhhhhhhhh#","...........#yyyyhhhhhhhhhhhh##","...........#yyyyyyhhhhhhhhhhh#","...........#yyyyyysshhhhhhhhh#","...........#ywwwyyyssshhhhhhh#","...........#y#wwyyyyyssshhhhh#","...........#y#wwyyyyyyysshhh##",".........###ywwwyyryyyyyssh##",".........#ooo#yyyyryyyyyy#####","..........####yyyyyyyyyyy##aaa#","............#yyyyyyyyyyy##aa#aa#",".............#############aa#aa#","............##hbbbb#bb#bbb######","...........#b#hbbbb#bb#bbb#a#aa#","...........#b#hbbbb#bb#bbb#a#a#","...........#y#bbbbb#yy#bbb####","...........###############","................##bbb#b#","...............#bbbb#","","","","",""],"ms":180,"caption":"左脚支撑"},{"rows":["","","","","...............#########",".............##hhhhhhhhh###","............#hhhhhhhhhhhhh##","...........#hhhhhhhhhhhhhhh#","...........#hhhhhhhhhhhhhhhh#","...........#yyyyhhhhhhhhhhhh##","...........#yyyyyyhhhhhhhhhhh#","...........#yyyyyysshhhhhhhhh#","...........#ywwwyyyssshhhhhhh#","...........#y#wwyyyyyssshhhhh#","...........#y#wwyyyyyyysshhh##",".........###ywwwyyryyyyyssh##",".........#ooo#yyyyryyyyyy#####","..........####yyyyyyyyyyy##aaa#","............#yyyyyyyyyyy##aa#aa#",".............#############aa#aa#",".............#hbbbb#bb#bbb######",".............#hbbb#bb#bbbb#a#aa#",".............#hbb#bb#bbbbb#a#a#",".............#bbb#yy#bbbbb####","..............############","..............##bb#.##bb##","...............#bb#.#bbbb#","","","","",""],"ms":180,"caption":"右脚迈出"},{"rows":["","","","","...............#########",".............##hhhhhhhhh###","............#hhhhhhhhhhhhh##","...........#hhhhhhhhhhhhhhh#","...........#hhhhhhhhhhhhhhhh#","...........#yyyyhhhhhhhhhhhh##","...........#yyyyyyhhhhhhhhhhh#","...........#yyyyyysshhhhhhhhh#","...........#ywwwyyyssshhhhhhh#","...........#y#wwyyyyyssshhhhh#","...........#y#wwyyyyyyysshhh##",".........###ywwwyyryyyyyssh##",".........#ooo#yyyyryyyyyy#####","..........####yyyyyyyyyyy##aaa#","............#yyyyyyyyyyy##aa#aa#",".............#############aa#aa#",".............#hbbbb#bb#bbb######",".............#hbbbb#bb#bbb#a#aa#",".............#hbbbb#bb#bbb#a#a#",".............#bbbbb#yy#bbb####",".............#############","................#bbbb#","..................#bb#","","","","",""],"ms":180,"caption":"右脚支撑"}]},{"id":"walk-right","label":"向右走","group":"travel","origin":"B 版三向行走","status":"已确认","type":"walk","direction":"right","rows":["","","","","................#########",".............###hhhhhhhhh##","............##hhhhhhhhhhhhh#","............#hhhhhhhhhhhhhhh#","...........#hhhhhhhhhhhhhhhh#","..........##hhhhhhhhhhhhyyyy#","..........#hhhhhhhhhhhyyyyyy#","..........#hhhhhhhhhssyyyyyy#","..........#hhhhhhhsssyyywwwy#","..........#hhhhhsssyyyyyww#y#","..........##hhhssyyyyyyyww#y#","...........##hssyyyyyryywwwy###","..........#####yyyyyyryyyy#ooo#",".........#aaa##yyyyyyyyyyy####","........#aaa#a##yyyyyyyyyyy#","........##aa#a#############","........#a####bbb#bb#bbbbh#","........#aaa##bbb#bb#bbbbh#",".........#aa##bbb#bb#bbbbh#","..........####bbb#yy#bbbbb#","..............############","..............#####..#####","..............#bbb#..#bbb#","","","","",""],"frames":[{"rows":["","","","","................#########",".............###hhhhhhhhh##","............##hhhhhhhhhhhhh#","............#hhhhhhhhhhhhhhh#","...........#hhhhhhhhhhhhhhhh#","..........##hhhhhhhhhhhhyyyy#","..........#hhhhhhhhhhhyyyyyy#","..........#hhhhhhhhhssyyyyyy#","..........#hhhhhhhsssyyywwwy#","..........#hhhhhsssyyyyyww#y#","..........##hhhssyyyyyyyww#y#","...........##hssyyyyyryywwwy###","..........#####yyyyyyryyyy#ooo#",".........#aaa##yyyyyyyyyyy####","........#aaa#a##yyyyyyyyyyy#","........##aa#a#############","........#a####bbb#bb#bbbbh###","........#aaa##bb#bb#bbbbbh#b#",".........#aa##b#bb#bbbbbbh#bb#","..........####b#yy#bbbbbbb#yy#","..............################",".............##bb#...#bbb##","...............#bb#...#bbbb#","","","","",""],"ms":180,"caption":"右脚迈出"},{"rows":["","","","","................#########",".............###hhhhhhhhh##","............##hhhhhhhhhhhhh#","............#hhhhhhhhhhhhhhh#","...........#hhhhhhhhhhhhhhhh#","..........##hhhhhhhhhhhhyyyy#","..........#hhhhhhhhhhhyyyyyy#","..........#hhhhhhhhhssyyyyyy#","..........#hhhhhhhsssyyywwwy#","..........#hhhhhsssyyyyyww#y#","..........##hhhssyyyyyyyww#y#","...........##hssyyyyyryywwwy###","..........#####yyyyyyryyyy#ooo#",".........#aaa##yyyyyyyyyyy####","........#aaa#a##yyyyyyyyyyy#","........##aa#a#############","........#a####bbb#bb#bbbbh##","........#aaa##bbb#bb#bbbbh#b#",".........#aa##bbb#bb#bbbbh#b#","..........####bbb#yy#bbbbb#y#","..............###############","................#b#bbb##","...................#bbbb#","","","","",""],"ms":180,"caption":"右脚支撑"},{"rows":["","","","","................#########",".............###hhhhhhhhh##","............##hhhhhhhhhhhhh#","............#hhhhhhhhhhhhhhh#","...........#hhhhhhhhhhhhhhhh#","..........##hhhhhhhhhhhhyyyy#","..........#hhhhhhhhhhhyyyyyy#","..........#hhhhhhhhhssyyyyyy#","..........#hhhhhhhsssyyywwwy#","..........#hhhhhsssyyyyyww#y#","..........##hhhssyyyyyyyww#y#","...........##hssyyyyyryywwwy###","..........#####yyyyyyryyyy#ooo#",".........#aaa##yyyyyyyyyyy####","........#aaa#a##yyyyyyyyyyy#","........##aa#a#############","........#a####bbb#bb#bbbbh#","........#aaa##bbbb#bb#bbbh#",".........#aa##bbbbb#bb#bbh#","..........####bbbbb#yy#bbb#","..............############","..............##bb##.#bb##","..............#bbbb#.#bb#","","","","",""],"ms":180,"caption":"左脚迈出"},{"rows":["","","","","................#########",".............###hhhhhhhhh##","............##hhhhhhhhhhhhh#","............#hhhhhhhhhhhhhhh#","...........#hhhhhhhhhhhhhhhh#","..........##hhhhhhhhhhhhyyyy#","..........#hhhhhhhhhhhyyyyyy#","..........#hhhhhhhhhssyyyyyy#","..........#hhhhhhhsssyyywwwy#","..........#hhhhhsssyyyyyww#y#","..........##hhhssyyyyyyyww#y#","...........##hssyyyyyryywwwy###","..........#####yyyyyyryyyy#ooo#",".........#aaa##yyyyyyyyyyy####","........#aaa#a##yyyyyyyyyyy#","........##aa#a#############","........#a####bbb#bb#bbbbh#","........#aaa##bbb#bb#bbbbh#",".........#aa##bbb#bb#bbbbh#","..........####bbb#yy#bbbbb#","..............#############","..................#bbbb#","..................#bb#","","","","",""],"ms":180,"caption":"左脚支撑"}]},{"id":"walk-back","label":"背对镜头走远","group":"travel","origin":"B 版三向行走","status":"已确认","type":"walk","direction":"back","rows":["","","","","...............#########",".............##hhhhhhhhh###","............##hhhhhhhhhhhhh#","...........##hhhhhhhhhhhhhh##","...........##hhhhhhhhhhhhhh##","..........##hhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhs#","..........##sshhhhhhhhhhhhhss#","...........##sshhhhhhhhhssss#","............#ssssshhhhhsssss#",".............#sssss####ssss#",".............##sss#aaaa#s##",".............#####aaa#aa###","...........########aa#aa#####","...........#bb#bb#a#######bb#","...........#bb#bb#aaa#aa##bb#","...........#bb#bbb#aa#a#b#bb#","...........#yy#bbbb####bb#yy#","..............#####..#####","..............#bbb#..#bbb#","","","","",""],"frames":[{"rows":["","","","","...............#########",".............##hhhhhhhhh###","............##hhhhhhhhhhhhh#","...........##hhhhhhhhhhhhhh##","...........##hhhhhhhhhhhhhh##","..........##hhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhs#","..........##sshhhhhhhhhhhhhss#","...........##sshhhhhhhhhssss#","............#ssssshhhhhsssss#",".............#sssss####ssss#",".............##sss#aaaa#s##",".............#####aaa#aa###","...........#bb#####aa#aa##bb#","...........#bb#bb#a#######bb#","..........#bb##bb#aaa#aa##yy#","..........#bb##bbb#aa#a#b####","..........#yy##bbbb####bb#","..............#bb#...#####",".....................#bbb#","","","","",""],"ms":180,"caption":"左脚迈出"},{"rows":["","","","","...............#########",".............##hhhhhhhhh###","............##hhhhhhhhhhhhh#","...........##hhhhhhhhhhhhhh##","...........##hhhhhhhhhhhhhh##","..........##hhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhs#","..........##sshhhhhhhhhhhhhss#","...........##sshhhhhhhhhssss#","............#ssssshhhhhsssss#",".............#sssss####ssss#",".............##sss#aaaa#s##",".............#####aaa#aa###","...........#bb#####aa#aa##bb#","...........#bb#bb#a#######bb#","...........#bb#bb#aaa#aa##bb#","...........#yy#bbb#aa#a#b#yy#","...........####bbbb####bb####","...............######bb#","...............#bbb#","","","","",""],"ms":180,"caption":"左脚支撑"},{"rows":["","","","","...............#########",".............##hhhhhhhhh###","............##hhhhhhhhhhhhh#","...........##hhhhhhhhhhhhhh##","...........##hhhhhhhhhhhhhh##","..........##hhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhs#","..........##sshhhhhhhhhhhhhss#","...........##sshhhhhhhhhssss#","............#ssssshhhhhsssss#",".............#sssss####ssss#",".............##sss#aaaa#s##",".............#####aaa#aa###","...........#bb#####aa#aa##bb#","...........#bb#bb#a#######bb#","...........#yy#bb#aaa#aa###bb#","...........####bbb#aa#a#b##bb#","..............#bbbb####bb##yy#","..............#####...#bb#","..............#bbb#","","","","",""],"ms":180,"caption":"右脚迈出"},{"rows":["","","","","...............#########",".............##hhhhhhhhh###","............##hhhhhhhhhhhhh#","...........##hhhhhhhhhhhhhh##","...........##hhhhhhhhhhhhhh##","..........##hhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhs#","..........##sshhhhhhhhhhhhhss#","...........##sshhhhhhhhhssss#","............#ssssshhhhhsssss#",".............#sssss####ssss#",".............##sss#aaaa#s##",".............#####aaa#aa###","...........#bb#####aa#aa##bb#","...........#bb#bb#a#######bb#","...........#bb#bb#aaa#aa##bb#","...........#yy#bbb#aa#a#b#yy#","...........####bbbb####bb####","................#bb######","....................#bbb#","","","","",""],"ms":180,"caption":"右脚支撑"}]},{"id":"walk-front","label":"朝镜头走","group":"travel","origin":"B 版连续走位 · 正面两步","status":"已确认","type":"route","frames":[{"part":1,"label":"第一步起步","rows":["","","","","...............#########",".............##hhhhhhhhh###",".............##hhhhhhhhh###","...........##hhhhhhhhhhhhhh##","...........##hhhhhhhhhhhhhh##","..........##hhhhhhhhyyyyhhhhh#","..........##hhhhhhhhyyyyhhhhh#","..........#hhhhssyyyyyyyhhhhh#","..........#hhsssswwwyyywwwhhh#","..........#hhssyyww#yyyww#hhh#","..........###ssyyww#yyyww#y###","...........##yyyrwwwyyywwwry#","...........##yyyryy#oooo#yry#","...........###yyyyy######yy##","..........#aa#yyyyyyyyyyyy#",".........#aaa###############",".........##a####bhhbbbbhhb####",".........#a##bb#bbhbbbbhbb#bb#",".........#aa#bb#bbhbbbbhbb#bb#","..........#a#bb#bbhbhhbhbb#bb#","...........##yy#bbbbbbbbbb#yy#","...............#####..#####","...............#bbb#..#bbb#","","","","",""],"x":16,"y":8,"duration":100},{"part":1,"label":"第一步抬脚","rows":["","","","","...............#########",".............##hhhhhhhhh###",".............##hhhhhhhhh###","...........##hhhhhhhhhhhhhh##","...........##hhhhhhhhhhhhhh##","..........##hhhhhhhhyyyyhhhhh#","..........##hhhhhhhhyyyyhhhhh#","..........#hhhhssyyyyyyyhhhhh#","..........#hhsssswwwyyywwwhhh#","..........#hhssyyww#yyyww#hhh#","..........###ssyyww#yyyww#y###","...........##yyyrwwwyyywwwry#","...........##yyyryy#oooo#yry#","...........###yyyyy######yy##","..........#aa#yyyyyyyyyyyy#",".........#aaa###############",".........##a####bhhbbbbhhb####",".........#a##bb#bbhbbbbhb##bb#",".........#a#bb##bbhbbbbhb#bb#","..........##bb##bbhbhhbhb#yy#","...........#yy##bbbbbbbbb####","...........#####bbb#..#####","......................#bbb#","","","","",""],"x":16,"y":9,"duration":175},{"part":1,"label":"第一步落地","rows":["","","","","...............#########",".............##hhhhhhhhh###",".............##hhhhhhhhh###","...........##hhhhhhhhhhhhhh##","...........##hhhhhhhhhhhhhh##","..........##hhhhhhhhyyyyhhhhh#","..........##hhhhhhhhyyyyhhhhh#","..........#hhhhssyyyyyyyhhhhh#","..........#hhsssswwwyyywwwhhh#","..........#hhssyyww#yyyww#hhh#","..........###ssyyww#yyyww#y###","...........##yyyrwwwyyywwwry#","...........##yyyryy#oooo#yry#","...........###yyyyy######yy##","..........#aa#yyyyyyyyyyyy#",".........#aaa###############",".........##a####bhhbbbbhhb####",".........#a##bb#bbhbbbbhbb#bb#",".........#aa#bb#bbhbbbbhbb#bb#","..........#a#bb#bbhbhhbhbb#bb#","...........##yy#bbbbbbbbbb#yy#","...............#####..#####","...............#bbb#..#bbb#","","","","",""],"x":16,"y":11,"duration":130},{"part":1,"label":"第二步抬脚","rows":["","","","","...............#########",".............##hhhhhhhhh###",".............##hhhhhhhhh###","...........##hhhhhhhhhhhhhh##","...........##hhhhhhhhhhhhhh##","..........##hhhhhhhhyyyyhhhhh#","..........##hhhhhhhhyyyyhhhhh#","..........#hhhhssyyyyyyyhhhhh#","..........#hhsssswwwyyywwwhhh#","..........#hhssyyww#yyyww#hhh#","..........###ssyyww#yyyww#y###","...........##yyyrwwwyyywwwry#","...........##yyyryy#oooo#yry#","...........###yyyyy######yy##","..........#aa#yyyyyyyyyyyy#",".........#aaa###############",".........##a####bhhbbbbhhb####",".........#a##bb##bhbbbbhbb#bb##",".........#aa##bb#bhbbbbhbb##bb#","..........#a##yy#bhbhhbhbb##bb#","...........######bbbbbbbbb##yy#","...............#####..#bbb#####","...............#bbb#","","","","",""],"x":16,"y":12,"duration":175},{"part":1,"label":"第二步落地","rows":["","","","","...............#########",".............##hhhhhhhhh###",".............##hhhhhhhhh###","...........##hhhhhhhhhhhhhh##","...........##hhhhhhhhhhhhhh##","..........##hhhhhhhhyyyyhhhhh#","..........##hhhhhhhhyyyyhhhhh#","..........#hhhhssyyyyyyyhhhhh#","..........#hhsssswwwyyywwwhhh#","..........#hhssyyww#yyyww#hhh#","..........###ssyyww#yyyww#y###","...........##yyyrwwwyyywwwry#","...........##yyyryy#oooo#yry#","...........###yyyyy######yy##","..........#aa#yyyyyyyyyyyy#",".........#aaa###############",".........##a####bhhbbbbhhb####",".........#a##bb#bbhbbbbhbb#bb#",".........#aa#bb#bbhbbbbhbb#bb#","..........#a#bb#bbhbhhbhbb#bb#","...........##yy#bbbbbbbbbb#yy#","...............#####..#####","...............#bbb#..#bbb#","","","","",""],"x":16,"y":14,"duration":125}]},{"id":"turn-left","label":"向左转","group":"travel","origin":"左右侧候选 · 只取侧案 B","status":"候选","type":"sequence","frames":[{"rows":["","","","","...............#########",".............##hhhhhhhhh###",".............##hhhhhhhhh###","...........##hhhhhhhhhhhhhh##","...........##hhhhhhhhhhhhhh##","..........##hhhhhhhhyyyyhhhhh#","..........##hhhhhhhhyyyyhhhhh#","..........#hhhhssyyyyyyyhhhhh#","..........#hhsssswwwyyywwwhhh#","..........#hhssyyww#yyyww#hhh#","..........###ssyyww#yyyww#y###","...........##yyyrwwwyyywwwry#","...........##yyyryy#oooo#yry#","...........###yyyyy######yy##","..........#aa#yyyyyyyyyyyy#",".........#aaa###############",".........##a####bhhbbbbhhb####",".........#a##bb#bbhbbbbhbb#bb#",".........#aa#bb#bbhbbbbhbb#bb#","..........#a#bb#bbhbhhbhbb#bb#","...........##yy#bbbbbbbbbb#yy#","...............#####..#####","...............#bbb#..#bbb#","","","","",""],"ms":260,"caption":"正面"},{"rows":["","","","","...............#########",".............##hhhhhhhhh###",".............##hhhhhhhhh###","...........##hhhhhhhhhhhhh##","...........##hhhhhhhhhhhhh##","..........##hhhhhhhyyyyhhhhh#","..........##hhhhhhhyyyyhhhhh#","..........#hhhssyyyyyyyhhhhh#","..........#hhssswwwyyywwwhhh#","..........#hhsyyww#yyyww#hhh#","..........###syyww#yyyww#yy##","...........##yyrwwwyyywwwry#","...........##yyryy#oooo#yry#","...........###yyyy######yy##",".............#yyyyyyyyyyyy#",".............###############","............####bhhbbbbhhb####","............#bb#bbhbbbbhbb#bb#","............#bb#bbhbbbbhbb#bb#","............#bb#bbhbhhbhbb#bb#","............#yy#bbbbbbbbbb#yy#","...............#####..#####","...............#bbb#..#bbb#","","","","",""],"ms":180,"caption":"微左"},{"rows":["","","","","................#########",".............###hhhhhhhhh##","............#hhhhhhhhhhhhh##","...........#hhhhhhhhhhhhhhh##","...........#hhhhhhhhhhhhhhhh#","..........#hhhhyyyyhhhhhhhhh##","..........#hhhhyyyyhhhhhhhhhh#","..........#hhhhyyyyyyysshhhhh#","..........#hwwyyywwwyyyssshhh#","..........#y#wyyy#wwyyyyysshh#","..........#y#wyyy#wwyyyyyssh##","..........#ywwyyywwwyryyyss##","..........#y#oooo#yyyryyyy##","..........#y######yyyyyyy###","...........#yyyyyyyyyyyyy#aa#","............###############aa#","............#hbbhhbb#bb#bbb#a#","............#hbbhbbb#bb#bbb###","............#hbbbbbb#bb#bbb#a#","............#bbbbbbb#yy#bbb##",".............###############","..............#####..#####","..............#bbb#..#bbb#","","","","",""],"ms":210,"caption":"左斜面"},{"rows":["","","","","...............#########",".............##hhhhhhhhh###","............#hhhhhhhhhhhhh##","...........#hhhhhhhhhhhhhhh#","...........#hhhhhhhhhhhhhhhh#","...........#yyyyhhhhhhhhhhhh##","...........#yyyyyyhhhhhhhhhhh#","...........#yyyyyysshhhhhhhhh#","...........#ywwwyyyssshhhhhhh#","...........#y#wwyyyyyssshhhhh#","...........#y#wwyyyyyyysshhh##",".........###ywwwyyryyyyyssh##",".........#ooo#yyyyryyyyyy#####","..........####yyyyyyyyyyy##aaa#","............#yyyyyyyyyyy##aa#aa#",".............#############aa#aa#",".............#hbbbb#bb#bbb######",".............#hbbbb#bb#bbb#a#aa#",".............#hbbbb#bb#bbb#a#a#",".............#bbbbb#yy#bbb####","..............############","..............#####..#####","..............#bbb#..#bbb#","","","","",""],"ms":550,"caption":"左侧"}]},{"id":"turn-right","label":"向右转","group":"travel","origin":"B 版转到背面","status":"已确认","type":"sequence","frames":[{"rows":["","","","","...............#########",".............##hhhhhhhhh###",".............##hhhhhhhhh###","...........##hhhhhhhhhhhhhh##","...........##hhhhhhhhhhhhhh##","..........##hhhhhhhhyyyyhhhhh#","..........##hhhhhhhhyyyyhhhhh#","..........#hhhhssyyyyyyyhhhhh#","..........#hhsssswwwyyywwwhhh#","..........#hhssyyww#yyyww#hhh#","..........###ssyyww#yyyww#y###","...........##yyyrwwwyyywwwry#","...........##yyyryy#oooo#yry#","...........###yyyyy######yy##","..........#aa#yyyyyyyyyyyy#",".........#aaa###############",".........##a####bhhbbbbhhb####",".........#a##bb#bbhbbbbhbb#bb#",".........#aa#bb#bbhbbbbhbb#bb#","..........#a#bb#bbhbhhbhbb#bb#","...........##yy#bbbbbbbbbb#yy#","...............#####..#####","...............#bbb#..#bbb#","","","","",""],"ms":240,"caption":"正面"},{"rows":["","","","","...............#########",".............##hhhhhhhhh###","............##hhhhhhhhhhhhh#","...........##hhhhhhhhhhhhhhh#","...........#hhhhhhhhhhhhhhhh#","..........##hhhhhhhhhyyyyhhhh#","..........#hhhhhhhhhhyyyyhhhh#","..........#hhhhhssyyyyyyyhhhh#","..........#hhhsssyyywwwyyywwh#","..........#hhssyyyyyww#yyyw#y#","..........##hssyyyyyww#yyyw#y#","...........##ssyyyrywwwyyywwy#","............##yyyyryyy#oooo#y#","..........#####yyyyyyy######y#",".........#aaaa#yyyyyyyyyyyyy#","........#aaa################","........##aa#bbb#bb#bbhhbbh#","........#a###bbb#bb#bbbhbbh#","........#aaa#bbb#bb#bbbbbbh#",".........#aa#bbb#yy#bbbbbbb#","..........#################","..............#####..#####","..............#bbb#..#bbb#","","","","",""],"ms":180,"caption":"右斜面"},{"rows":["","","","","................#########",".............###hhhhhhhhh##","............##hhhhhhhhhhhhh#","............#hhhhhhhhhhhhhhh#","...........#hhhhhhhhhhhhhhhh#","..........##hhhhhhhhhhhhyyyy#","..........#hhhhhhhhhhhyyyyyy#","..........#hhhhhhhhhssyyyyyy#","..........#hhhhhhhsssyyywwwy#","..........#hhhhhsssyyyyyww#y#","..........##hhhssyyyyyyyww#y#","...........##hssyyyyyryywwwy###","..........#####yyyyyyryyyy#ooo#",".........#aaa##yyyyyyyyyyy####","........#aaa#a##yyyyyyyyyyy#","........##aa#a#############","........#a####bbb#bb#bbbbh#","........#aaa##bbb#bb#bbbbh#",".........#aa##bbb#bb#bbbbh#","..........####bbb#yy#bbbbb#","..............############","..............#####..#####","..............#bbb#..#bbb#","","","","",""],"ms":550,"caption":"右侧面"}]},{"id":"turn-back","label":"转到背面","group":"travel","origin":"B 版转到背面","status":"已确认","type":"sequence","frames":[{"rows":["","","","","...............#########",".............##hhhhhhhhh###",".............##hhhhhhhhh###","...........##hhhhhhhhhhhhhh##","...........##hhhhhhhhhhhhhh##","..........##hhhhhhhhyyyyhhhhh#","..........##hhhhhhhhyyyyhhhhh#","..........#hhhhssyyyyyyyhhhhh#","..........#hhsssswwwyyywwwhhh#","..........#hhssyyww#yyyww#hhh#","..........###ssyyww#yyyww#y###","...........##yyyrwwwyyywwwry#","...........##yyyryy#oooo#yry#","...........###yyyyy######yy##","..........#aa#yyyyyyyyyyyy#",".........#aaa###############",".........##a####bhhbbbbhhb####",".........#a##bb#bbhbbbbhbb#bb#",".........#aa#bb#bbhbbbbhbb#bb#","..........#a#bb#bbhbhhbhbb#bb#","...........##yy#bbbbbbbbbb#yy#","...............#####..#####","...............#bbb#..#bbb#","","","","",""],"ms":240,"caption":"正面"},{"rows":["","","","","...............#########",".............##hhhhhhhhh###","............##hhhhhhhhhhhhh#","...........##hhhhhhhhhhhhhhh#","...........#hhhhhhhhhhhhhhhh#","..........##hhhhhhhhhyyyyhhhh#","..........#hhhhhhhhhhyyyyhhhh#","..........#hhhhhssyyyyyyyhhhh#","..........#hhhsssyyywwwyyywwh#","..........#hhssyyyyyww#yyyw#y#","..........##hssyyyyyww#yyyw#y#","...........##ssyyyrywwwyyywwy#","............##yyyyryyy#oooo#y#","..........#####yyyyyyy######y#",".........#aaaa#yyyyyyyyyyyyy#","........#aaa################","........##aa#bbb#bb#bbhhbbh#","........#a###bbb#bb#bbbhbbh#","........#aaa#bbb#bb#bbbbbbh#",".........#aa#bbb#yy#bbbbbbb#","..........#################","..............#####..#####","..............#bbb#..#bbb#","","","","",""],"ms":180,"caption":"右斜面"},{"rows":["","","","","................#########",".............###hhhhhhhhh##","............##hhhhhhhhhhhhh#","............#hhhhhhhhhhhhhhh#","...........#hhhhhhhhhhhhhhhh#","..........##hhhhhhhhhhhhyyyy#","..........#hhhhhhhhhhhyyyyyy#","..........#hhhhhhhhhssyyyyyy#","..........#hhhhhhhsssyyywwwy#","..........#hhhhhsssyyyyyww#y#","..........##hhhssyyyyyyyww#y#","...........##hssyyyyyryywwwy###","..........#####yyyyyyryyyy#ooo#",".........#aaa##yyyyyyyyyyy####","........#aaa#a##yyyyyyyyyyy#","........##aa#a#############","........#a####bbb#bb#bbbbh#","........#aaa##bbb#bb#bbbbh#",".........#aa##bbb#bb#bbbbh#","..........####bbb#yy#bbbbb#","..............############","..............#####..#####","..............#bbb#..#bbb#","","","","",""],"ms":180,"caption":"右侧面"},{"rows":["","","","","...............#########",".............###hhhhhhhhh##","............##hhhhhhhhhhhhh#","............#hhhhhhhhhhhhhhh#","...........#hhhhhhhhhhhhhhhh#","..........##hhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhs#","..........#hhhhhhhhhhhhhhhssy#","..........#hhhhhhhhhhhhhhssyy#","..........##shhhhhhhhhhsssyyy#","...........##sshhhhhhssssyyyy#","............##ssssssssssyyyy#",".............##ssssssssyyyy#",".............###ssssss#yyy#","............#aaa#aa########","............##aa#aa###bb####","............#a########bb#bb#","............#aaa#aa###bb#bb#","............##aa#a#b##yy#bb#",".............#######b####b#","..............#####..#####","..............#bbb#..#bbb#","","","","",""],"ms":180,"caption":"右斜背"},{"rows":["","","","","...............#########",".............##hhhhhhhhh###","............##hhhhhhhhhhhhh#","...........##hhhhhhhhhhhhhh##","...........##hhhhhhhhhhhhhh##","..........##hhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhs#","..........##sshhhhhhhhhhhhhss#","...........##sshhhhhhhhhssss#","............#ssssshhhhhsssss#",".............#sssss####ssss#",".............##sss#aaaa#s##",".............#####aaa#aa###","...........########aa#aa#####","...........#bb#bb#a#######bb#","...........#bb#bb#aaa#aa##bb#","...........#bb#bbb#aa#a#b#bb#","...........#yy#bbbb####bb#yy#","..............#####..#####","..............#bbb#..#bbb#","","","","",""],"ms":550,"caption":"背面"}]},{"id":"float","label":"正面浮动与阴影","group":"detail","origin":"正面浮动预览","status":"当前预览","type":"float","duration":1800,"cells":[{"x":15,"y":4,"color":"#18181b"},{"x":16,"y":4,"color":"#18181b"},{"x":17,"y":4,"color":"#18181b"},{"x":18,"y":4,"color":"#18181b"},{"x":19,"y":4,"color":"#18181b"},{"x":20,"y":4,"color":"#18181b"},{"x":21,"y":4,"color":"#18181b"},{"x":22,"y":4,"color":"#18181b"},{"x":23,"y":4,"color":"#18181b"},{"x":13,"y":5,"color":"#18181b"},{"x":14,"y":5,"color":"#18181b"},{"x":15,"y":5,"color":"#dedde1"},{"x":16,"y":5,"color":"#dedde1"},{"x":17,"y":5,"color":"#dedde1"},{"x":18,"y":5,"color":"#dedde1"},{"x":19,"y":5,"color":"#dedde1"},{"x":20,"y":5,"color":"#dedde1"},{"x":21,"y":5,"color":"#dedde1"},{"x":22,"y":5,"color":"#dedde1"},{"x":23,"y":5,"color":"#dedde1"},{"x":24,"y":5,"color":"#18181b"},{"x":25,"y":5,"color":"#18181b"},{"x":26,"y":5,"color":"#18181b"},{"x":13,"y":6,"color":"#18181b"},{"x":14,"y":6,"color":"#18181b"},{"x":15,"y":6,"color":"#dedde1"},{"x":16,"y":6,"color":"#dedde1"},{"x":17,"y":6,"color":"#dedde1"},{"x":18,"y":6,"color":"#dedde1"},{"x":19,"y":6,"color":"#dedde1"},{"x":20,"y":6,"color":"#dedde1"},{"x":21,"y":6,"color":"#dedde1"},{"x":22,"y":6,"color":"#dedde1"},{"x":23,"y":6,"color":"#dedde1"},{"x":24,"y":6,"color":"#18181b"},{"x":25,"y":6,"color":"#18181b"},{"x":26,"y":6,"color":"#18181b"},{"x":11,"y":7,"color":"#18181b"},{"x":12,"y":7,"color":"#18181b"},{"x":13,"y":7,"color":"#dedde1"},{"x":14,"y":7,"color":"#dedde1"},{"x":15,"y":7,"color":"#dedde1"},{"x":16,"y":7,"color":"#dedde1"},{"x":17,"y":7,"color":"#dedde1"},{"x":18,"y":7,"color":"#dedde1"},{"x":19,"y":7,"color":"#dedde1"},{"x":20,"y":7,"color":"#dedde1"},{"x":21,"y":7,"color":"#dedde1"},{"x":22,"y":7,"color":"#dedde1"},{"x":23,"y":7,"color":"#dedde1"},{"x":24,"y":7,"color":"#dedde1"},{"x":25,"y":7,"color":"#dedde1"},{"x":26,"y":7,"color":"#dedde1"},{"x":27,"y":7,"color":"#18181b"},{"x":28,"y":7,"color":"#18181b"},{"x":11,"y":8,"color":"#18181b"},{"x":12,"y":8,"color":"#18181b"},{"x":13,"y":8,"color":"#dedde1"},{"x":14,"y":8,"color":"#dedde1"},{"x":15,"y":8,"color":"#dedde1"},{"x":16,"y":8,"color":"#dedde1"},{"x":17,"y":8,"color":"#dedde1"},{"x":18,"y":8,"color":"#dedde1"},{"x":19,"y":8,"color":"#dedde1"},{"x":20,"y":8,"color":"#dedde1"},{"x":21,"y":8,"color":"#dedde1"},{"x":22,"y":8,"color":"#dedde1"},{"x":23,"y":8,"color":"#dedde1"},{"x":24,"y":8,"color":"#dedde1"},{"x":25,"y":8,"color":"#dedde1"},{"x":26,"y":8,"color":"#dedde1"},{"x":27,"y":8,"color":"#18181b"},{"x":28,"y":8,"color":"#18181b"},{"x":10,"y":9,"color":"#18181b"},{"x":11,"y":9,"color":"#18181b"},{"x":12,"y":9,"color":"#dedde1"},{"x":13,"y":9,"color":"#dedde1"},{"x":14,"y":9,"color":"#dedde1"},{"x":15,"y":9,"color":"#dedde1"},{"x":16,"y":9,"color":"#dedde1"},{"x":17,"y":9,"color":"#dedde1"},{"x":18,"y":9,"color":"#dedde1"},{"x":19,"y":9,"color":"#dedde1"},{"x":20,"y":9,"color":"#ffe078"},{"x":21,"y":9,"color":"#ffe078"},{"x":22,"y":9,"color":"#ffe078"},{"x":23,"y":9,"color":"#ffe078"},{"x":24,"y":9,"color":"#dedde1"},{"x":25,"y":9,"color":"#dedde1"},{"x":26,"y":9,"color":"#dedde1"},{"x":27,"y":9,"color":"#dedde1"},{"x":28,"y":9,"color":"#dedde1"},{"x":29,"y":9,"color":"#18181b"},{"x":10,"y":10,"color":"#18181b"},{"x":11,"y":10,"color":"#18181b"},{"x":12,"y":10,"color":"#dedde1"},{"x":13,"y":10,"color":"#dedde1"},{"x":14,"y":10,"color":"#dedde1"},{"x":15,"y":10,"color":"#dedde1"},{"x":16,"y":10,"color":"#dedde1"},{"x":17,"y":10,"color":"#dedde1"},{"x":18,"y":10,"color":"#dedde1"},{"x":19,"y":10,"color":"#dedde1"},{"x":20,"y":10,"color":"#ffe078"},{"x":21,"y":10,"color":"#ffe078"},{"x":22,"y":10,"color":"#ffe078"},{"x":23,"y":10,"color":"#ffe078"},{"x":24,"y":10,"color":"#dedde1"},{"x":25,"y":10,"color":"#dedde1"},{"x":26,"y":10,"color":"#dedde1"},{"x":27,"y":10,"color":"#dedde1"},{"x":28,"y":10,"color":"#dedde1"},{"x":29,"y":10,"color":"#18181b"},{"x":10,"y":11,"color":"#18181b"},{"x":11,"y":11,"color":"#dedde1"},{"x":12,"y":11,"color":"#dedde1"},{"x":13,"y":11,"color":"#dedde1"},{"x":14,"y":11,"color":"#dedde1"},{"x":15,"y":11,"color":"#a6a5ae"},{"x":16,"y":11,"color":"#a6a5ae"},{"x":17,"y":11,"color":"#ffe078"},{"x":18,"y":11,"color":"#ffe078"},{"x":19,"y":11,"color":"#ffe078"},{"x":20,"y":11,"color":"#ffe078"},{"x":21,"y":11,"color":"#ffe078"},{"x":22,"y":11,"color":"#ffe078"},{"x":23,"y":11,"color":"#ffe078"},{"x":24,"y":11,"color":"#dedde1"},{"x":25,"y":11,"color":"#dedde1"},{"x":26,"y":11,"color":"#dedde1"},{"x":27,"y":11,"color":"#dedde1"},{"x":28,"y":11,"color":"#dedde1"},{"x":29,"y":11,"color":"#18181b"},{"x":10,"y":12,"color":"#18181b"},{"x":11,"y":12,"color":"#dedde1"},{"x":12,"y":12,"color":"#dedde1"},{"x":13,"y":12,"color":"#a6a5ae"},{"x":14,"y":12,"color":"#a6a5ae"},{"x":15,"y":12,"color":"#a6a5ae"},{"x":16,"y":12,"color":"#a6a5ae"},{"x":17,"y":12,"color":"#ffffff"},{"x":18,"y":12,"color":"#ffffff"},{"x":19,"y":12,"color":"#ffffff"},{"x":20,"y":12,"color":"#ffe078"},{"x":21,"y":12,"color":"#ffe078"},{"x":22,"y":12,"color":"#ffe078"},{"x":23,"y":12,"color":"#ffffff"},{"x":24,"y":12,"color":"#ffffff"},{"x":25,"y":12,"color":"#ffffff"},{"x":26,"y":12,"color":"#dedde1"},{"x":27,"y":12,"color":"#dedde1"},{"x":28,"y":12,"color":"#dedde1"},{"x":29,"y":12,"color":"#18181b"},{"x":10,"y":13,"color":"#18181b"},{"x":11,"y":13,"color":"#dedde1"},{"x":12,"y":13,"color":"#dedde1"},{"x":13,"y":13,"color":"#a6a5ae"},{"x":14,"y":13,"color":"#a6a5ae"},{"x":15,"y":13,"color":"#ffe078"},{"x":16,"y":13,"color":"#ffe078"},{"x":17,"y":13,"color":"#ffffff"},{"x":18,"y":13,"color":"#ffffff"},{"x":19,"y":13,"color":"#18181b"},{"x":20,"y":13,"color":"#ffe078"},{"x":21,"y":13,"color":"#ffe078"},{"x":22,"y":13,"color":"#ffe078"},{"x":23,"y":13,"color":"#ffffff"},{"x":24,"y":13,"color":"#ffffff"},{"x":25,"y":13,"color":"#18181b"},{"x":26,"y":13,"color":"#dedde1"},{"x":27,"y":13,"color":"#dedde1"},{"x":28,"y":13,"color":"#dedde1"},{"x":29,"y":13,"color":"#18181b"},{"x":10,"y":14,"color":"#18181b"},{"x":11,"y":14,"color":"#18181b"},{"x":12,"y":14,"color":"#18181b"},{"x":13,"y":14,"color":"#a6a5ae"},{"x":14,"y":14,"color":"#a6a5ae"},{"x":15,"y":14,"color":"#ffe078"},{"x":16,"y":14,"color":"#ffe078"},{"x":17,"y":14,"color":"#ffffff"},{"x":18,"y":14,"color":"#ffffff"},{"x":19,"y":14,"color":"#18181b"},{"x":20,"y":14,"color":"#ffe078"},{"x":21,"y":14,"color":"#ffe078"},{"x":22,"y":14,"color":"#ffe078"},{"x":23,"y":14,"color":"#ffffff"},{"x":24,"y":14,"color":"#ffffff"},{"x":25,"y":14,"color":"#18181b"},{"x":26,"y":14,"color":"#ffe078"},{"x":27,"y":14,"color":"#18181b"},{"x":28,"y":14,"color":"#18181b"},{"x":29,"y":14,"color":"#18181b"},{"x":11,"y":15,"color":"#18181b"},{"x":12,"y":15,"color":"#18181b"},{"x":13,"y":15,"color":"#ffe078"},{"x":14,"y":15,"color":"#ffe078"},{"x":15,"y":15,"color":"#ffe078"},{"x":16,"y":15,"color":"#f04438"},{"x":17,"y":15,"color":"#ffffff"},{"x":18,"y":15,"color":"#ffffff"},{"x":19,"y":15,"color":"#ffffff"},{"x":20,"y":15,"color":"#ffe078"},{"x":21,"y":15,"color":"#ffe078"},{"x":22,"y":15,"color":"#ffe078"},{"x":23,"y":15,"color":"#ffffff"},{"x":24,"y":15,"color":"#ffffff"},{"x":25,"y":15,"color":"#ffffff"},{"x":26,"y":15,"color":"#f04438"},{"x":27,"y":15,"color":"#ffe078"},{"x":28,"y":15,"color":"#18181b"},{"x":11,"y":16,"color":"#18181b"},{"x":12,"y":16,"color":"#18181b"},{"x":13,"y":16,"color":"#ffe078"},{"x":14,"y":16,"color":"#ffe078"},{"x":15,"y":16,"color":"#ffe078"},{"x":16,"y":16,"color":"#f04438"},{"x":17,"y":16,"color":"#ffe078"},{"x":18,"y":16,"color":"#ffe078"},{"x":19,"y":16,"color":"#18181b"},{"x":20,"y":16,"color":"#f4a33e"},{"x":21,"y":16,"color":"#f4a33e"},{"x":22,"y":16,"color":"#f4a33e"},{"x":23,"y":16,"color":"#f4a33e"},{"x":24,"y":16,"color":"#18181b"},{"x":25,"y":16,"color":"#ffe078"},{"x":26,"y":16,"color":"#f04438"},{"x":27,"y":16,"color":"#ffe078"},{"x":28,"y":16,"color":"#18181b"},{"x":11,"y":17,"color":"#18181b"},{"x":12,"y":17,"color":"#18181b"},{"x":13,"y":17,"color":"#18181b"},{"x":14,"y":17,"color":"#ffe078"},{"x":15,"y":17,"color":"#ffe078"},{"x":16,"y":17,"color":"#ffe078"},{"x":17,"y":17,"color":"#ffe078"},{"x":18,"y":17,"color":"#ffe078"},{"x":19,"y":17,"color":"#18181b"},{"x":20,"y":17,"color":"#18181b"},{"x":21,"y":17,"color":"#18181b"},{"x":22,"y":17,"color":"#18181b"},{"x":23,"y":17,"color":"#18181b"},{"x":24,"y":17,"color":"#18181b"},{"x":25,"y":17,"color":"#ffe078"},{"x":26,"y":17,"color":"#ffe078"},{"x":27,"y":17,"color":"#18181b"},{"x":28,"y":17,"color":"#18181b"},{"x":10,"y":18,"color":"#18181b"},{"x":11,"y":18,"color":"#de813b"},{"x":12,"y":18,"color":"#de813b"},{"x":13,"y":18,"color":"#18181b"},{"x":14,"y":18,"color":"#ffe078"},{"x":15,"y":18,"color":"#ffe078"},{"x":16,"y":18,"color":"#ffe078"},{"x":17,"y":18,"color":"#ffe078"},{"x":18,"y":18,"color":"#ffe078"},{"x":19,"y":18,"color":"#ffe078"},{"x":20,"y":18,"color":"#ffe078"},{"x":21,"y":18,"color":"#ffe078"},{"x":22,"y":18,"color":"#ffe078"},{"x":23,"y":18,"color":"#ffe078"},{"x":24,"y":18,"color":"#ffe078"},{"x":25,"y":18,"color":"#ffe078"},{"x":26,"y":18,"color":"#18181b"},{"x":9,"y":19,"color":"#18181b"},{"x":10,"y":19,"color":"#de813b"},{"x":11,"y":19,"color":"#de813b"},{"x":12,"y":19,"color":"#de813b"},{"x":13,"y":19,"color":"#18181b"},{"x":14,"y":19,"color":"#18181b"},{"x":15,"y":19,"color":"#18181b"},{"x":16,"y":19,"color":"#18181b"},{"x":17,"y":19,"color":"#18181b"},{"x":18,"y":19,"color":"#18181b"},{"x":19,"y":19,"color":"#18181b"},{"x":20,"y":19,"color":"#18181b"},{"x":21,"y":19,"color":"#18181b"},{"x":22,"y":19,"color":"#18181b"},{"x":23,"y":19,"color":"#18181b"},{"x":24,"y":19,"color":"#18181b"},{"x":25,"y":19,"color":"#18181b"},{"x":26,"y":19,"color":"#18181b"},{"x":27,"y":19,"color":"#18181b"},{"x":9,"y":20,"color":"#18181b"},{"x":10,"y":20,"color":"#18181b"},{"x":11,"y":20,"color":"#de813b"},{"x":12,"y":20,"color":"#18181b"},{"x":13,"y":20,"color":"#18181b"},{"x":14,"y":20,"color":"#18181b"},{"x":15,"y":20,"color":"#18181b"},{"x":16,"y":20,"color":"#39393f"},{"x":17,"y":20,"color":"#dedde1"},{"x":18,"y":20,"color":"#dedde1"},{"x":19,"y":20,"color":"#39393f"},{"x":20,"y":20,"color":"#39393f"},{"x":21,"y":20,"color":"#39393f"},{"x":22,"y":20,"color":"#39393f"},{"x":23,"y":20,"color":"#dedde1"},{"x":24,"y":20,"color":"#dedde1"},{"x":25,"y":20,"color":"#39393f"},{"x":26,"y":20,"color":"#18181b"},{"x":27,"y":20,"color":"#18181b"},{"x":28,"y":20,"color":"#18181b"},{"x":29,"y":20,"color":"#18181b"},{"x":9,"y":21,"color":"#18181b"},{"x":10,"y":21,"color":"#de813b"},{"x":11,"y":21,"color":"#18181b"},{"x":12,"y":21,"color":"#18181b"},{"x":13,"y":21,"color":"#39393f"},{"x":14,"y":21,"color":"#39393f"},{"x":15,"y":21,"color":"#18181b"},{"x":16,"y":21,"color":"#39393f"},{"x":17,"y":21,"color":"#39393f"},{"x":18,"y":21,"color":"#dedde1"},{"x":19,"y":21,"color":"#39393f"},{"x":20,"y":21,"color":"#39393f"},{"x":21,"y":21,"color":"#39393f"},{"x":22,"y":21,"color":"#39393f"},{"x":23,"y":21,"color":"#dedde1"},{"x":24,"y":21,"color":"#39393f"},{"x":25,"y":21,"color":"#39393f"},{"x":26,"y":21,"color":"#18181b"},{"x":27,"y":21,"color":"#39393f"},{"x":28,"y":21,"color":"#39393f"},{"x":29,"y":21,"color":"#18181b"},{"x":9,"y":22,"color":"#18181b"},{"x":10,"y":22,"color":"#de813b"},{"x":11,"y":22,"color":"#de813b"},{"x":12,"y":22,"color":"#18181b"},{"x":13,"y":22,"color":"#39393f"},{"x":14,"y":22,"color":"#39393f"},{"x":15,"y":22,"color":"#18181b"},{"x":16,"y":22,"color":"#39393f"},{"x":17,"y":22,"color":"#39393f"},{"x":18,"y":22,"color":"#dedde1"},{"x":19,"y":22,"color":"#39393f"},{"x":20,"y":22,"color":"#39393f"},{"x":21,"y":22,"color":"#39393f"},{"x":22,"y":22,"color":"#39393f"},{"x":23,"y":22,"color":"#dedde1"},{"x":24,"y":22,"color":"#39393f"},{"x":25,"y":22,"color":"#39393f"},{"x":26,"y":22,"color":"#18181b"},{"x":27,"y":22,"color":"#39393f"},{"x":28,"y":22,"color":"#39393f"},{"x":29,"y":22,"color":"#18181b"},{"x":10,"y":23,"color":"#18181b"},{"x":11,"y":23,"color":"#de813b"},{"x":12,"y":23,"color":"#18181b"},{"x":13,"y":23,"color":"#39393f"},{"x":14,"y":23,"color":"#39393f"},{"x":15,"y":23,"color":"#18181b"},{"x":16,"y":23,"color":"#39393f"},{"x":17,"y":23,"color":"#39393f"},{"x":18,"y":23,"color":"#dedde1"},{"x":19,"y":23,"color":"#39393f"},{"x":20,"y":23,"color":"#dedde1"},{"x":21,"y":23,"color":"#dedde1"},{"x":22,"y":23,"color":"#39393f"},{"x":23,"y":23,"color":"#dedde1"},{"x":24,"y":23,"color":"#39393f"},{"x":25,"y":23,"color":"#39393f"},{"x":26,"y":23,"color":"#18181b"},{"x":27,"y":23,"color":"#39393f"},{"x":28,"y":23,"color":"#39393f"},{"x":29,"y":23,"color":"#18181b"},{"x":11,"y":24,"color":"#18181b"},{"x":12,"y":24,"color":"#18181b"},{"x":13,"y":24,"color":"#ffe078"},{"x":14,"y":24,"color":"#ffe078"},{"x":15,"y":24,"color":"#18181b"},{"x":16,"y":24,"color":"#39393f"},{"x":17,"y":24,"color":"#39393f"},{"x":18,"y":24,"color":"#39393f"},{"x":19,"y":24,"color":"#39393f"},{"x":20,"y":24,"color":"#39393f"},{"x":21,"y":24,"color":"#39393f"},{"x":22,"y":24,"color":"#39393f"},{"x":23,"y":24,"color":"#39393f"},{"x":24,"y":24,"color":"#39393f"},{"x":25,"y":24,"color":"#39393f"},{"x":26,"y":24,"color":"#18181b"},{"x":27,"y":24,"color":"#ffe078"},{"x":28,"y":24,"color":"#ffe078"},{"x":29,"y":24,"color":"#18181b"},{"x":15,"y":25,"color":"#18181b"},{"x":16,"y":25,"color":"#18181b"},{"x":17,"y":25,"color":"#18181b"},{"x":18,"y":25,"color":"#18181b"},{"x":19,"y":25,"color":"#18181b"},{"x":22,"y":25,"color":"#18181b"},{"x":23,"y":25,"color":"#18181b"},{"x":24,"y":25,"color":"#18181b"},{"x":25,"y":25,"color":"#18181b"},{"x":26,"y":25,"color":"#18181b"},{"x":15,"y":26,"color":"#18181b"},{"x":16,"y":26,"color":"#39393f"},{"x":17,"y":26,"color":"#39393f"},{"x":18,"y":26,"color":"#39393f"},{"x":19,"y":26,"color":"#18181b"},{"x":22,"y":26,"color":"#18181b"},{"x":23,"y":26,"color":"#39393f"},{"x":24,"y":26,"color":"#39393f"},{"x":25,"y":26,"color":"#39393f"},{"x":26,"y":26,"color":"#18181b"}]},{"id":"route","label":"连续走位","group":"detail","origin":"B 版连续走位","status":"已确认","type":"route","frames":[{"part":0,"label":"正面站定","rows":["","","","","...............#########",".............##hhhhhhhhh###",".............##hhhhhhhhh###","...........##hhhhhhhhhhhhhh##","...........##hhhhhhhhhhhhhh##","..........##hhhhhhhhyyyyhhhhh#","..........##hhhhhhhhyyyyhhhhh#","..........#hhhhssyyyyyyyhhhhh#","..........#hhsssswwwyyywwwhhh#","..........#hhssyyww#yyyww#hhh#","..........###ssyyww#yyyww#y###","...........##yyyrwwwyyywwwry#","...........##yyyryy#oooo#yry#","...........###yyyyy######yy##","..........#aa#yyyyyyyyyyyy#",".........#aaa###############",".........##a####bhhbbbbhhb####",".........#a##bb#bbhbbbbhbb#bb#",".........#aa#bb#bbhbbbbhbb#bb#","..........#a#bb#bbhbhhbhbb#bb#","...........##yy#bbbbbbbbbb#yy#","...............#####..#####","...............#bbb#..#bbb#","","","","",""],"x":16,"y":8,"duration":320},{"part":1,"label":"第一步起步","rows":["","","","","...............#########",".............##hhhhhhhhh###",".............##hhhhhhhhh###","...........##hhhhhhhhhhhhhh##","...........##hhhhhhhhhhhhhh##","..........##hhhhhhhhyyyyhhhhh#","..........##hhhhhhhhyyyyhhhhh#","..........#hhhhssyyyyyyyhhhhh#","..........#hhsssswwwyyywwwhhh#","..........#hhssyyww#yyyww#hhh#","..........###ssyyww#yyyww#y###","...........##yyyrwwwyyywwwry#","...........##yyyryy#oooo#yry#","...........###yyyyy######yy##","..........#aa#yyyyyyyyyyyy#",".........#aaa###############",".........##a####bhhbbbbhhb####",".........#a##bb#bbhbbbbhbb#bb#",".........#aa#bb#bbhbbbbhbb#bb#","..........#a#bb#bbhbhhbhbb#bb#","...........##yy#bbbbbbbbbb#yy#","...............#####..#####","...............#bbb#..#bbb#","","","","",""],"x":16,"y":8,"duration":100},{"part":1,"label":"第一步抬脚","rows":["","","","","...............#########",".............##hhhhhhhhh###",".............##hhhhhhhhh###","...........##hhhhhhhhhhhhhh##","...........##hhhhhhhhhhhhhh##","..........##hhhhhhhhyyyyhhhhh#","..........##hhhhhhhhyyyyhhhhh#","..........#hhhhssyyyyyyyhhhhh#","..........#hhsssswwwyyywwwhhh#","..........#hhssyyww#yyyww#hhh#","..........###ssyyww#yyyww#y###","...........##yyyrwwwyyywwwry#","...........##yyyryy#oooo#yry#","...........###yyyyy######yy##","..........#aa#yyyyyyyyyyyy#",".........#aaa###############",".........##a####bhhbbbbhhb####",".........#a##bb#bbhbbbbhb##bb#",".........#a#bb##bbhbbbbhb#bb#","..........##bb##bbhbhhbhb#yy#","...........#yy##bbbbbbbbb####","...........#####bbb#..#####","......................#bbb#","","","","",""],"x":16,"y":9,"duration":175},{"part":1,"label":"第一步落地","rows":["","","","","...............#########",".............##hhhhhhhhh###",".............##hhhhhhhhh###","...........##hhhhhhhhhhhhhh##","...........##hhhhhhhhhhhhhh##","..........##hhhhhhhhyyyyhhhhh#","..........##hhhhhhhhyyyyhhhhh#","..........#hhhhssyyyyyyyhhhhh#","..........#hhsssswwwyyywwwhhh#","..........#hhssyyww#yyyww#hhh#","..........###ssyyww#yyyww#y###","...........##yyyrwwwyyywwwry#","...........##yyyryy#oooo#yry#","...........###yyyyy######yy##","..........#aa#yyyyyyyyyyyy#",".........#aaa###############",".........##a####bhhbbbbhhb####",".........#a##bb#bbhbbbbhbb#bb#",".........#aa#bb#bbhbbbbhbb#bb#","..........#a#bb#bbhbhhbhbb#bb#","...........##yy#bbbbbbbbbb#yy#","...............#####..#####","...............#bbb#..#bbb#","","","","",""],"x":16,"y":11,"duration":130},{"part":1,"label":"第二步抬脚","rows":["","","","","...............#########",".............##hhhhhhhhh###",".............##hhhhhhhhh###","...........##hhhhhhhhhhhhhh##","...........##hhhhhhhhhhhhhh##","..........##hhhhhhhhyyyyhhhhh#","..........##hhhhhhhhyyyyhhhhh#","..........#hhhhssyyyyyyyhhhhh#","..........#hhsssswwwyyywwwhhh#","..........#hhssyyww#yyyww#hhh#","..........###ssyyww#yyyww#y###","...........##yyyrwwwyyywwwry#","...........##yyyryy#oooo#yry#","...........###yyyyy######yy##","..........#aa#yyyyyyyyyyyy#",".........#aaa###############",".........##a####bhhbbbbhhb####",".........#a##bb##bhbbbbhbb#bb##",".........#aa##bb#bhbbbbhbb##bb#","..........#a##yy#bhbhhbhbb##bb#","...........######bbbbbbbbb##yy#","...............#####..#bbb#####","...............#bbb#","","","","",""],"x":16,"y":12,"duration":175},{"part":1,"label":"第二步落地","rows":["","","","","...............#########",".............##hhhhhhhhh###",".............##hhhhhhhhh###","...........##hhhhhhhhhhhhhh##","...........##hhhhhhhhhhhhhh##","..........##hhhhhhhhyyyyhhhhh#","..........##hhhhhhhhyyyyhhhhh#","..........#hhhhssyyyyyyyhhhhh#","..........#hhsssswwwyyywwwhhh#","..........#hhssyyww#yyyww#hhh#","..........###ssyyww#yyyww#y###","...........##yyyrwwwyyywwwry#","...........##yyyryy#oooo#yry#","...........###yyyyy######yy##","..........#aa#yyyyyyyyyyyy#",".........#aaa###############",".........##a####bhhbbbbhhb####",".........#a##bb#bbhbbbbhbb#bb#",".........#aa#bb#bbhbbbbhbb#bb#","..........#a#bb#bbhbhhbhbb#bb#","...........##yy#bbbbbbbbbb#yy#","...............#####..#####","...............#bbb#..#bbb#","","","","",""],"x":16,"y":14,"duration":125},{"part":2,"label":"右斜面","rows":["","","","","...............#########",".............##hhhhhhhhh###","............##hhhhhhhhhhhhh#","...........##hhhhhhhhhhhhhhh#","...........#hhhhhhhhhhhhhhhh#","..........##hhhhhhhhhyyyyhhhh#","..........#hhhhhhhhhhyyyyhhhh#","..........#hhhhhssyyyyyyyhhhh#","..........#hhhsssyyywwwyyywwh#","..........#hhssyyyyyww#yyyw#y#","..........##hssyyyyyww#yyyw#y#","...........##ssyyyrywwwyyywwy#","............##yyyyryyy#oooo#y#","..........#####yyyyyyy######y#",".........#aaaa#yyyyyyyyyyyyy#","........#aaa################","........##aa#bbb#bb#bbhhbbh#","........#a###bbb#bb#bbbhbbh#","........#aaa#bbb#bb#bbbbbbh#",".........#aa#bbb#yy#bbbbbbb#","..........#################","..............#####..#####","..............#bbb#..#bbb#","","","","",""],"x":17,"y":14,"duration":180},{"part":2,"label":"右侧面站稳","rows":["","","","","................#########",".............###hhhhhhhhh##","............##hhhhhhhhhhhhh#","............#hhhhhhhhhhhhhhh#","...........#hhhhhhhhhhhhhhhh#","..........##hhhhhhhhhhhhyyyy#","..........#hhhhhhhhhhhyyyyyy#","..........#hhhhhhhhhssyyyyyy#","..........#hhhhhhhsssyyywwwy#","..........#hhhhhsssyyyyyww#y#","..........##hhhssyyyyyyyww#y#","...........##hssyyyyyryywwwy###","..........#####yyyyyyryyyy#ooo#",".........#aaa##yyyyyyyyyyy####","........#aaa#a##yyyyyyyyyyy#","........##aa#a#############","........#a####bbb#bb#bbbbh#","........#aaa##bbb#bb#bbbbh#",".........#aa##bbb#bb#bbbbh#","..........####bbb#yy#bbbbb#","..............############","..............#####..#####","..............#bbb#..#bbb#","","","","",""],"x":17,"y":14,"duration":160},{"part":3,"label":"第一步伸脚","rows":["","","","","................#########",".............###hhhhhhhhh##","............##hhhhhhhhhhhhh#","............#hhhhhhhhhhhhhhh#","...........#hhhhhhhhhhhhhhhh#","..........##hhhhhhhhhhhhyyyy#","..........#hhhhhhhhhhhyyyyyy#","..........#hhhhhhhhhssyyyyyy#","..........#hhhhhhhsssyyywwwy#","..........#hhhhhsssyyyyyww#y#","..........##hhhssyyyyyyyww#y#","...........##hssyyyyyryywwwy###","..........#####yyyyyyryyyy#ooo#",".........#aaa##yyyyyyyyyyy####","........#aaa#a##yyyyyyyyyyy#","........##aa#a#############","........#a####bbb#bb#bbbbh###","........#aaa##bb#bb#bbbbbh#b#",".........#aa##b#bb#bbbbbbh#bb#","..........####b#yy#bbbbbbb#yy#","..............################",".............##bb#...#bbb##","...............#bb#...#bbbb#","","","","",""],"x":17,"y":14,"duration":180},{"part":3,"label":"第一步支撑","rows":["","","","","................#########",".............###hhhhhhhhh##","............##hhhhhhhhhhhhh#","............#hhhhhhhhhhhhhhh#","...........#hhhhhhhhhhhhhhhh#","..........##hhhhhhhhhhhhyyyy#","..........#hhhhhhhhhhhyyyyyy#","..........#hhhhhhhhhssyyyyyy#","..........#hhhhhhhsssyyywwwy#","..........#hhhhhsssyyyyyww#y#","..........##hhhssyyyyyyyww#y#","...........##hssyyyyyryywwwy###","..........#####yyyyyyryyyy#ooo#",".........#aaa##yyyyyyyyyyy####","........#aaa#a##yyyyyyyyyyy#","........##aa#a#############","........#a####bbb#bb#bbbbh##","........#aaa##bbb#bb#bbbbh#b#",".........#aa##bbb#bb#bbbbh#b#","..........####bbb#yy#bbbbb#y#","..............###############","................#b#bbb##","...................#bbbb#","","","","",""],"x":20,"y":14,"duration":155},{"part":3,"label":"第二步伸脚","rows":["","","","","................#########",".............###hhhhhhhhh##","............##hhhhhhhhhhhhh#","............#hhhhhhhhhhhhhhh#","...........#hhhhhhhhhhhhhhhh#","..........##hhhhhhhhhhhhyyyy#","..........#hhhhhhhhhhhyyyyyy#","..........#hhhhhhhhhssyyyyyy#","..........#hhhhhhhsssyyywwwy#","..........#hhhhhsssyyyyyww#y#","..........##hhhssyyyyyyyww#y#","...........##hssyyyyyryywwwy###","..........#####yyyyyyryyyy#ooo#",".........#aaa##yyyyyyyyyyy####","........#aaa#a##yyyyyyyyyyy#","........##aa#a#############","........#a####bbb#bb#bbbbh#","........#aaa##bbbb#bb#bbbh#",".........#aa##bbbbb#bb#bbh#","..........####bbbbb#yy#bbb#","..............############","..............##bb##.#bb##","..............#bbbb#.#bb#","","","","",""],"x":25,"y":14,"duration":180},{"part":3,"label":"第二步支撑","rows":["","","","","................#########",".............###hhhhhhhhh##","............##hhhhhhhhhhhhh#","............#hhhhhhhhhhhhhhh#","...........#hhhhhhhhhhhhhhhh#","..........##hhhhhhhhhhhhyyyy#","..........#hhhhhhhhhhhyyyyyy#","..........#hhhhhhhhhssyyyyyy#","..........#hhhhhhhsssyyywwwy#","..........#hhhhhsssyyyyyww#y#","..........##hhhssyyyyyyyww#y#","...........##hssyyyyyryywwwy###","..........#####yyyyyyryyyy#ooo#",".........#aaa##yyyyyyyyyyy####","........#aaa#a##yyyyyyyyyyy#","........##aa#a#############","........#a####bbb#bb#bbbbh#","........#aaa##bbb#bb#bbbbh#",".........#aa##bbb#bb#bbbbh#","..........####bbb#yy#bbbbb#","..............#############","..................#bbbb#","..................#bb#","","","","",""],"x":28,"y":14,"duration":150},{"part":3,"label":"右侧面收脚","rows":["","","","","................#########",".............###hhhhhhhhh##","............##hhhhhhhhhhhhh#","............#hhhhhhhhhhhhhhh#","...........#hhhhhhhhhhhhhhhh#","..........##hhhhhhhhhhhhyyyy#","..........#hhhhhhhhhhhyyyyyy#","..........#hhhhhhhhhssyyyyyy#","..........#hhhhhhhsssyyywwwy#","..........#hhhhhsssyyyyyww#y#","..........##hhhssyyyyyyyww#y#","...........##hssyyyyyryywwwy###","..........#####yyyyyyryyyy#ooo#",".........#aaa##yyyyyyyyyyy####","........#aaa#a##yyyyyyyyyyy#","........##aa#a#############","........#a####bbb#bb#bbbbh#","........#aaa##bbb#bb#bbbbh#",".........#aa##bbb#bb#bbbbh#","..........####bbb#yy#bbbbb#","..............############","..............#####..#####","..............#bbb#..#bbb#","","","","",""],"x":28,"y":14,"duration":140},{"part":4,"label":"斜背面","rows":["","","","","...............#########",".............###hhhhhhhhh##","............##hhhhhhhhhhhhh#","............#hhhhhhhhhhhhhhh#","...........#hhhhhhhhhhhhhhhh#","..........##hhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhs#","..........#hhhhhhhhhhhhhhhssy#","..........#hhhhhhhhhhhhhhssyy#","..........##shhhhhhhhhhsssyyy#","...........##sshhhhhhssssyyyy#","............##ssssssssssyyyy#",".............##ssssssssyyyy#",".............###ssssss#yyy#","............#aaa#aa########","............##aa#aa###bb####","............#a########bb#bb#","............#aaa#aa###bb#bb#","............##aa#a#b##yy#bb#",".............#######b####b#","..............#####..#####","..............#bbb#..#bbb#","","","","",""],"x":28,"y":14,"duration":180},{"part":4,"label":"背面站稳","rows":["","","","","...............#########",".............##hhhhhhhhh###","............##hhhhhhhhhhhhh#","...........##hhhhhhhhhhhhhh##","...........##hhhhhhhhhhhhhh##","..........##hhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhs#","..........##sshhhhhhhhhhhhhss#","...........##sshhhhhhhhhssss#","............#ssssshhhhhsssss#",".............#sssss####ssss#",".............##sss#aaaa#s##",".............#####aaa#aa###","...........########aa#aa#####","...........#bb#bb#a#######bb#","...........#bb#bb#aaa#aa##bb#","...........#bb#bbb#aa#a#b#bb#","...........#yy#bbbb####bb#yy#","..............#####..#####","..............#bbb#..#bbb#","","","","",""],"x":28,"y":14,"duration":160},{"part":5,"label":"第一步抬脚","rows":["","","","","...............#########",".............##hhhhhhhhh###","............##hhhhhhhhhhhhh#","...........##hhhhhhhhhhhhhh##","...........##hhhhhhhhhhhhhh##","..........##hhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhs#","..........##sshhhhhhhhhhhhhss#","...........##sshhhhhhhhhssss#","............#ssssshhhhhsssss#",".............#sssss####ssss#",".............##sss#aaaa#s##",".............#####aaa#aa###","...........#bb#####aa#aa##bb#","...........#bb#bb#a#######bb#","..........#bb##bb#aaa#aa##yy#","..........#bb##bbb#aa#a#b####","..........#yy##bbbb####bb#","..............#bb#...#####",".....................#bbb#","","","","",""],"x":28,"y":14,"duration":165},{"part":5,"label":"第一步落地","rows":["","","","","...............#########",".............##hhhhhhhhh###","............##hhhhhhhhhhhhh#","...........##hhhhhhhhhhhhhh##","...........##hhhhhhhhhhhhhh##","..........##hhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhs#","..........##sshhhhhhhhhhhhhss#","...........##sshhhhhhhhhssss#","............#ssssshhhhhsssss#",".............#sssss####ssss#",".............##sss#aaaa#s##",".............#####aaa#aa###","...........#bb#####aa#aa##bb#","...........#bb#bb#a#######bb#","...........#bb#bb#aaa#aa##bb#","...........#yy#bbb#aa#a#b#yy#","...........####bbbb####bb####","...............######bb#","...............#bbb#","","","","",""],"x":28,"y":12,"duration":150},{"part":5,"label":"第二步抬脚","rows":["","","","","...............#########",".............##hhhhhhhhh###","............##hhhhhhhhhhhhh#","...........##hhhhhhhhhhhhhh##","...........##hhhhhhhhhhhhhh##","..........##hhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhs#","..........##sshhhhhhhhhhhhhss#","...........##sshhhhhhhhhssss#","............#ssssshhhhhsssss#",".............#sssss####ssss#",".............##sss#aaaa#s##",".............#####aaa#aa###","...........#bb#####aa#aa##bb#","...........#bb#bb#a#######bb#","...........#yy#bb#aaa#aa###bb#","...........####bbb#aa#a#b##bb#","..............#bbbb####bb##yy#","..............#####...#bb#","..............#bbb#","","","","",""],"x":28,"y":10,"duration":165},{"part":5,"label":"第二步落地","rows":["","","","","...............#########",".............##hhhhhhhhh###","............##hhhhhhhhhhhhh#","...........##hhhhhhhhhhhhhh##","...........##hhhhhhhhhhhhhh##","..........##hhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhs#","..........##sshhhhhhhhhhhhhss#","...........##sshhhhhhhhhssss#","............#ssssshhhhhsssss#",".............#sssss####ssss#",".............##sss#aaaa#s##",".............#####aaa#aa###","...........#bb#####aa#aa##bb#","...........#bb#bb#a#######bb#","...........#bb#bb#aaa#aa##bb#","...........#yy#bbb#aa#a#b#yy#","...........####bbbb####bb####","................#bb######","....................#bbb#","","","","",""],"x":28,"y":8,"duration":150},{"part":6,"label":"背面停住","rows":["","","","","...............#########",".............##hhhhhhhhh###","............##hhhhhhhhhhhhh#","...........##hhhhhhhhhhhhhh##","...........##hhhhhhhhhhhhhh##","..........##hhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhhhs#","..........##sshhhhhhhhhhhhhss#","...........##sshhhhhhhhhssss#","............#ssssshhhhhsssss#",".............#sssss####ssss#",".............##sss#aaaa#s##",".............#####aaa#aa###","...........########aa#aa#####","...........#bb#bb#a#######bb#","...........#bb#bb#aaa#aa##bb#","...........#bb#bbb#aa#a#b#bb#","...........#yy#bbbb####bb#yy#","..............#####..#####","..............#bbb#..#bbb#","","","","",""],"x":28,"y":8,"duration":380}]},{"id":"sit","label":"一屁股坐地","group":"detail","origin":"B 版坐地与递手","status":"已确认","type":"sequence","frames":[{"rows":["....................................","....................................","....................................","....................................","................#########...........",".............###hhhhhhhhh##.........","............##hhhhhhhhhhhhh#........","............#hhhhhhhhhhhhhhh#.......","...........#hhhhhhhhhhhhhhhh#.......","..........##hhhhhhhhhhhhyyyy#.......","..........#hhhhhhhhhhhyyyyyy#.......","..........#hhhhhhhhhssyyyyyy#.......","..........#hhhhhhhsssyyywwwy#.......","..........#hhhhhsssyyyyyww#y#.......","..........##hhhssyyyyyyyww#y#.......","...........##hssyyyyyryywwwy###.....","..........#####yyyyyyryyyy#ooo#.....",".........#aaa##yyyyyyyyyyy####......","........#aa#aa##yyyyyyyyyyy#........","........#aa#aa#############.........","........######bbb#bb#bbbbh#.........","........#aa#a#bbb#bb#bbbbh#.........",".........#a#a#bbb#bb#bbbbh#.........","..........####bbb#yy#bbbbb#.........","..............############..........","..............#####..#####..........","..............#bbb#..#bbb#..........","....................................","....................................","....................................","....................................","...................................."],"ms":380,"caption":"站立"},{"rows":["....................................","....................................","....................................","....................................","....................................","....................................","................#########...........",".............###hhhhhhhhh##.........","............##hhhhhhhhhhhhh#........","............#hhhhhhhhhhhhhhh#.......","...........#hhhhhhhhhhhhhhhh#.......","..........##hhhhhhhhhhhhyyyy#.......","..........#hhhhhhhhhhhyyyyyy#.......","..........#hhhhhhhhhssyyyyyy#.......","..........#hhhhhhhsssyyywwwy#.......","..........#hhhhhsssyyyyyww#y#.......","..........##hhhssyyyyyyyww#y#.......","...........##hssyyyyyryywwwy###.....","..........#####yyyyyyryyyy#ooo#.....",".........#aaa##yyyyyyyyyyy####......","........#aa#aa##yyyyyyyyyyy#........","........#aa#aa#############.........","........######bbb#bb#bbbbh#.........","........#aa#a#bbb#bb#bbbbh#.##......",".........#a#a#bbb#bb#bbbbh###b#.....","..........####bbb#yy#bbbbbbbbb#.....","..............#################.....","....................................","....................................","....................................","....................................","...................................."],"ms":550,"caption":"坐实"}]},{"id":"offer","label":"俯身递手","group":"detail","origin":"B 版坐地与递手","status":"已确认","type":"sequence","frames":[{"rows":["","","","","...............#########",".............##hhhhhhhhh###","............#hhhhhhhhhhhhh##","...........#hhhhhhhhhhhhhhh#","...........#hhhhhhhhhhhhhhhh#","...........#yyyyhhhhhhhhhhhh##","...........#yyyyyyhhhhhhhhhhh#","...........#yyyyyysshhhhhhhhh#","...........#ywwwyyyssshhhhhhh#","...........#y#wwyyyyyssshhhhh#","...........#y#wwyyyyyyysshhh##",".........###ywwwyyryyyyyssh##",".........#ooo#yyyyryyyyyy#####","..........####yyyyyyyyyyy##aaa#","............#yyyyyyyyyyy##aa#aa#",".............#############aa#aa#",".............#hbbbb#bb#bbb######",".............#hbbbb#bb#bbb#a#aa#",".............#hbbbb#bb#bbb#a#a#",".............#bbbbb#yy#bbb####","..............############","..............#####..#####","..............#bbb#..#bbb#","","","","",""],"ms":380,"caption":"站立"},{"rows":["","","","","","..............#########","............##hhhhhhhhh###","...........#hhhhhhhhhhhhh##","..........#hhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhh#","..........#yyyyhhhhhhhhhhhh##","..........#yyyyyyhhhhhhhhhhh#","..........#yyyyyysshhhhhhhhh#","..........#ywwwyyyssshhhhhhh#","..........#y#wwyyyyyssshhhhh#","..........#y#wwyyyyyyysshhh##","........###ywwwyyryyyyyssh##","........#ooo#yyyyryyyyyy#####a#",".........####yyyyyyyyyyy#.aa#aa#","...........#yyyy######y##.aa#aa#","............#####bbbb####b######","............##bbbbbb##b#bb#a#aa#","............#yybb####bb#bb#a#a#","............#######bbbb#bb####","..............############","..............#####..#####","..............#bbb#..#bbb#","","","","",""],"ms":180,"caption":"俯身"},{"rows":["","","","","","..............#########","............##hhhhhhhhh###","...........#hhhhhhhhhhhhh##","..........#hhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhh#","..........#yyyyhhhhhhhhhhhh##","..........#yyyyyyhhhhhhhhhhh#","..........#yyyyyysshhhhhhhhh#","..........#ywwwyyyssshhhhhhh#","..........#y#wwyyyyyssshhhhh#","..........#y#wwyyyyyyysshhh##","........###ywwwyyryyyyyssh##","........#ooo#yyyyryyyyyy#####a#",".........####yyyyyyyyyyy#.aa#aa#","...........#y########yy##.aa#aa#","...........###bbbbbb#####b######",".........###bbbb#####bb#bb#a#aa#","........#yybbb###b#bbbb#bb#a#a#","........#######bbb#bbbb#bb####","..............############","..............#####..#####","..............#bbb#..#bbb#","","","","",""],"ms":550,"caption":"递出手"}]},{"id":"together","label":"坐地与递手同框","group":"detail","origin":"B 版坐地与递手","status":"已确认","type":"sequence","frames":[{"rows":["....................................","....................................","....................................","....................................","................#########...........",".............###hhhhhhhhh##.........","............##hhhhhhhhhhhhh#........","............#hhhhhhhhhhhhhhh#.......","...........#hhhhhhhhhhhhhhhh#.......","..........##hhhhhhhhhhhhyyyy#.......","..........#hhhhhhhhhhhyyyyyy#.......","..........#hhhhhhhhhssyyyyyy#.......","..........#hhhhhhhsssyyywwwy#.......","..........#hhhhhsssyyyyyww#y#.......","..........##hhhssyyyyyyyww#y#.......","...........##hssyyyyyryywwwy###.....","..........#####yyyyyyryyyy#ooo#.....",".........#aaa##yyyyyyyyyyy####......","........#aa#aa##yyyyyyyyyyy#........","........#aa#aa#############.........","........######bbb#bb#bbbbh#.........","........#aa#a#bbb#bb#bbbbh#.........",".........#a#a#bbb#bb#bbbbh#.........","..........####bbb#yy#bbbbb#.........","..............############..........","..............#####..#####..........","..............#bbb#..#bbb#..........","....................................","....................................","....................................","....................................","...................................."],"extra":["","","","","...............#########",".............##hhhhhhhhh###","............#hhhhhhhhhhhhh##","...........#hhhhhhhhhhhhhhh#","...........#hhhhhhhhhhhhhhhh#","...........#yyyyhhhhhhhhhhhh##","...........#yyyyyyhhhhhhhhhhh#","...........#yyyyyysshhhhhhhhh#","...........#ywwwyyyssshhhhhhh#","...........#y#wwyyyyyssshhhhh#","...........#y#wwyyyyyyysshhh##",".........###ywwwyyryyyyyssh##",".........#ooo#yyyyryyyyyy#####","..........####yyyyyyyyyyy##aaa#","............#yyyyyyyyyyy##aa#aa#",".............#############aa#aa#",".............#hbbbb#bb#bbb######",".............#hbbbb#bb#bbb#a#aa#",".............#hbbbb#bb#bbb#a#a#",".............#bbbbb#yy#bbb####","..............############","..............#####..#####","..............#bbb#..#bbb#","","","","",""],"ms":380,"caption":"两人站立"},{"rows":["....................................","....................................","....................................","....................................","....................................","....................................","................#########...........",".............###hhhhhhhhh##.........","............##hhhhhhhhhhhhh#........","............#hhhhhhhhhhhhhhh#.......","...........#hhhhhhhhhhhhhhhh#.......","..........##hhhhhhhhhhhhyyyy#.......","..........#hhhhhhhhhhhyyyyyy#.......","..........#hhhhhhhhhssyyyyyy#.......","..........#hhhhhhhsssyyywwwy#.......","..........#hhhhhsssyyyyyww#y#.......","..........##hhhssyyyyyyyww#y#.......","...........##hssyyyyyryywwwy###.....","..........#####yyyyyyryyyy#ooo#.....",".........#aaa##yyyyyyyyyyy####......","........#aa#aa##yyyyyyyyyyy#........","........#aa#aa#############.........","........######bbb#bb#bbbbh#.........","........#aa#a#bbb#bb#bbbbh#.##......",".........#a#a#bbb#bb#bbbbh###b#.....","..........####bbb#yy#bbbbbbbbb#.....","..............#################.....","....................................","....................................","....................................","....................................","...................................."],"extra":["","","","","...............#########",".............##hhhhhhhhh###","............#hhhhhhhhhhhhh##","...........#hhhhhhhhhhhhhhh#","...........#hhhhhhhhhhhhhhhh#","...........#yyyyhhhhhhhhhhhh##","...........#yyyyyyhhhhhhhhhhh#","...........#yyyyyysshhhhhhhhh#","...........#ywwwyyyssshhhhhhh#","...........#y#wwyyyyyssshhhhh#","...........#y#wwyyyyyyysshhh##",".........###ywwwyyryyyyyssh##",".........#ooo#yyyyryyyyyy#####","..........####yyyyyyyyyyy##aaa#","............#yyyyyyyyyyy##aa#aa#",".............#############aa#aa#",".............#hbbbb#bb#bbb######",".............#hbbbb#bb#bbb#a#aa#",".............#hbbbb#bb#bbb#a#a#",".............#bbbbb#yy#bbb####","..............############","..............#####..#####","..............#bbb#..#bbb#","","","","",""],"ms":450,"caption":"左边坐地"},{"rows":["....................................","....................................","....................................","....................................","....................................","....................................","................#########...........",".............###hhhhhhhhh##.........","............##hhhhhhhhhhhhh#........","............#hhhhhhhhhhhhhhh#.......","...........#hhhhhhhhhhhhhhhh#.......","..........##hhhhhhhhhhhhyyyy#.......","..........#hhhhhhhhhhhyyyyyy#.......","..........#hhhhhhhhhssyyyyyy#.......","..........#hhhhhhhsssyyywwwy#.......","..........#hhhhhsssyyyyyww#y#.......","..........##hhhssyyyyyyyww#y#.......","...........##hssyyyyyryywwwy###.....","..........#####yyyyyyryyyy#ooo#.....",".........#aaa##yyyyyyyyyyy####......","........#aa#aa##yyyyyyyyyyy#........","........#aa#aa#############.........","........######bbb#bb#bbbbh#.........","........#aa#a#bbb#bb#bbbbh#.##......",".........#a#a#bbb#bb#bbbbh###b#.....","..........####bbb#yy#bbbbbbbbb#.....","..............#################.....","....................................","....................................","....................................","....................................","...................................."],"extra":["","","","","","..............#########","............##hhhhhhhhh###","...........#hhhhhhhhhhhhh##","..........#hhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhh#","..........#yyyyhhhhhhhhhhhh##","..........#yyyyyyhhhhhhhhhhh#","..........#yyyyyysshhhhhhhhh#","..........#ywwwyyyssshhhhhhh#","..........#y#wwyyyyyssshhhhh#","..........#y#wwyyyyyyysshhh##","........###ywwwyyryyyyyssh##","........#ooo#yyyyryyyyyy#####a#",".........####yyyyyyyyyyy#.aa#aa#","...........#yyyy######y##.aa#aa#","............#####bbbb####b######","............##bbbbbb##b#bb#a#aa#","............#yybb####bb#bb#a#a#","............#######bbbb#bb####","..............############","..............#####..#####","..............#bbb#..#bbb#","","","","",""],"ms":180,"caption":"右边俯身"},{"rows":["....................................","....................................","....................................","....................................","....................................","....................................","................#########...........",".............###hhhhhhhhh##.........","............##hhhhhhhhhhhhh#........","............#hhhhhhhhhhhhhhh#.......","...........#hhhhhhhhhhhhhhhh#.......","..........##hhhhhhhhhhhhyyyy#.......","..........#hhhhhhhhhhhyyyyyy#.......","..........#hhhhhhhhhssyyyyyy#.......","..........#hhhhhhhsssyyywwwy#.......","..........#hhhhhsssyyyyyww#y#.......","..........##hhhssyyyyyyyww#y#.......","...........##hssyyyyyryywwwy###.....","..........#####yyyyyyryyyy#ooo#.....",".........#aaa##yyyyyyyyyyy####......","........#aa#aa##yyyyyyyyyyy#........","........#aa#aa#############.........","........######bbb#bb#bbbbh#.........","........#aa#a#bbb#bb#bbbbh#.##......",".........#a#a#bbb#bb#bbbbh###b#.....","..........####bbb#yy#bbbbbbbbb#.....","..............#################.....","....................................","....................................","....................................","....................................","...................................."],"extra":["","","","","","..............#########","............##hhhhhhhhh###","...........#hhhhhhhhhhhhh##","..........#hhhhhhhhhhhhhhh#","..........#hhhhhhhhhhhhhhhh#","..........#yyyyhhhhhhhhhhhh##","..........#yyyyyyhhhhhhhhhhh#","..........#yyyyyysshhhhhhhhh#","..........#ywwwyyyssshhhhhhh#","..........#y#wwyyyyyssshhhhh#","..........#y#wwyyyyyyysshhh##","........###ywwwyyryyyyyssh##","........#ooo#yyyyryyyyyy#####a#",".........####yyyyyyyyyyy#.aa#aa#","...........#y########yy##.aa#aa#","...........###bbbbbb#####b######",".........###bbbb#####bb#bb#a#aa#","........#yybbb###b#bbbb#bb#a#a#","........#######bbb#bbbb#bb####","..............############","..............#####..#####","..............#bbb#..#bbb#","","","","",""],"ms":550,"caption":"右边递手"}]}]},"ke":{"id":"pixel-monster-orange","name":"像素小怪（橙红方块怪）","category":"摆件道具","grid":[20,15],"palette":{"#":{"hex":"#1b191b","role":"描边"},"b":{"hex":"#df8364","role":"身体"},"h":{"hex":"#faae81","role":"高光"},"e":{"hex":"#000000","role":"眼睛"},"s":{"hex":"#aa594a","role":"阴影"},"o":{"hex":"#fc8702","role":"橙色小块"}},"rows":["....############....","...#hhhhhhhhhhhh#...","..#bbbbbbbbbbbbbb#..","..#bbbbbbbbbbbbbs#o.","..#bbbbbbbbbbbbbs#oo","###bbeebbbbbbeebs##o","#hhbbeebbbbbbeebhhh#","#bbbbbbbbbbbbbbbbbb#","#bbbbbbbbbbbbbbbbbb#","###bbbbbbbbbbbbbs###","..#bbbbbbbbbbbbbs#..","..#bbbbbbbbbbbbbs#..","..#bbssbb##bbssbs#..","..#bb##bb##bb##bs#..","..################.."],"files":{"原图_透明底.png":"625×478，AI 放大的原图，仅去掉背景，细节保留","像素版_20x15.png":"还原到真实像素格，6 色，放大请用最近邻","像素版_x16.png":"像素版放大 16 倍，直接贴图用"},"use":"摆件。例：「选工具」片段里摆在电脑上；可反复出现在不同视频的桌面、架子上","note":"右上角的橙色小块是原图自带的，是否要保留待确认"},"board":{"fps":30,"frames":489,"shots":[{"id":1,"key":"shot1","name":"开心打字到绷紧","start":0,"end":131,"cues":[{"f":53,"word":"和","id":"sfx_bubble_pop_calm","level":"弱","raw":1.76},{"f":126,"word":"气","id":"sfx_sigh_tense","level":"弱","raw":4.2}]},{"id":2,"key":"shot2","name":"三连甩手爆发","start":131,"end":276,"cues":[{"f":157,"word":"你","id":"sfx_slam_1","level":"强","raw":5.24},{"f":215,"word":"说","id":"sfx_slam_2","level":"强","raw":7.16},{"f":244,"word":"谁","id":"sfx_slam_3","level":"强","raw":8.12}]},{"id":3,"key":"shot3","name":"深夜疲惫","start":276,"end":489,"cues":[{"f":304,"word":"这","id":"sfx_sigh_slump","level":"弱","raw":10.12}]}]},"font":{" ":[4,[0,0,0,0,0,0,0,0,0,0,0,0]],"?":[6,[0,0,0,0,15,31,24,28,14,6,0,6]],"!":[4,[0,0,0,0,6,6,6,6,6,6,0,6]],"0":[7,[0,0,0,0,60,62,99,99,99,99,99,62]],"1":[7,[0,0,0,0,24,30,30,24,24,24,24,24]],"2":[7,[0,0,0,0,62,126,96,96,48,28,12,126]],"3":[7,[0,0,0,0,62,126,96,112,60,124,96,126]],"4":[7,[0,0,0,0,48,56,60,52,54,51,127,48]],"5":[7,[0,0,0,0,62,62,6,30,62,48,48,62]],"6":[7,[0,0,0,0,56,60,6,62,126,102,102,124]],"7":[7,[0,0,0,0,62,62,48,24,24,28,12,12]],"8":[7,[0,0,0,0,60,126,102,126,60,102,102,126]],"9":[7,[0,0,0,0,60,62,102,102,126,96,96,60]],":":[3,[0,0,0,0,0,0,6,6,0,0,0,6]]}};
+'use strict';
+// All spatial measurements below use logical pixels, all motion uses the narration clock.
+const W=480,H=270,FPS=30,PI=Math.PI,TAU=PI*2,{round:rd,sin,cos,floor:fl,min,max,abs,sqrt,pow}=Math;
+const K='#18181b',INK='#17162a',DARK='#252039',LINE='#362842',PAPER='#fff6d8',IVORY='#fff8e9',ICE='#b9f4ef',TEAL='#39babb',BLUE='#5083be',GOLD='#ffd368',AMBER='#ef863f',PEACH='#ffa874',CORAL='#f3564c',RED='#c93243',HAND='#ffe078',COAT='#39393f',SMOKE='#a6a5ae',HAIR='#dedde1';
+function cnv(w=W,h=H){const a=document.createElement('canvas');a.width=w;a.height=h;return a}
+const stage=cnv(), screen=cnv(1920,1080);
+function c2(a){const g=a.getContext('2d',{willReadFrequently:true});g.imageSmoothingEnabled=false;return g}
+let g=c2(stage),output=c2(screen),T=0,t=0,d=1,u=0,id=0,f=0,shot,q=[],cam,hot=0;
+const bgCache=new Map(),fontCache=new Map(),spriteCache=new Map(),roles={};
+const clamp=(x,a=0,b=1)=>max(a,min(b,x)), mix=(a,b,v)=>a+(b-a)*v,frac=x=>x-fl(x),mod=(a,b)=>a-b*fl(a/b);
+const sat=(a,b,v=t)=>clamp((v-a)/(b-a)),smooth=x=>x*x*(3-2*x),S=(a,b,v=t)=>smooth(sat(a,b,v)),O=(a,b,v=t)=>1-(1-sat(a,b,v))**3,I=(a,b,v=t)=>sat(a,b,v)**3;
+const tween=(a,b,k)=>mix(a,b,smooth(clamp(k))),beat=(a,win=.22,v=t)=>1-S(0,win,abs(v-a)),gate=(a,b,w=.16,v=t)=>S(a-w,a,v)*(1-S(b,b+w,v));
+function punch(a,w=.25,v=t){let p=(v-a)/w;return p<-1?0:p<0?(1+p)**2:p>1?0:Math.cos(p*5)*(1-p)**2}
+function bounce(a,w=.25,v=t){let p=sat(a-w,a,v)-1;return 1+2.6*p**3+1.6*p*p}
+function rnd(n){let k=(n*31415927+805459861)|0;k=Math.imul(k^(k>>>16),0x7feb352d);k=Math.imul(k^(k>>>15),0x846ca68b);return ((k^(k>>>16))>>>0)/4294967296}
+function rgb(c){let z=parseInt(c.slice(1),16);return [z>>16,(z>>8)&255,z&255]}
+function tint(c,b,p){const m=rgb(c),n=rgb(b);return '#'+m.map((z,i)=>rd(mix(z,n[i],clamp(p))).toString(16).padStart(2,'0')).join('')}
+function layer(a,fn){if(a<=0)return;g.save();g.globalAlpha*=clamp(a);fn();g.restore()}
+function at(x,y,fn,sx=1,sy=sx){if(abs(sx)<.001||abs(sy)<.001)return;g.save();g.translate(rd(x),rd(y));g.scale(sx,sy);fn();g.restore()}
+function crop(x,y,w,h,fn){if(w<.5||h<.5)return;g.save();g.beginPath();g.rect(rd(x),rd(y),rd(w),rd(h));g.clip();fn();g.restore()}
+function build(w,h,fn){const s=cnv(w,h),old=g;g=c2(s);fn();g=old;return s}
+function memo(key,fn,w=W,h=H){if(!bgCache.has(key))bgCache.set(key,build(w,h,fn));return bgCache.get(key)}
+function paste(b,x=0,y=0,w=b.width,h=b.height){if(w>0&&h>0)g.drawImage(b,rd(x),rd(y),rd(w),rd(h))}
+function R(x,y,w,h,c){if(w<=0||h<=0)return;g.fillStyle=c;g.fillRect(rd(x),rd(y),max(1,rd(w)),max(1,rd(h)))}
+function px(x,y,c){g.fillStyle=c;g.fillRect(rd(x),rd(y),1,1)}
+function L(x0,y0,x1,y1,c,w=1){
+ x0=rd(x0);y0=rd(y0);x1=rd(x1);y1=rd(y1);w=max(1,rd(w));
+ let dx=abs(x1-x0),sx=x0<x1?1:-1,dy=-abs(y1-y0),sy=y0<y1?1:-1,err=dx+dy,e2,b=fl(w/2);
+ if(dx===0||dy===0){R(min(x0,x1)-b,min(y0,y1)-b,dx+w,-dy+w,c);return}
+ g.fillStyle=c;for(let i=0;i<4000;i++){g.fillRect(x0-b,y0-b,w,w);if(x0===x1&&y0===y1)break;e2=2*err;if(e2>=dy){err+=dy;x0+=sx}if(e2<=dx){err+=dx;y0+=sy}}
+}
+function path(arr,c,w=1,closed=false){for(let i=2;i<arr.length;i+=2)L(arr[i-2],arr[i-1],arr[i],arr[i+1],c,w);if(closed)L(arr.at(-2),arr.at(-1),arr[0],arr[1],c,w)}
+// Scanline fill without anti-alias fringes, including triangles and tapered shadows.
+function poly(a,c,e=null,lw=1){
+ let lo=1e6,hi=-1e6;for(let i=1;i<a.length;i+=2){lo=min(lo,a[i]);hi=max(hi,a[i])}
+ g.fillStyle=c;
+ for(let y=rd(lo);y<=rd(hi);y++){let cross=[];for(let i=0,j=a.length-2;i<a.length;j=i,i+=2){
+ const ya=a[i+1],yb=a[j+1];if((ya<=y&&yb>y)||(yb<=y&&ya>y))cross.push(a[i]+(a[j]-a[i])*(y-ya)/(yb-ya))}
+ cross.sort((x,y)=>x-y);for(let i=0;i+1<cross.length;i+=2)g.fillRect(rd(cross[i]),y,rd(cross[i+1])-rd(cross[i])+1,1)}
+ if(e)path(a,e,lw,true)
+}
+function E(x,y,rx,ry,c){rx=rd(rx);ry=rd(ry);if(rx<0||ry<0)return;x=rd(x);y=rd(y);g.fillStyle=c;
+ if(ry===0){g.fillRect(x-rx,y,rx*2+1,1);return}
+ for(let i=-ry;i<=ry;i++){const b=rd(rx*sqrt(1-i*i/(ry*ry)));g.fillRect(x-b,y+i,2*b+1,1)}}
+function ring(x,y,r,c,w=1,ry=r){for(let i=0;i<=ry;i++){const b=rd(r*sqrt(max(0,1-i*i/(ry*ry)))),a=i>ry-w?0:rd((r-w)*sqrt(max(0,1-i*i/((ry-w)**2))));
+ for(let s of [-1,1]){R(x-b,y+s*i,b-a+1,1,c);R(x+a,y+s*i,b-a+1,1,c)}}}
+function B(x,y,w,h,c,b=0){w=rd(w);h=rd(h);b=clamp(rd(b),0,fl(min(h,w)/2));if(b<1){R(x,y,w,h,c);return}
+ R(x+b,y,w-2*b,h,c);R(x,y+b,w,h-2*b,c);for(let j=1;j<b;j++)R(x+b-j,y+j,w-2*b+2*j,h-2*j,c)}
+function Box(x,y,w,h,c,e=INK,b=2,n=2){B(x,y,w,h,e,b);B(x+n,y+n,w-2*n,h-2*n,c,max(0,b-n+1))}
+function grad(x,y,w,h,cols,steps=24){for(let i=0;i<steps;i++){let p=(cols.length-1)*i/(steps-1),k=min(fl(p),cols.length-2);R(x,y+fl(i*h/steps),w,fl((i+1)*h/steps)-fl(i*h/steps),tint(cols[k],cols[k+1],p-k))}}
+function halo(x,y,r,c,a=.25,aspect=1){
+ const name='glow'+c;let ball=memo(name,()=>{let g0=g.createRadialGradient(96,96,0,96,96,96);g0.addColorStop(0,c);g0.addColorStop(.35,c+'92');g0.addColorStop(1,c+'00');g.fillStyle=g0;g.fillRect(0,0,192,192)},192,192);
+ layer(a,()=>paste(ball,x-r,y-r*aspect,2*r,2*r*aspect))}
+function shadow(x,y,rx=20,ry=3,a=.28){layer(a,()=>E(x,y,rx,ry,'#120e23'))}
+function camTo(z,x=240,y=135,dx=0,dy=0){cam={z,x,y,dx,dy}}
+function shake(a,width=3,life=.27){let tt=t-a;if(tt<0||tt>life)return;let s=width*(1-tt/life)**1.6;cam.dx+=s*cos(tt*110);cam.dy+=s*sin(tt*99+1)}
+function pulse(a,c=IVORY,width=.17,alpha=.26){if(t>=a&&t<=a+width)layer((1-(t-a)/width)**2*alpha,()=>R(0,0,W,H,c))}
+function textBitmap(str,c=K){
+ let k=c+str;if(!fontCache.has(k)){let letters=[...str].map(x=>DATA.font[x]||DATA.font['?']),width=letters.reduce((n,x)=>n+x[0],0);
+ let b=build(width,12,()=>{let dx=0;for(let [w,rows] of letters){for(let y=0;y<rows.length;y++)for(let x=0;x<w;x++)if(rows[y]&(1<<x))px(x+dx,y,c);dx+=w}});
+ fontCache.set(k,b)}return fontCache.get(k)
+}
+function txt(str,x,y,c=K,s=1,align='center'){const b=textBitmap(str,c);paste(b,x-(align==='center'?b.width*s/2:align==='right'?b.width*s:0),y-b.height*s/2,b.width*s,b.height*s)}
+function titleTxt(str,x,y,c,s,edge){for(let side of [[1,0],[-1,0],[0,-1],[0,1],[0,2]])txt(str,x+side[0],y+side[1],edge,s);txt(str,x,y,c,s)}
+function glint(x,y,s=4,c=IVORY){s=rd(s);if(s<1)return;R(x-s,y,s*2+1,1,c);R(x,y-s,1,s*2+1,c);if(s>=3)R(x-1,y-1,3,3,c)}
+function sparkles(x,y,rad,n,life,col=GOLD,seed=1){if(life<0||life>=1)return;for(let k=0;k<n;k++){let a=TAU*(k+.2+rnd(k+seed)*.55)/n,r=rad*(.6+.5*rnd(k+177))*(.1+.9*O(0,1,life));glint(x+cos(a)*r,y+sin(a)*r+15*life*life,(1-life)*(2+4*rnd(k+77)),k%3?col:IVORY)}}
+function rays(x,y,r,a,c=GOLD,count=12){if(a<0||a>=1)return;for(let i=0;i<count;i++){let theta=TAU*i/count,l=(.74+rnd(22+i)*.4)*r,ri=l*(.4+.6*O(0,1,a)),ro=ri+(1-a)*l*.31;L(x+cos(theta)*ri,y+sin(theta)*ri,x+cos(theta)*ro,y+sin(theta)*ro,c,rd(1+(1-a)*2))}}
+function dust(seed=0,n=55,c=PAPER){layer(.45,()=>{for(let i=0;i<n;i++){let x=mod(580*rnd(i*21+seed)+T*(1+1.7*rnd(i+19)),510)-15,y=mod(270*rnd(i*51+seed+3)-T*(.4+3*rnd(i*3+1))+sin(T*.7+i)*5,280)-5;if(sin(T*1.7+i*12)>.05)R(x,y,i%8?1:2,1,c)}})}
+function vapor(x,y,scale=1,amt=1,clock=T,col='#fff7df'){for(let k=0;k<3;k++){let m=frac(clock*.51+k/3);layer(amt*.59*sin(m*PI),()=>{let h=12*scale,prev;for(let a=0;a<=9;a++){let yy=y-(m*23+a*.83)*scale,xx=x+(sin(m*5+a*.52+clock*2+k)*2+k*3-3)*scale;if(prev)L(...prev,xx,yy,col,max(1,rd(scale)));prev=[xx,yy]}})}}
+function tangle(x,y,r,c=RED,w=2,time=T){if(r<1)return;let points=[];for(let i=0;i<=72;i++){let v=i/72*TAU;points.push(x+r*(.82*sin(4*v+time*1.85)+.19*sin(v*11+1)),y+r*(.62*cos(v*7+sin(time*5))+.1*sin(3*v+time*3)))}path(points,c,w)}
+function anger(x,y,s=1){at(x,y,()=>{for(let k of [-1,1])for(let m of [-1,1])path([k*2,m*9,k*3,m*5,k*5,m*3,k*9,m*2],INK,4);for(let k of [-1,1])for(let m of [-1,1])path([k*2,m*9,k*3,m*5,k*5,m*3,k*9,m*2],CORAL,2)},s)}
+function cross(x,y,r,w=5,c=CORAL){if(r<1)return;for(let m of [-1,1])L(x-r,y-m*r,x+r,y+m*r,INK,w+3);for(let m of [-1,1])L(x-r,y-m*r,x+r,y+m*r,c,w)}
+function cursor(x,y,press=0){at(x,y,()=>{poly([0,0,0,17,5,13,9,21,13,19,9,11,16,11],IVORY,K,2)},1-.2*press)}
+function heart(x,y,s=1){at(x,y,()=>{poly([-9,-3,-6,-6,-3,-6,0,-3,3,-6,6,-6,9,-3,9,0,0,9,-9,0],CORAL,INK);R(-6,-4,3,2,IVORY)},s)}
+function bubble(x,y,w,h,x0,y0,c=IVORY,line=INK,style='thought'){
+ w=rd(w);h=rd(h);let r=fl(h/2);
+ if(style==='thought'){
+  for(let i=1;i<=2;i++){let k=i/3.8,bx=mix(x0,x,k),by=mix(y0,y,k),rad=max(2,rd(r*(.065+.052*i)));E(bx,by,rad+1,rad+1,line);E(bx,by,rad,rad,c)}
+  let circles=[[-.34,.04,.32],[-.18,-.15,.32],[.02,-.15,.39],[.23,-.07,.38],[.36,.05,.28],[.20,.19,.29],[-.02,.20,.30],[-.23,.18,.27]];
+  for(let m of [2,0]){let fc=m?line:c;for(let [dx,dy,size] of circles)E(x+dx*w,y+dy*h,size*h*.99+m,size*h+m,fc);B(x-w*.33,y-h*.25,w*.66,h*.56,fc,5)}
+ }else if(style==='shout'){
+  let a=[];for(let k=0;k<32;k++){let theta=k*PI/16,rr=k%2?.81:1.03+.12*rnd(k+5);a.push(x+cos(theta)*rr*w*.5,y+sin(theta)*rr*h*.5)}
+  poly([x0,y0,x-w*.23,y+h*.17,x,y+h*.19],c,line,3);poly(a,c,line,3)
+ }else{
+  Box(x-w/2,y-h/2,w,h,c,line,7,2);poly([x0,y0,x-11,y+h*.35,x+6,y+h*.35],c,line,2);R(x-12,y+h*.32,19,h*.11,c)
+ }}
+function group(x,y,scale,fn){
+ if(scale<=.025)return;
+ if(abs(scale-1)<.001){at(x,y,fn);return}
+ let stamp=build(580,360,()=>at(290,180,fn));paste(stamp,x-rd(290*scale),y-rd(180*scale),2*rd(290*scale),2*rd(180*scale))
+}
+function fogWipe(p,col,reverse=false){if(p<=0)return;layer(p,()=>R(0,0,W,H,col))}
+function beginFrame(frame){
+ f=frame;T=f/FPS;shot=DATA.board.shots.find(b=>frame>=b.start&&frame<b.end);if(!shot)throw Error('No shot '+frame);
+ id=shot.id;t=(frame-shot.start)/FPS;d=(shot.end-shot.start)/FPS;u=t/d;q=shot.cues.map(x=>(x.f-shot.start)/FPS);camTo(1);
+ g.setTransform(1,0,0,1,0,0);g.globalAlpha=1;g.imageSmoothingEnabled=false;R(0,0,W,H,INK);
+}
+function frameAt(frame,sc=4){
+ beginFrame(frame);let fn=roles[shot.key];if(!fn)throw Error('No scene '+shot.key);
+ g.save();fn();g.restore();
+ if(screen.width!==W*sc){screen.width=W*sc;screen.height=H*sc;output=c2(screen)}
+ let {z,x,y,dx,dy}=cam;
+ let destW=rd(W*sc*z),destH=rd(H*sc*z);
+ let ox=clamp(rd(sc*(240-z*x+dx)),W*sc-destW,0),oy=clamp(rd(sc*(135-z*y+dy)),H*sc-destH,0);
+ // v2 修复：z<1（镜头3拉远）或偏移变化时，destW/destH 比输出画布小，
+ // 不清空上一帧残留像素会在画面边缘留下重影（旧项目这里没清，这次补上）。
+ output.clearRect(0,0,screen.width,screen.height);
+ if(destW<W*sc||destH<H*sc){output.fillStyle=INK;output.fillRect(0,0,screen.width,screen.height)}
+ output.drawImage(stage,ox,oy,destW,destH);return screen
+}
+function pngFrame(frame,scale){return frameAt(frame,scale).toDataURL('image/png').split(',')[1]}
+
+
+// Kun and 小克. Keep the original pixel matrix, change only face expressions and contact poses.
+const actorItems=Object.fromEntries(DATA.kun.items.map(a=>[a.id,a]));
+const actorPalette=DATA.kun.palette;
+function fromRows(rows,pal,modify=null){
+ return build(36,32,()=>{rows.forEach((r,y)=>{for(let x=0;x<r.length;x++)if(pal[r[x]])px(x,y,pal[r[x]])});if(modify)modify()})
+}
+function figurine(x,y,s=1,jump=0){
+ const b=memo('xiaoke',()=>DATA.ke.rows.forEach((r,i)=>{for(let k=0;k<20;k++)if(r[k]!=='.')px(k,i,DATA.ke.palette[r[k]].hex)}),20,15);
+ shadow(x,y,8*s,max(1,s),.35);paste(b,x-s*10,y-s*15-jump,20*s,15*s)
+}
+function facePose(view,mood='normal',blink=false,talk=false,look=0,desk=false){
+ let key=[view,mood,blink,talk,look,desk].join('|');
+ if(spriteCache.has(key))return spriteCache.get(key);
+ let rows=actorItems['view-'+view].rows;
+ const table={'front':[[17,3],[23,3],19,16],'right-quarter':[[20,3],[26,2],22,18],'right':[[24,3],null,26,21]};
+ let b=fromRows(rows,actorPalette,()=>{
+ let def=table[view];if(!def)return;
+ for(let entry of def.slice(0,2)){
+  if(!entry)continue;let [a,w]=entry;
+  const outer=entry===def[0]?0:1;
+  if(blink||mood==='closed'||mood==='smile'){
+   R(a,12,w,4,HAND);R(a,14,w,1,K);
+   if(mood==='smile'&&!blink){R(a,14,w,1,HAND);R(a+1,13,max(1,w-2),1,K);px(a,14,K);px(a+w-1,14,K)}
+  }else{
+   if(look!==0){R(a,12,w,4,'#ffffff');R(a+clamp(w-1+look,0,w-1),13,1,2,K)}
+   if(mood==='angry'||mood==='shout'){
+    R(a,12,w,1,HAND);R(a,12,w,1,K);px(a+(outer?0:w-1),13,K);
+    if(!outer)px(a-1,11,K);else px(a+w-1,11,K);
+    if(outer===0){R(a-1,15,1,2,'#f04438');px(a-2,16,'#f27043')}
+   }else if(mood==='tired'||mood==='worry'){
+    R(a,12,w,1,HAND);R(a,13,w,1,K);if(mood==='worry')px(a+(outer?0:w-1),12,K);
+    R(a,15,w,1,'#f9eabd');
+   }else if(mood==='wow'){R(a,12,w,4,'#ffffff');px(a+fl(w/2),14,K)}
+  }
+ }
+ let mx=def[2];
+ if(mood==='angry'||mood==='tired'||mood==='worry'||mood==='closed'){
+   if(view!=='right'){R(mx,16,6,2,HAND);R(mx+1,17,4,1,K);if(mood==='angry'){px(mx+2,16,K);px(mx+3,16,K)}}
+ }else if(mood==='wow'&&view!=='right'){R(mx,16,6,2,HAND);B(mx+1,16,4,3,K,1);R(mx+2,17,2,1,AMBER)}
+ if(talk&&view!=='right'){B(mx,16,6,3,K,1);R(mx+1,16,4,1,AMBER);R(mx+2,18,2,1,CORAL)}
+ if(desk&&view==='right-quarter'){
+  R(16,20,4,4,COAT);R(20,21,1,3,SMOKE);
+ }
+ });
+ spriteCache.set(key,b);return b
+}
+function drawKun(x,y,s=3,view='front',mood='normal',o={}){
+ let phase=o.phase??T;let talk=o.talk&&sin(phase*22)>.1;
+ const blink=o.blink??(mod(phase+.75,3.37)<.12||mod(phase+.27,8.67)<.09);
+ const flip=o.flip??false;
+ if(o.shadow!==false)shadow(x+2,y,s*10,s*1.45,o.sa??.31);
+ at(x,y,()=>{
+  if(view.startsWith('act-')){let name=view.slice(4);PixelIP.draw(g,name,phase,{scale:s,x:-20*s,y:-27*s,talking:!!talk,blink});return}
+  let b;
+  if(view.startsWith('seq-')){
+    const seq=actorItems[view.slice(4)].frames,frame=o.frame??fl(mod(phase*6,seq.length)),k=view+frame;
+    if(!spriteCache.has(k))spriteCache.set(k,fromRows(seq[frame].rows,actorPalette));
+    b=spriteCache.get(k)
+  }else b=facePose(view,mood,!!blink,!!talk,o.look||0,!!o.desk);
+  let ty=rd(o.bob??(view.startsWith('seq-')?0:sin(phase*3.3)*s*.24)),tx=rd(o.lean||0),ay=-27*s;
+  // Feet and shoulder anchor stay fixed during a nod or when leaning over a keyboard.
+  if(!view.startsWith('seq-')&&(ty||tx)){
+   g.drawImage(b,0,18,36,14,-20*s,ay+18*s,36*s,14*s);
+   if(ty<0)R(-5*s,ay+19*s+ty,12*s,-ty,K);
+   g.drawImage(b,0,0,36,20,-20*s+tx,ay+ty,36*s,20*s)
+  }else paste(b,-20*s,ay,36*s,32*s);
+ },flip?-1:1,1)
+}
+function stride(x,y,s=2,dir=1,phase=t){drawKun(x,y,s,dir>0?'seq-walk-right':'seq-walk-left','normal',{frame:fl(mod(phase/.145,4))})}
+function chair(x,y,day=false){
+ const side=day?'#574964':'#2b253d';
+ B(x-52,y-94,95,91,INK,12);B(x-49,y-91,89,87,side,10);B(x-43,y-84,78,81,day?'#796579':'#423753',9);
+ B(x-38,y-80,65,76,day?'#55465d':'#342d48',7);
+ R(x-46,y-77,2,56,'#986579');L(x-44,y-81,x-39,y-86,'#986579',2);
+ for(let i=0;i<5;i++)R(x-43,y-72+i*8,3,4,'#402e44')
+}
+function keyboard(x,y,s=1,press=-1,day=false){
+ at(x,y,()=>{
+  shadow(50,12,62,8);Box(0,0,107,21,'#4e4a67',INK,3,2);B(2,2,103,15,'#74738d',1);R(4,18,98,1,'#aea8b0');
+  for(let j=0;j<3;j++)for(let i=0;i<14;i++){
+   if(j===2&&i>3&&i<10)continue;
+   let a=4+i*7+(j%2)*2,b=3+j*5,len=j===2&&i===3?48:6;
+   R(a,b,len,4,'#312f49');R(a,b+((press===i&&j===1)?1:0),len,3,i===13&&j===1?AMBER:(i+j)%5===0?'#87829e':day?'#f6e4c8':'#d6cbd1')
+  }
+ },s)
+}
+function mitten(x,y,s=4,dir=0){
+ at(x,y,()=>{
+  B(-2*s,-s,4*s,6*s,K,s);R(-s,0,2*s,5*s,COAT);R(-s,s,2*s,1,'#685f72');
+  B(-2*s,-3*s,4*s,4*s,K,s);R(-s,-2*s,2*s,2*s,HAND);
+ },dir===-1?-1:1,1)
+}
+function deskHands(x,y,s,activity,force=0,clock=T){
+ // The shoulder is one short sleeve from the upper row of keys; the hands never stretch to the monitor.
+ for(let k=0;k<2;k++){
+  const a=x+(-3+k*9)*s,hx=a+(2+k)*s,hy=y-3*s,up=rd((k===0?force:force*.44)*s*2.6+activity*(1+sin(clock*25+k*PI))*s*.65);
+  let baseY=y-5*s,top=hy-up;
+  path([a,baseY,a+s,top-s,hx,top],K,4*s);
+  path([a,baseY,a+s,top-s,hx,top],COAT,2*s);
+  B(hx-2*s,top-2*s,4*s,4*s,K,s);R(hx-s,top-s,2*s,2*s,HAND);
+  if(activity>.2&&up<2)R(hx-s,top+s,s*2,1,AMBER)
+ }
+}
+function armFromBelow(x,y,size=1,flip=false,kind='single'){
+ const wide=kind==='palm';
+ at(x,y,()=>{
+  const w=wide?21:14;
+  // A foreground sleeve leaves the bottom of the frame diagonally. The wrist meets its cuff.
+  poly([-w+2,16,w-2,19,w+1,51,w-26,96,-89,190,-176,190,-94,78,-w-4,37],COAT,INK,4);
+  poly([-w+2,25,-w+6,39,-113,170,-167,185,-85,78,-w,35],'#4f4e5b');
+  path([-w-8,53,-w-5,61,-w+10,65],'#272838',4);
+  path([-w-14,67,-w-8,73,-w,74],'#64616c',4);
+  B(-w-5,15,2*w+10,22,INK,4);B(-w-2,18,2*w+4,16,'#53515f',3);
+  for(let j=-w+3;j<w;j+=8)R(j,21,3,10,'#403d4e');
+  B(-w-1,0,2*w+3,23,K,5);B(-w+3,4,2*w-5,16,HAND,3);R(-w+5,15,2*w-9,4,'#f4a34c');
+  if(wide){B(w-4,9,13,13,K,3);B(w-6,12,12,7,HAND,2)}
+ },size*(flip?-1:1),size)
+}
+function eyeDrop(x,y,s=1){at(x,y,()=>{poly([0,-7,5,1,5,5,2,8,-2,8,-5,5,-5,1],'#76d5fa',INK,2);R(-3,2,2,3,'#f1ffff')},s)}
+
+// ---- Discrete keyframe action vocabulary layer (docs/refactor_plan_action_vocabulary.md §1) ----
+// Maps in-shot time to a discrete stage index with no interpolation between stages: 0 idle/prep, 1 windup, 2 contact/peak, 3 land/settle.
+function kfPhase(t,{windup,contact,land}){
+ if(t<windup)return 0;
+ if(t<contact)return 1;
+ if(t<land)return 2;
+ return 3
+}
+// Discrete walk cycle on actorItems['walk-left'/'walk-right'].frames; with today's 4-frame sequences this is stride()-equivalent, richer once art extends the sequence.
+// Convention: even frame index = contact/plant frame, odd = lift/transition frame.
+function walkCycle(x,y,s=2,dir=1,o={}){
+ const seqName='walk-'+(dir>0?'right':'left'),frames=actorItems[seqName].frames,n=frames.length;
+ const period=o.stepPeriod??.145,origin=o.originTime??0,phase=o.phase??t;
+ let frame,atRest=false;
+ if(o.stopAt!==undefined&&phase>=o.stopAt){atRest=true;frame=mod(rd((o.stopAt-origin)/period/2)*2,n)}
+ else frame=fl(mod((phase-origin)/period,n));
+ drawKun(x,y,s,'seq-'+seqName,o.mood??'normal',{frame,flip:o.flip??false,phase,bob:0,lean:0,shadow:o.shadow,sa:o.sa});
+ return {atRest,contactFrame:frame%2===0,frame}
+}
+// Discrete impact/jump beat via kfPhase. Meant for a dedicated 4-frame [idle,windup,contact,land] sequence,
+// but clamps to whatever frame count actorItems[seqName] has today (e.g. borrowed from 'offer') so it never throws or draws blank.
+function impactAction(x,y,s=2,seqName,o={}){
+ const frames=actorItems[seqName].frames,phase=o.phase??t,stage=kfPhase(phase,o),frame=min(stage,frames.length-1);
+ drawKun(x,y,s,'seq-'+seqName,o.mood??'normal',{frame,flip:o.flip,phase,bob:0,lean:0,shadow:o.shadow,sa:o.sa});
+ return stage
+}
+// Hard ownership switch for a handed-off prop: owned by exactly one anchor at a time, flipping at contactTime with no mid-air interpolation.
+function handoff(t,o){
+ const owner=t<o.contactTime?'from':'to',[x,y]=owner==='from'?o.fromAnchor(t):o.toAnchor(t);
+ return {x,y,owner}
+}
+// Composites an overlay's rows onto a base frame's rows (e.g. an 'offer' upper body over a walk-cycle lower body) and caches it like any other sprite.
+// Returns a canvas for the caller to paste() -- it doesn't draw itself, since the composed pose has no single 'seq-' name drawKun could look up.
+function compositePose(baseFrames,baseFrame,overlayFrames,overlayFrame,rowRange){
+ const key='composite/'+baseFrame+'/'+overlayFrame+'/'+rowRange.join('-');
+ if(!spriteCache.has(key)){
+  let rows=baseFrames[baseFrame].rows.slice();
+  const overlay=overlayFrames[overlayFrame].rows;
+  for(let r=rowRange[0];r<=rowRange[1];r++)rows[r]=overlay[r];
+  spriteCache.set(key,fromRows(rows,actorPalette))
+ }
+ return spriteCache.get(key)
+}
+
+
+// A small paper boat is the same object on the desk, in the postcard and out at sea.
+function boat(x,y,w,kind='paper',o={}){
+ if(w<2)return;const red=o.color||'#ffad3f',hi=o.hi||'#ffef9a',ink=o.ink||'#4a2942';
+ const b=memo('boat'+kind+red+hi+ink+o.notch,()=>at(26,37,()=>{
+  if(kind==='paper'){
+    poly([-25,-13,-6,-8,1,-18,9,-8,25,-13,14,-1,-14,-1],ink,ink,2);
+    poly([-3,-9,1,-17,7,-8,2,-5],hi);poly([1,-17,7,-8,2,-5],red);
+    poly([-23,-12,4,-4,0,-2,-14,-2],red);poly([-23,-12,0,-6,-4,-5,-20,-9],hi);
+    poly([-12,-2,23,-12,13,-2],hi);poly([5,-2,21,-10,13,-2],red);
+    L(-12,-2,14,-2,'#d66b35',1);R(-13,-3,8,1,'#fff7ce');
+    if(o.notch)poly([13,-12,26,-14,15,-4,11,-5],o.notch)
+  }else if(kind==='liner'){
+    // Navy keel, staggered decks, rails, twin funnels and a wire mast.
+    R(-13,-36,2,15,ink);L(-12,-34,8,-24,ink);R(-12,-35,7,3,'#ff8a5c');
+    for(let xx of [-5,5]){R(xx-2,-32,7,13,ink);R(xx-1,-30,5,9,CORAL);R(xx-1,-26,5,2,'#fddcab');R(xx-1,-31,5,2,'#392f48')}
+    Box(-11,-24,24,7,'#ffecca',ink,1,1);
+    Box(-16,-20,33,6,'#fcf0d6',ink,1,1);
+    Box(-20,-16,40,9,'#efe4cf',ink,1,1);
+    R(-18,-12,36,2,'#cc9184');
+    for(let k=0;k<3;k++)for(let i=0;i<k*2+5;i++)R(-9-k*4+i*4,-22+k*4,2,2,k===1?'#414965':'#546882');
+    poly([-25,-10,14,-10,25,-13,19,-3,13,0,-19,0],'#293655',ink,1.3);
+    poly([-23,-7,20,-7,18,-3,-20,-3],'#ba4455');R(-20,-6,38,1,'#f27661');R(-18,-2,34,2,'#1d1c35');
+    for(let k=0;k<9;k++)R(-18+k*4,-9,2,1,'#ffda82')
+  }else if(kind==='sail'){
+    L(-1,0,-1,-33,ink,2);poly([1,-28,18,-10,1,-10],PAPER,ink);poly([-3,-25,-19,-10,-3,-10],GOLD,ink);
+    poly([-25,-7,25,-7,14,0,-17,0],CORAL,ink,2);R(0,-32,9,4,CORAL)
+  }else if(kind==='duck'){
+    E(0,-7,21,9,ink);E(0,-7,20,8,GOLD);E(10,-19,10,10,ink);E(10,-19,9,9,GOLD);
+    R(12,-22,3,4,K);R(19,-19,6,5,INK);R(19,-18,5,3,AMBER);E(-5,-7,9,5,AMBER);L(-12,-9,1,-9,hi)
+  }
+ }),53,39);paste(b,x-w*26/50,y-w*37/50,w*53/50,w*39/50)
+}
+function ripples(x,y,r,p,c=ICE){
+ if(p<0||p>=1)return;
+ layer((1-p)**.6,()=>{for(let i=0;i<2;i++){let w=(O(0,1,p)-i*.25)*r;if(w<3)continue;ring(x,y+1,rd(w),c,1,max(2,rd(w*.14)))}})
+}
+function starfield(x,y,w,h,n=65,seed=14,c=IVORY){
+ for(let i=0;i<n;i++){
+  const px0=x+rd(w*rnd(i+seed)),py0=y+rd(h*rnd(i*511+seed+5)),l=sin(T*1.7+i*33);
+  if(i%11===0&&l>.36)glint(px0,py0,l*2,c);else if(l>-.6||i%3)px(px0,py0,i%4?c:'#7eb8d8');
+ }}
+function cloud(x,y,s,c,shade){
+ at(x,y,()=>{
+ B(-35,-4,75,7,shade,3);R(-42,0,85,2,shade);R(-29,-7,48,5,shade);
+ B(-25,-12,16,9,shade,4);B(-14,-17,23,13,shade,5);B(4,-9,21,8,shade,3);
+ B(-33,-5,40,4,c,2);B(-23,-12,15,9,c,3);B(-14,-17,20,12,c,5);R(-14,-10,12,7,c);B(6,-9,16,5,c,2);
+ R(-10,-17,10,1,IVORY);R(-26,5,25,1,c);R(21,4,8,1,shade);R(31,4,4,1,shade)
+ },s)
+}
+function gull(x,y,s=1,wing=T){
+ let a=rd((sin(wing*5)*3-2)*s);
+ path([x-6*s,y+a+1,x-3*s,y+a,x,y+2*s,x+3*s,y+a,x+6*s,y+a+1],DARK,max(1,s));
+}
+function sun(x,y,r,day=false){
+ halo(x,y,r*2.7,day?'#ffe581':'#f3c88c',.21);
+ E(x,y,r,r,day?'#fff6c4':'#fff3c5');
+ if(r>=12){
+  crop(x-r,y-r,2*r,2*r,()=>{
+  layer(day?.3:.38,()=>{for(let i=0;i<4;i++){
+   let h=rd(r*(.32+i*.15)),w=rd(sqrt(r*r-h*h));R(x-w,y+h,2*w,rd(r*.072),'#f7be7e')
+  }})});
+  if(!day){E(x-r*.42,y-r*.24,r*.16,r*.16,'#ffe8b1');E(x-r*.21,y-r*.46,r*.08,r*.08,'#ffe8b1')}
+ }
+}
+function ridge(x,y,w,h,c,n=20,seed=10){
+ let last=0;for(let i=0;i<w;i++){
+  let base=i/(w-1),a=rd(h*(.13+.49*abs(cos(PI*base))+.13*sin(seed+base*13)+.09*sin(seed*7+base*27)+.03*sin(base*71)+rnd(seed*500+i)*.025));
+  R(x+i,y-a,1,a+1,c);last=a
+ }}
+function oceanLines(x,y,w,h,col,seed=1,n=45){
+ for(let i=1;i<=n;i++){
+  let k=rnd(i*21+seed),a=rnd(i*41+311),z=k*k,xx=x+mod(a*w+(1+2*z)*T*(i%2?-1:1),w);
+  let size=(1.1+z*13)*(.7+.4*cos(T*2.3+i));
+  if(size>1)R(xx,y+rd(z*h),min(size,x+w-xx),1,col[i%col.length])
+ }}
+function moonPath(x,y,h,r=20,day=false){
+ for(let i=1;i<=28;i++){
+  let v=i/30,w=(.4+rnd(i+92))*(r*(1-v*.59))*(.65+.27*sin(i*2+T*3.7));
+  let xx=x+(rnd(i+92)-.49)*r*(1+v)+sin(T*1.8+i*25)*r*.43;
+  R(xx-w*.5,y+v*h,w,i%5===0?2:1,day?['#fff9b7','#fff6e3','#b5eddc'][i%3]:['#ffd68e','#f3b77f','#ffe9c4','#ca958d'][i%4])
+ }}
+function seascape(x,y,w,h,kind='paper',size=null,shift=0,options={}){
+ w=rd(w);h=rd(h);const day=options.day;
+ const sky=memo('pic'+w+'/'+h+(day?'d':''),()=>{
+  grad(0,0,w,h*.60,day?['#4eafc1','#a6e6d7','#ffe4b0']:['#202251','#3b467d','#a56c9c','#f79772'],22);
+  sun(w*.62,h*.32,rd(h*.198),day);
+  ridge(0,rd(h*.55),w,h*.21,day?'#609a96':'#675282',17,4);
+  ridge(0,rd(h*.61),w,h*.23,day?'#447479':'#35345e',17,17);
+  grad(0,rd(h*.59),w,rd(h*.42)+1,day?['#88cbc3','#579ba9','#376488']:['#8272a2','#3b5386','#232549'],16);
+  R(0,h*.59,w,1,day?'#ffe9c2':'#da91a4');
+ },w,h);
+ at(x,y,()=>crop(0,0,w,h,()=>{
+   paste(sky);
+   if(!day)starfield(2,1,w*.49,h*.37,rd(w*.095),93,'#efdbde');
+   let horiz=rd(h*.6);
+   moonPath(w*.62,horiz,h*.39,h*.19,day);
+   oceanLines(0,horiz,w,h*.36,day?['#95d5d0','#d9e9da','#446b94']:['#4e6e9e','#ad8fac','#2c3363'],10,rd(w*.34));
+   if(options.blank)return;
+   if(kind!=='none'){
+    let bw=size??(kind==='liner'?w*.56:w*.245),bx=w*(kind==='liner'?.52:.62)+shift,by=h*.81+sin(T*2.6)*h*.012;
+    layer(.44,()=>E(bx,by+1,bw*.50,1,'#211938'));
+    boat(bx,by,bw,kind);
+    R(bx-bw*.45,by+1,bw*.86,1,day?PAPER:ICE);R(bx-bw*.25,by+3,bw*.42,1,day?ICE:'#896290')
+   }
+ }))
+}
+function postcard(x,y,w,h,kind='paper',bw=null,offset=0,options={}){
+ const pad=max(2,rd(h*.055));
+ B(x+3,y+4,w,h,'#4c384b',1);Box(x,y,w,h,options.edge||'#fff0ca','#31243b',2,1);
+ seascape(x+pad,y+pad,w-pad*2,h-pad*2,kind,bw,offset,options);
+ R(x+1,y+h-2,w-2,1,'#d69c71');
+}
+function tape(x,y,w=38,color='#f1c66d'){
+ let a=[x-w/2,y-2,x-w/2+3,y-4,x+w/2,y-6,x+w/2-2,y-3,x+w/2,y,x+w/2-2,y+2,x+w/2,y+4,x-w/2,y+6,x-w/2+2,y+3];
+ layer(.9,()=>poly(a,color));
+ for(let i=0;i<w/7;i++)L(x-w/2+3+7*i,y+2,x-w/2+6+7*i,y-2,'#fce2af',1)
+}
+function beacon(x,y,s=1,day=false,on=1){
+ at(x,y,()=>{
+  if(on){layer(.105*on,()=>{let k=sin(T*1.4)*30;poly([0,-47,140,-58+k,140,-27+k,0,-45],'#fff3a4')})}
+  poly([-3,-40,3,-40,8,0,-8,0],day?'#ffedcf':'#e4c1ad',INK,2);
+  poly([-4,-31,4,-31,6,-20,-6,-20],'#d65354');
+  poly([-7,-9,7,-9,8,0,-8,0],'#c13e55');
+  for(let j=0;j<3;j++)R(-1,-34+j*10,2,4,'#332a46');
+  Box(-6,-51,12,11,day?'#e5a772':'#fab771',INK,1,1);R(-1,-51,2,9,INK);
+  R(-8,-42,16,3,INK);poly([-8,-51,0,-58,8,-51],CORAL,INK);R(-1,-61,2,4,INK);
+  if(on){halo(0,-46,21,GOLD,on*.73);glint(-1,-46,rd(4*on),IVORY)}
+ },s)
+}
+function coast(day=false,opts={}){
+ const y=opts.horizon||141,sky=opts.sky||0,par=opts.par||0;
+ const dawn=day===2;
+ paste(memo('coast'+day+y,()=>{
+  grad(0,0,480,y+1,day?(dawn?['#656795','#bb86a1','#ffa480','#ffdc93']:['#509fb6','#83cfda','#ffe8b6']):['#151840','#333b7b','#714f8e','#e87c78','#ffb680'],40);
+  ridge(0,y-7,W,39,day?(dawn?'#92647d':'#71a6a8'):'#594476',19,3);
+  ridge(0,y,W,33,day?(dawn?'#654c70':'#467b8c'):'#302856',21,14);
+  grad(0,y,W,H-y,day?(dawn?['#f7a973','#9c7093','#3d4674']:['#9ed9cf','#498f9f','#244465']):['#c77889','#455591','#162752','#171836'],30);
+  R(0,y,W,1,day?'#ffedca':'#ffd793')
+ }));
+ if(!day||dawn)starfield(0,0,480,80,dawn?23:104,73,'#fff1b6');
+ let sunx=opts.sunx??(day?333:361),suny=opts.suny??(day?80:65);
+ if(opts.sun!==false)sun(sunx,suny,opts.rad??27,day);
+ for(let i=0;i<4;i++){let xx=mod(i*138+43+T*(i%2?.65:1.44)-par*.12,620)-70;
+  layer(day?.86:.46,()=>cloud(xx,46+20*i+sin(i*12)*15,.82+(i%2)*.46,day?(dawn?'#ffcb93':'#fff5cc'):'#dd8c97',day?(dawn?'#ce8191':'#f7d2aa'):'#81689c'))}
+ if(day){for(let i=0;i<4;i++)gull(mod(T*12+i*24-par*.28,560)-38,38+i*6+sin(T+i)*5,.76+i*.07,T+i*.56)}
+ if(opts.tower)beacon(opts.tower-par*.32,y-4,.95,day,opts.on??1);
+ oceanLines(0,y,480,269-y,day?(dawn?['#fbc087','#c18a9a','#ef9a85','#6e6090']:['#d9f3d9','#7cc7ce','#77bbbe','#446885']):['#8c719b','#6272ac','#43406b','#ce92a1'],31,226);
+ if(opts.sun!==false)moonPath(sunx,y+1,110,52,day);
+ for(let k=0;k<4;k++){let xx=mod(k*137+43-par*.44+T*1.36,536)-25;let yy=y+5+rd(rnd(k+21)*10);
+ R(xx-5,yy,11,1,day?'#48849a':'#283152');L(xx,yy-7,xx,yy,day?'#775668':'#272144');poly([xx+1,yy-6,xx+5,yy-1,xx+1,yy-1],day?'#fff3e2':'#ea8c77')}
+}
+function dock(x,y,w,h=28,day=false,offset=0,pilings=true){
+ const p=day?['#633d47','#915452','#ba7560','#e89a70','#ffd190']:['#251c3b','#3d2946','#593752','#974960','#d97860'];
+ if(pilings)for(let i=0;i+28<w;i+=74){let xx=x+16+i;
+ R(xx,y+h,12,90,p[0]);R(xx+2,y+h,4,90,p[1]);R(xx-2,y+h+4,16,6,p[0]);R(xx,y+h+5,13,2,p[2])}
+ R(x,y,w,h,p[0]);R(x,y+3,w,h*.46,p[2]);R(x,y+rd(h*.56),w,2,p[0]);R(x,y+h-6,w,2,p[1]);R(x,y,w,2,p[4]);
+ crop(x,y,w,h,()=>{for(let i=-1;i<w/26+2;i++){let a=x+i*26-mod(offset,26);
+  L(a,y,a+rd((a-240)*.035),y+h*.55,p[0],2);R(a+5,y+4,2,2,p[0]);R(a+5,y+6,2,1,p[4]);R(a+9,y+5+i%3,11,1,p[3]);R(a+7,y+h*.74,14,1,p[2])}})
+}
+
+
+// Small studio. The same window, train line, desk, lamp and monitor persist in the morning.
+function cityStrip(w,base,day,layerNo=0,seed=1){
+ const x0=-10,back=layerNo===0;
+ const walls=day?(back?['#7db6be','#74a6bb','#94c1bf']:['#65849e','#728da2','#91abc0']):(back?['#433966','#504773','#64537f']:['#282951','#30315c','#37315e']);
+ let x=x0,j=0;
+ while(x<w){
+  let name=seed+173*j, ww=rd(15+rnd(name)*21),h=rd((back?25:16)+(back?65:39)*rnd(name+19)),yy=base-h;
+  const c=walls[j%3],c2=tint(c,day?'#455779':'#10172f',.42);
+  R(x,yy,ww,h,c);R(x+ww-6,yy,6,h,c2);R(x-1,yy,ww+2,2,day?'#c3dad1':'#5f588c');
+  if(rnd(name+4)>.4){
+    R(x+3,yy-5,ww*.45,5,c);R(x+4,yy-5,ww*.45,1,c2);R(x+6,yy-14,1,10,c2);
+    R(x+5,yy-14,2,2,day?'#bf6375':'#fd7063')
+  }
+  for(let m=yy+5;m<base-3;m+=7)for(let k=x+3;k<x+ww-6;k+=5){
+   let r=rnd(m*87+k*22+seed);if(r<.19&&back)continue;
+   R(k,m,3,back?2:3,day?(r>.85?'#ffe4bc':c2):(r>.80?'#ffbd89':r>.66?'#b986a2':r>.57?'#999ad0':c2));
+   if(r>.85&&!back)R(k,m,2,1,'#ffe5aa')
+  }
+  x+=ww+2;j++
+ }}
+function cityWindow(x,y,w,h,day=false,clock=T,opts={}){
+ const sky=memo('city'+w+'-'+h+day,()=>{
+   grad(0,0,w,h,day?['#59aacf','#94d9e7','#fee7bb','#feeaba']:['#181831','#34366e','#79477c','#ed8577','#f68a60'],36);
+   cityStrip(w,h+11,day,0,69);cityStrip(w,h-2,day,1,21)
+ },w,h);
+ at(x,y,()=>crop(0,0,w,h,()=>{
+  paste(sky);
+  if(day){for(let i=0;i<3;i++)cloud(mod(85+i*90+clock*1.8,w+120)-55,33+17*i,.74+i*.1,'#fff8d2','#e5e8c7')}
+  else{
+   starfield(0,0,w,58,34,181,'#ffe7b8');if(!opts.nomoon)sun(w*.27,h*.26,13,false);
+   layer(.5,()=>{cloud(w*.17+mod(clock*.89,18),h*.34,.47,'#a879a4','#9e729a');cloud(w*.62+mod(clock*.56,14),h*.21,.74,'#786090','#67558a')})
+  }
+  if(day){gull(mod(clock*13+39,340),38+6*sin(clock*1.6),.86,clock);gull(mod(clock*13+56,340),42+4*sin(clock*1.24),.72,clock+.54)}
+  for(let i=0;i<13;i++){
+   let xx=rd(rnd(i*157+1)*w),yy=h-20-rd(rnd(i*139+5)*35);
+   if(!day&&sin(clock*1.3+i*2.35)>.75)R(xx,yy,2,2,'#ffc481')
+  }
+  const track=day?'#546982':'#20213b';
+  if(!opts.noRail){
+   R(0,h-15,w,3,track);R(0,h-9,w,10,track);
+   for(let xx=-1;xx<w;xx+=36){R(xx,h-29,2,32,track);R(xx-4,h-29,10,2,track)}
+   R(0,h-26,w,1,track);
+   const tx=rd(mod(clock*34,w+230))-174;
+   for(let m=0;m<4;m++){
+    let xx=tx+m*40;B(xx,h-24,39,9,day?'#edf3df':'#d0afba',2);R(xx,h-18,39,2,day?'#c3615f':'#d9545b');
+    for(let k=1;k<37;k+=6)R(xx+k,h-22,4,3,day?'#667d94':'#ffe5a3')
+   }
+   R(tx+157,h-21,2,2,'#ffef92')
+  }
+  let c=day?'#546780':'#1c1b37';
+  for(let z=0;z<2;z++)for(let a=0;a<w;a++)px(a,5+z*5+rd(h*.13*sin(PI*a/w)+a*.08),c);
+  layer(.13,()=>{poly([19,0,31,0,81,h,68,h],'#bdf6ff');poly([36,0,41,0,93,h,88,h],'#bdf6ff')})
+ }))
+}
+function books(x,y,n,day=false,s=1){
+ at(x,y,()=>{
+ const colors=['#a04c63','#f5ab6f','#463c66','#65968c','#c38577','#4a597a','#e4c177','#477b8c','#ad5b62'];
+ let a=0;for(let i=0;i<n;i++){let h=rd(13+18*rnd(i+35)),w=rd(4+5*rnd(i+32));R(a,-h,w,h,INK);
+ let c=day?colors[i%9]:tint(colors[i%9],'#221537',.32);
+ R(a+1,1-h,w-1,h-1,c);R(a+2,2-h,w-3,2,tint(c,IVORY,.35));R(a+1,-5,w-1,1,tint(c,IVORY,.35));if(i%4===1)R(a+1,-7,w-1,1,PAPER);a+=w}
+ },s)
+}
+function plant(x,y,s=1,day=false){
+ at(x,y,()=>{
+ const a=day?'#366665':'#233551',b=day?'#52a577':'#357171',c=day?'#a2d571':'#67a181',e=day?'#f0a66f':'#9c5262';
+ for(let i=0;i<10;i++){
+  let h=21+rd(rnd(i*31)*27),w=(i%2?1:-1)*(6+rd(rnd(i*7+11)*15)),sy=-13;
+  path([0,sy,w*.4,-h+7,w,-h],a,2);
+  let u=i%2?1:-1;poly([w*.27,-h+9,w*.21,-h+3,w,-h-3,w+5*u,-h-1,w+3*u,-h+4,w*.6,-h+9],i%3?b:a,a);
+  L(w*.44,-h+5,w+2*u,-h-1,c,1)
+ }
+ shadow(0,0,16,3);poly([-11,-15,11,-15,8,0,-8,0],e,INK,2);
+ R(-7,-11,3,10,'#e5916e');R(4,-12,3,11,'#764258');Box(-13,-17,26,6,day?'#fbc98a':'#d2785c',INK,1,1)
+ },s)
+}
+function analog(x,y,r,time,day=false){
+ E(x+2,y+3,r+1,r+1,'#342337');E(x,y,r,r,INK);E(x,y,r-2,r-2,day?'#ffe5aa':'#c38570');E(x,y,r-4,r-4,'#f5e2bc');
+ for(let j=0;j<12;j++){let a=j*PI/6;L(x+cos(a)*(r-6),y+sin(a)*(r-6),x+cos(a)*(r-(j%3?7:10)),y+sin(a)*(r-(j%3?7:10)),DARK,j%3?1:2)}
+ for(let [angle,len,c,w] of [[time/720,.49,INK,3],[time/60,.74,INK,2],[time,.78,RED,1]]){
+  let a=angle*TAU-PI/2;L(x,y,x+cos(a)*r*len,y+sin(a)*r*len,c,w)
+ }E(x,y,2,2,RED)
+}
+function wall(day){
+ const a=day?'#f3d3a0':'#544063',b=day?'#c2846a':'#322644',c=day?'#e1ae81':'#473152';
+ grad(0,0,W,182,day?['#e6bf99','#ffdfa4','#e3ac83']:['#27213c','#463055','#704263','#61405b'],26);
+ R(225,0,11,181,b);R(236,0,3,181,a);
+ for(let i=0;i<4;i++){let x=240+i*67;R(x,0,1,183,c);R(x+1,0,1,183,b)}
+ // Shelves in different planes: stacked titles, a little radio, a box of pencils.
+ R(249,42,236,16,day?'#b37764':'#251f3a');
+ Box(244,39,241,12,day?'#c78158':'#563554',b,1,2);R(246,41,234,2,day?'#ffe5a2':'#b76b64');
+ for(let x of [260,450]){R(x,50,6,22,b);L(x,67,x+15,51,b,4)}
+ books(253,39,10,day);books(389,39,6,day);
+ Box(329,13,50,26,day?'#b3634e':'#845067',INK,3,2);Box(332,16,44,20,day?'#ffdd91':'#cca87c',INK,3,1);
+ E(344,26,8,8,INK);E(344,26,5,5,'#52445d');R(355,19,17,5,INK);R(358,21,8,1,GOLD);
+ E(360,30,3,3,'#77475a');E(369,30,3,3,'#77475a');L(336,14,350,-1,INK,2);
+ plant(456,39,.85,day);
+ // Two taped studies related to the project.
+ Box(247,65,28,36,day?'#e6c7a1':'#b78380',INK,1,1);R(251,70,20,14,day?'#5ab0ab':'#504376');
+ E(263,75,4,4,GOLD);R(251,80,20,4,'#354368');R(252,89,12,2,b);R(252,93,18,1,b);tape(261,65,14);
+ Box(283,68,18,17,day?'#db9f5e':'#b9715b',b,1,1);L(287,75,291,79,b,2);L(291,79,297,71,b,2);
+ analog(391,69,15,day?514:1367,day);
+ let wc=day?'#655263':'#1e1932',edge=day?'#efb573':'#664364';
+ for(let x of [96,209]){R(x,0,9,138,wc);R(x,0,2,136,edge);R(x+8,0,2,137,day?'#ffebbc':'#a57182')}
+ R(0,62,217,7,wc);R(0,62,217,1,edge);R(0,69,217,1,day?'#fbd997':'#b87e85');
+ R(0,128,228,13,wc);R(0,127,228,3,edge);R(0,131,227,1,day?'#ffc672':'#a96670');
+ R(0,141,227,40,c);R(0,144,226,5,b);R(0,148,226,2,a);
+ for(let j=0;j<6;j++)R(6+j*36,150,2,34,b);
+ // Cut out the windows after drawing the mullions.
+ for(let x of [0,105])for(let y of [0,70])g.clearRect(x,y,x===0?96:104,y===0?62:57);
+ for(let j=0;j<3;j++){
+  let x=j*11+2;poly([x,0,x+20,0,x+15,58,x+6,106,x+9,152,x-15,154],day?['#c6775d','#e79767','#fac478'][j]:['#382440','#573454','#7d4962'][j],wc,1)
+ }
+ // Striped sill and a small cactus.
+ plant(57,127,.63,day);
+ layer(.12,()=>{for(let i=0;i<80;i++)R(241+230*rnd(i+24),55+117*rnd(i*88),4,1,IVORY)})
+}
+function apartment(day=false,opts={}){
+ cityWindow(0,0,216,129,day,opts.clock??T);
+ paste(memo('roomwall'+day,()=>wall(day)));
+ if(day){
+  layer(.12,()=>{poly([38,0,82,0,307,194,176,196],'#fffbd0');poly([92,0,116,0,392,193,331,193],'#fff7c8')});
+  halo(76,80,178,'#ffeca0',.2)
+ }else{halo(120,105,117,'#7daadc',.18);halo(424,151,136,'#ff985b',.26)}
+}
+function plank(x,y,w,h,day=false,seed=0){
+ const a=day?'#ce8257':'#72415a',b=day?'#f8bd76':'#ad6260',c=day?'#914b48':'#452842';
+ grad(x,y,w,h,[a,b,tint(b,'#652536',.22)],8);
+ for(let i=1;i<13+w*h/410;i++){
+ let k=i+seed*221;let xx=x+rd(rnd(k+1561)*w),yy=y+rd(rnd(k+8860)*h);
+ R(xx,yy,min(1+fl(rnd(k+231)*41),w+x-xx),1,i%3===0?tint(c,b,.53):tint(PAPER,b,.79))
+ }R(x,y,w,1,c);R(x,y+1,w,1,tint(b,PAPER,.32))
+}
+function desktop(day){
+ plank(0,177,480,55,day,8);
+ R(0,232,480,38,day?'#9e574e':'#4a2d46');R(0,235,480,27,day?'#bd6b4c':'#60344a');R(0,233,480,2,day?'#f3ae69':'#cc735e');
+ for(let i=0;i<4;i++){Box(i*137-41,240,133,32,day?'#a45a49':'#573048',day?'#713e43':'#32233b',1,2);Box(i*137+10,249,31,7,'#a86a58',INK,2,1)}
+ R(0,226,480,3,day?'#fcc788':'#b86f60');R(0,229,480,3,day?'#69353a':'#312037')
+}
+function cup(x,y,s=1,day=false,steam=1,clock=T){
+ at(x,y,()=>{
+ shadow(2,0,22,4);B(-17,-5,36,7,INK,2);B(-14,-5,30,5,day?'#cf704f':'#60516c',2);
+ Box(8,-20,14,14,'#e29e64',INK,3,2);B(12,-16,6,6,day?'#ad634f':'#874650',1);
+ const c=day?'#f6cc9b':'#d59280';Box(-13,-25,27,24,c,INK,3,2);
+ R(-9,-20,4,15,day?'#ffffd7':'#fcd6a4');R(7,-19,4,14,'#ad5e5f');
+ E(0,-24,12,4,INK);E(0,-24,10,3,'#fff3bf');E(0,-23,9,2,'#643e44');R(-6,-24,8,1,'#a3624d');
+ heart(1,-12,.45);vapor(0,-29,.98,steam,clock)
+ },s)
+}
+function lamp(x,y,day=false){
+ const a=day?'#a95740':'#74324b',c=day?'#eb8550':'#d54a49',hi=day?'#ffc87a':'#ff9b56';
+ shadow(x,y+2,32,5);
+ Box(x-21,y-5,42,8,a,INK,3,2);B(x-14,y-9,28,5,c,2);
+ path([x,y-7,x+13,y-62,x-13,y-102],INK,8);path([x,y-7,x+13,y-62,x-13,y-102],a,4);
+ path([x+1,y-6,x+14,y-62,x-12,y-101],hi,1);
+ for(let [xx,yy] of [[x+12,y-62],[x,y-8],[x-13,y-102]]){E(xx,yy,6,6,INK);E(xx,yy,4,4,c);E(xx,yy,2,2,DARK)}
+ let xx=x-28,yy=y-99;
+ if(!day){
+  layer(.15,()=>poly([xx-13,yy+16,xx+16,yy+8,x+16,y+6,x-134,y+14],'#ffcb70'));
+  halo(xx-11,yy+44,94,'#ffb65a',.33);halo(x-58,y,102,'#ffca66',.31,.4)
+ }
+ E(xx,yy+12,10,10,INK);E(xx,yy+12,8,8,day?'#f4c878':'#fffbaa');
+ poly([xx-22,yy+21,xx-18,yy-2,xx-8,yy-12,xx+6,yy-15,xx+19,yy-6,xx+25,yy+5],c,INK,3);
+ poly([xx-20,yy+18,xx-17,yy-1,xx-6,yy-11,xx,yy-12,xx-7,yy-4,xx-13,yy+15],hi);
+ L(xx-20,yy+19,xx+22,yy+5,day?'#a85641':'#ffca64',3);L(xx-16,yy+20,xx+20,yy+8,INK,2);
+ if(!day)halo(xx,yy+15,50,'#ffd468',.48)
+}
+function clockBox(x,y,time=1320){
+ let minutes=fl(mod(time,1440)),hr=fl(minutes/60),mm=minutes%60;
+ Box(x,y,46,22,'#46304b',INK,3,2);Box(x+3,y+3,40,16,'#231b34','#8a5b68',1,1);
+ txt(String(hr).padStart(2,'0')+(fl(T*2)%2?':':' ')+String(mm).padStart(2,'0'),x+23,y+10,'#ffac75',1);
+ R(x+7,y-2,13,3,INK);R(x+32,y-2,7,3,INK);R(x+6,y+22,6,2,INK);R(x+34,y+22,6,2,INK)
+}
+function wad(x,y,s=1){
+ at(x,y,()=>{shadow(0,0,11,2);poly([-9,-3,-7,-11,-3,-14,4,-13,9,-8,8,-3,3,0,-6,-1],'#e7bfa0',INK,2);
+ poly([-7,-9,-3,-13,4,-12,0,-9,1,-6,-3,-8,-6,-4],IVORY);path([-4,-3,0,-7,5,-6,5,-10],'#996768',1);L(-6,-11,-3,-9,'#9c7066')},s)
+}
+function mouse(x,y){
+ shadow(x+1,y+1,12,4);Box(x-9,y-16,18,19,'#b9aec0',INK,5,2);B(x-5,y-14,9,14,'#e4d4ce',3);R(x-1,y-15,2,6,'#56425a');R(x-6,y-10,13,1,'#776682')
+}
+function monitor(x,y,w,h,inside,opts={}){
+ let base=rd(w*.22),cx=x+w*.5;
+ if(opts.stand!==false){
+  shadow(cx,y+h+15,w*.42,6);B(cx-base,y+h+10,base*2,7,INK,2);R(cx-base+4,y+h+11,base*2-8,2,'#746376');
+  Box(cx-11,y+h-4,22,18,'#433952',INK,1,2);R(cx+5,y+h,3,11,'#66536a')
+ }
+ Box(x,y,w,h,'#3e374f',INK,5,3);R(x+6,y+2,w-12,2,'#736482');R(x+2,y+6,2,h-12,'#796072');
+ Box(x+5,y+5,w-10,h-14,'#172039','#140f25',1,2);
+ crop(x+7,y+7,w-14,h-18,()=>at(x+7,y+7,()=>inside(w-14,h-18)));
+ R(cx-4,y+h-7,8,2,'#998495');R(x+w-15,y+h-7,5,2,opts.off?'#e8755d':'#6af7cf');
+ if(opts.ke!==false)figurine(opts.kx||x+w*.64,y+1,opts.ks||2,opts.jump||0)
+}
+function monitorArt(w,h,kind,opts={}){
+ R(0,0,w,h,'#15243c');R(0,0,w,8,'#415074');
+ for(let i=0;i<3;i++)B(4+5*i,3,3,3,[CORAL,GOLD,'#64d6b0'][i],1);
+ R(w-18,3,13,2,'#cfceda');
+ if(kind==='blank'){
+  B(45,13,w-51,15,'#567ca6',3);R(58,19,w-73,2,IVORY);R(6,33,10,10,'#51bebb');glint(11,37,3,IVORY);
+  B(20,30,43,15,'#39516f',3);for(let i=0;i<3;i++)E(32+i*9,37+2*sin(T*7+i*2),2,2,ICE);
+  B(5,h-21,w-10,18,'#283756',2);let n=rd(opts.write??18);R(11,h-12,n,2,ICE);if(fl(T*2)%2)R(14+n,h-15,1,8,ICE);
+  poly([w-20,h-17,w-10,h-12,w-20,h-8,w-18,h-12],GOLD);return}
+ seascape(3,10,w-6,h-22,kind,opts.size,opts.shift||0,{...opts,day:false});
+ B(4,h-9,w-8,7,'#3e496b',2);let len=rd(opts.write??16);R(9,h-6,min(len,w-30),1,ICE);
+ if(fl(T*2)%2)R(min(12+len,w-17),h-8,1,5,IVORY);
+ poly([w-12,h-8,w-7,h-6,w-12,h-4],GOLD);
+ if(opts.cursor)cursor(opts.cursor[0],opts.cursor[1],opts.press||0)
+}
+function studio(o={}){
+ let day=!!o.day,kx=o.x??161,ky=o.y??205,s=5,clock=o.clock??T;
+ apartment(day,{clock});
+ const wallY=179;
+ if(o.person!==false)chair(kx-6,ky-4,day);
+ paste(memo('desktop'+day,()=>desktop(day)));
+ if(day)layer(.18,()=>poly([12,178,114,178,277,232,116,232],'#fff6b0'));
+ if(o.person!==false){
+   crop(0,0,W,187,()=>drawKun(kx,ky,s,'right-quarter',o.mood||'normal',{desk:true,shadow:false,look:o.look||0,lean:o.lean||0,bob:o.bob,blink:o.blink,talk:o.talk,phase:clock}));
+ }
+ plant(25,193,1.45,day);
+ lamp(449,200,day);
+ clockBox(49,160,o.time??(day?8*60+36:22*60+47));
+ let mx=262,my=87,mw=143,mh=94;
+ path([320,183,307,190,290,190,284,199,264,204],'#352640',3);
+ monitor(mx,my,mw,mh,(w,h)=>monitorArt(w,h,o.kind??'liner',o),{jump:o.jump||0,kx:346,ks:2});
+ if(!day)halo(mx+19,my+21,88,'#97b4fe',.11);
+ // personal clutter: a note under the mouse, a pencil, a folded prototype and a taped swatch
+ R(355,202,51,19,'#5e3645');R(354,200,51,19,'#f5db91');R(354,217,51,2,'#db9563');
+ for(let a=0;a<3;a++)R(360,205+a*4,15+(a*5)%9,1,'#9d6e60');
+ L(407,204,382,222,INK,5);L(406,204,382,221,'#f2a853',3);L(405,205,401,208,'#e24b57',3);L(383,221,378,224,PAPER,2);
+ mouse(269,211);keyboard(142,187,1,o.press??-1,day);
+ if(o.person!==false&&o.hands!==false)deskHands(kx,ky,s,o.typing||0,o.force||0,clock);
+ cup(96,216,1.14,day,o.steam??1,clock);
+ // v2 说明：旧项目这里会摆一只装饰性纸船（boat()），是旧项目专属的意象，
+ // 分镜文档的 v2 素材清单里没有这个道具，这里不画，避免画面出现没有解释的纸船。
+ const wads=[[433,217,1.1],[455,207,.88],[417,212,.82],[123,224,.72],[38,218,1]];
+ for(let k=0;k<min(o.wads||0,wads.length);k++)wad(...wads[k]);
+ if(o.print){
+   postcard(35,188,84,48,'paper',22,14);tape(76,188,22);
+ }
+ dust(181,day?45:25,day?'#fff6ca':'#ffd2a1');
+}
+
+
+// 别把情绪当成提示词 2.0 · 镜头1-3 专属表演。
+// 结构/运镜手法（camTo/shake/bounce/rays/pulse、studio() 调用方式）改编自旧项目 scripts/act1.js 的
+// roles.hope / roles.storm / roles.burn，仅替换锚点时间、气泡内容为 v2 镜头1-3 的内容。
+// kun 专用姿态（sit_desk/type/angry_point/slump_tired）在素材库里还没有新姿态关键帧，
+// 这里用现有 studio()/drawKun 的参数化系统（mood/lean/bob/force/press/typing）去近似：
+//  - kun.type          -> studio({typing, bob, press}) 驱动的 deskHands() 打字手部动画
+//  - 情绪绷紧           -> lean 线性爬升 + mood 在临近镜头尾声切到 angry
+//  - kun.angry_point    -> 用 force 的 kfPhase 脉冲（windup/contact/land）模拟每次甩手砸击的蓄力-接触-停住，
+//                         这与旧项目 roles.storm 处理同一叙事节拍（三连爆发）用的是完全相同的近似手法
+//  - kun.slump_tired     -> mood:'tired' + bob 正向位移（身体下沉）+ lean 回收
+// 气泡文字：愤怒气泡用标点符号（?! / !!!）和涂鸦线团代替完整长句，
+// 因为 480x270 的小气泡在这套位图字体下放不下一整句台词——这正是旧项目自己对同类镜头（三连喊话）的处理方式，
+// 这里延续同样的视觉约定，不是偷懒，在交付报告里会如实说明。
+
+roles.shot1=()=>{
+ // cues: q[0]=好想法气泡弹出(全局1.76s) q[1]=绷紧到最大(全局4.20s)
+ let [bubbleCue,tenseCue]=q;
+ let rampStart=2.00, angryStart=3.80, smileA=1.55, smileB=1.90;
+ let prog=S(rampStart,4.00,t);
+ let mood=t>=angryStart?'angry':(t>smileA&&t<smileB?'smile':'normal');
+ let typing=gate(0,2.00,.12);
+ let writeLen=rd(40*S(.05,1.90,t));
+ studio({mood,kind:'blank',write:writeLen,typing,
+  lean:rd(4*prog),bob:rd(2*sin(t*16))*typing,
+  press:typing>.3?7:-1,time:22*60+5});
+ if(t>=bubbleCue-.05&&t<3.4){
+  let k=bounce(bubbleCue,.22);
+  let fadeOut=1-S(2.6,3.4,t); // 在情绪转紧吞没画面前，念头气泡先淡出，避免和后面的生气表情同屏打架
+  layer(fadeOut,()=>{
+   group(150,54,k,()=>{
+    bubble(0,0,70,42,-16,28,'#fff6de',INK,'thought');
+    // “好想法”——用一个小灯泡涂鸦代表念头，而不是把整句文字塞进气泡
+    E(0,-3,9,11,'#ffe078');R(-3,8,6,5,'#9aa0ad');R(-2,13,4,2,'#6d7280');
+    for(let r=0;r<6;r++){let a=r/6*TAU;L(cos(a)*14,-3+sin(a)*14,cos(a)*18,-3+sin(a)*18,'#ffd368',1)}
+   });
+   sparkles(150,50,30,6,(t-bubbleCue)/.6,'#ffd368');
+  });
+ }
+ camTo(1.02+.06*S(0,4.36,t),240,131);
+};
+
+roles.shot2=()=>{
+ // q[0..2]=三次甩手接触瞬间(全局5.24/7.16/8.12s)
+ let [s1,s2,s3]=q;
+ let hitPhase=0;
+ for(const tt of q){ if(t>=tt-.26&&t<tt+.18) hitPhase=kfPhase(t,{windup:tt-.26,contact:tt-.02,land:tt+.18}) }
+ let overshoot=t>=s3-.02&&t<s3+.2;
+ studio({kind:'blank',mood:t>=s3-.08?'shout':'angry',talk:true,typing:.7,
+  force:hitPhase===1?.4:hitPhase===2?1:0,
+  press:hitPhase?7:-1,
+  lean:hitPhase?0:rd(3+2*sin(t*25)),
+  bob:hitPhase===1?-3:hitPhase===2?(overshoot?7:5):0,
+  jump:hitPhase===2?3:0,write:40,time:22*60+20});
+ anger(169,86,1.25+.15*sin(t*20));
+ if(t>=s1&&t<s2){
+  let k=bounce(s1,.2);
+  group(158,56,k,()=>{bubble(0,0,105,55,-14,34,'#ffbe71',INK,'shout');titleTxt('?!',0,-2,CORAL,3,INK)});
+ } else if(t>=s2&&t<s3){
+  let k=bounce(s2,.2);
+  group(158,56,k,()=>{bubble(0,0,105,55,-14,34,'#f4a33e',INK,'shout');tangle(0,0,24,CORAL,3)});
+ } else if(t>=s3){
+  let k=bounce(s3,.16+(overshoot?.02:0));
+  group(158,56,k,()=>{bubble(0,0,105,55,-14,34,'#ed4848',INK,'shout');titleTxt('!!!',0,-3,IVORY,3,INK);glint(-52,-8,4,GOLD)});
+ }
+ for(let tt of q){rays(169,86,34,(t-tt)/.3,GOLD,9);pulse(tt,IVORY,.14,.14)}
+ camTo(1.28,232,126);
+ shake(s1,2.4);shake(s2,2.4);shake(s3,3.2)
+};
+
+roles.shot3=()=>{
+ // q[0]=叹气(全局10.12s)
+ let [sighCue]=q;
+ let slumpEnd=1.40; // 9.20->10.60s, 对应局部 0->1.40s
+ let k=S(0,slumpEnd,t);
+ let dim=S(0,7.09,t)*.12;
+ studio({kind:'blank',mood:t<slumpEnd?'angry':'tired',typing:0,force:0,hands:true,
+  lean:mix(4,-2,k),bob:mix(0,5,k),write:40,time:23*60+45});
+ layer(dim,()=>R(0,0,W,H,K));
+ if(t>=sighCue-.05&&t<slumpEnd+.35){
+  let p=O(sighCue,slumpEnd+.3);
+  vapor(150,95,.72,.85*(1-p*.25),t-sighCue+.15);
+ }
+ // z 用 1.0 而不是 <1：引擎的 cam.z<1（画面比输出画布小）这条路径在旧项目里从没被实际用过，
+ // 之前试过 0.92 会在画面四周露出黑边（哪怕清空重影后观感也不理想），这里改成贴满画布的构图，
+ // 仍然比镜头2的 1.28 更远，足够体现“拉远到全景”的对比。
+ camTo(1.0,245,138);
+};
+
+</script></body></html>

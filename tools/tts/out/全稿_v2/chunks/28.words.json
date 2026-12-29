@@ -1,0 +1,132 @@
+[
+ {
+  "word": "可",
+  "startTime": 0.12,
+  "endTime": 0.4
+ },
+ {
+  "word": "看",
+  "startTime": 0.4,
+  "endTime": 0.56
+ },
+ {
+  "word": "完",
+  "startTime": 0.56,
+  "endTime": 0.76
+ },
+ {
+  "startTime": 0.8,
+  "endTime": 0.92,
+  "word": "同"
+ },
+ {
+  "endTime": 1.08,
+  "word": "学",
+  "startTime": 0.92
+ },
+ {
+  "endTime": 1.24,
+  "word": "们",
+  "startTime": 1.08
+ },
+ {
+  "endTime": 1.4,
+  "word": "一",
+  "startTime": 1.24
+ },
+ {
+  "word": "个",
+  "startTime": 1.4,
+  "endTime": 1.48
+ },
+ {
+  "startTime": 1.6,
+  "endTime": 1.64,
+  "word": "接"
+ },
+ {
+  "word": "一",
+  "startTime": 1.76,
+  "endTime": 1.88
+ },
+ {
+  "word": "个",
+  "startTime": 1.88,
+  "endTime": 2
+ },
+ {
+  "word": "上",
+  "startTime": 2,
+  "endTime": 2.2
+ },
+ {
+  "startTime": 2.2,
+  "endTime": 2.44,
+  "word": "台"
+ },
+ {
+  "endTime": 2.44,
+  "word": "，",
+  "startTime": 2.44
+ },
+ {
+  "word": "再",
+  "startTime": 2.64,
+  "endTime": 2.84
+ },
+ {
+  "startTime": 2.84,
+  "endTime": 3.04,
+  "word": "看"
+ },
+ {
+  "startTime": 3.04,
+  "endTime": 3.16,
+  "word": "自"
+ },
+ {
+  "word": "己",
+  "startTime": 3.16,
+  "endTime": 3.24
+ },
+ {
+  "startTime": 3.24,
+  "endTime": 3.56,
+  "word": "的"
+ },
+ {
+  "word": "，",
+  "startTime": 3.56,
+  "endTime": 3.56
+ },
+ {
+  "word": "只",
+  "startTime": 3.68,
+  "endTime": 3.84
+ },
+ {
+  "word": "觉",
+  "startTime": 3.88,
+  "endTime": 4
+ },
+ {
+  "startTime": 4,
+  "endTime": 4.12,
+  "word": "得"
+ },
+ {
+  "startTime": 4.12,
+  "endTime": 4.28,
+  "word": "普"
+ },
+ {
+  "endTime": 4.4,
+  "word": "通",
+  "startTime": 4.28
+ },
+ {
+  "word": "。",
+  "startTime": 4.4,
+  "endTime": 4.4
+ }
+]

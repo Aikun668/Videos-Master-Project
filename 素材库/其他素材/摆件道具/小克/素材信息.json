@@ -1,0 +1,59 @@
+{
+  "id": "pixel-monster-orange",
+  "name": "像素小怪（橙红方块怪）",
+  "category": "摆件道具",
+  "grid": [
+    20,
+    15
+  ],
+  "palette": {
+    "#": {
+      "hex": "#1b191b",
+      "role": "描边"
+    },
+    "b": {
+      "hex": "#df8364",
+      "role": "身体"
+    },
+    "h": {
+      "hex": "#faae81",
+      "role": "高光"
+    },
+    "e": {
+      "hex": "#000000",
+      "role": "眼睛"
+    },
+    "s": {
+      "hex": "#aa594a",
+      "role": "阴影"
+    },
+    "o": {
+      "hex": "#fc8702",
+      "role": "橙色小块"
+    }
+  },
+  "rows": [
+    "....############....",
+    "...#hhhhhhhhhhhh#...",
+    "..#bbbbbbbbbbbbbb#..",
+    "..#bbbbbbbbbbbbbs#o.",
+    "..#bbbbbbbbbbbbbs#oo",
+    "###bbeebbbbbbeebs##o",
+    "#hhbbeebbbbbbeebhhh#",
+    "#bbbbbbbbbbbbbbbbbb#",
+    "#bbbbbbbbbbbbbbbbbb#",
+    "###bbbbbbbbbbbbbs###",
+    "..#bbbbbbbbbbbbbs#..",
+    "..#bbbbbbbbbbbbbs#..",
+    "..#bbssbb##bbssbs#..",
+    "..#bb##bb##bb##bs#..",
+    "..################.."
+  ],
+  "files": {
+    "原图_透明底.png": "625×478，AI 放大的原图，仅去掉背景，细节保留",
+    "像素版_20x15.png": "还原到真实像素格，6 色，放大请用最近邻",
+    "像素版_x16.png": "像素版放大 16 倍，直接贴图用"
+  },
+  "use": "摆件。例：「选工具」片段里摆在电脑上；可反复出现在不同视频的桌面、架子上",
+  "note": "右上角的橙色小块是原图自带的，是否要保留待确认"
+}

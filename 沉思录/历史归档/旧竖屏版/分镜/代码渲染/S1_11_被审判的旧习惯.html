@@ -1,0 +1,52 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>风格一 · 镜11 · 被审判的旧习惯</title>
+<script src="common.js"></script>
+<script src="s1kit.js"></script>
+<body></body>
+<script>
+// 风格一：被审判的旧习惯 —— 正面严格对称，三束窄顶光，证物落在光斑里
+const pal = S1_PALETTE.act3;
+const horizon = 1220;
+const spotY = 1300;
+const xs = [220, 540, 860];
+
+mount(`
+<defs>
+  ${s1Defs()}
+  <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#05070a"/>
+    <stop offset="1" stop-color="#0a0e12"/>
+  </linearGradient>
+  <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#12181c"/>
+    <stop offset=".2" stop-color="#0c1014"/>
+    <stop offset="1" stop-color="#080c0f"/>
+  </linearGradient>
+</defs>
+
+<rect width="1080" height="${horizon}" fill="url(#wall)"/>
+<rect y="${horizon}" width="1080" height="${1920 - horizon}" fill="url(#floor)"/>
+<!-- 墙地交界一条极淡的冷反光 -->
+<path d="M0,${horizon} L1080,${horizon}" fill="none" stroke="#cbd8dc" stroke-width="1.4" opacity=".08"/>
+
+<!-- 三束窄而锐的顶光，光束之间全黑 -->
+${xs.map(x => sharpBeam({ x, y: 0, topW: 40, bottomW: 150, length: spotY, color: pal.light, opacity: 0.38, blur: 4 })).join('')}
+${xs.map(x => `<ellipse cx="${x}" cy="${spotY}" rx="130" ry="30" fill="${pal.light}" opacity=".22" filter="url(#b8)"/>`).join('')}
+
+<!-- 证物：鞋、书、瑜伽垫，各落在一个光斑里 -->
+${renderShoes({ x: 220, y: 1294, s: 0.92 })}
+${renderBookStack({ x: 540, y: 1300, s: 1 })}
+${renderYogaMat({ x: 860, y: 1294, s: 0.95 })}
+
+${dustInLight({ seed: 31, n: 28, cx: 220, cy: 900, spreadTop: 30, spreadBottom: 70, yTop: 80, yBottom: 1280 })}
+${dustInLight({ seed: 32, n: 28, cx: 540, cy: 900, spreadTop: 30, spreadBottom: 70, yTop: 80, yBottom: 1280 })}
+${dustInLight({ seed: 33, n: 28, cx: 860, cy: 900, spreadTop: 30, spreadBottom: 70, yTop: 80, yBottom: 1280 })}
+
+<!-- 前景背面人物：比地板略亮一档，一条连续的细冷光边勾头顶、后脑、颈、肩 -->
+<ellipse cx="540" cy="1868" rx="90" ry="16" fill="#000" opacity=".7" filter="url(#b8)"/>
+${renderBackStand(FIG_S1.backStand, { x: 540, y: 1860, s: 1, fill: '#0c1316', rim: '#9fb0b5', rimWidth: 2, rimOpacity: 0.55 })}
+
+${finish({ tint: pal.tint, tintOpacity: pal.tintOpacity, vigOpacity: 0.86, grain: 0.22 })}
+`);
+</script>

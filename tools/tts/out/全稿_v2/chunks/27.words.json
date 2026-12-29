@@ -1,0 +1,117 @@
+[
+ {
+  "startTime": 0.12,
+  "endTime": 0.32,
+  "word": "就"
+ },
+ {
+  "word": "像",
+  "startTime": 0.32,
+  "endTime": 0.48
+ },
+ {
+  "endTime": 0.72,
+  "word": "上",
+  "startTime": 0.48
+ },
+ {
+  "startTime": 0.72,
+  "endTime": 0.88,
+  "word": "台"
+ },
+ {
+  "word": "演",
+  "startTime": 1,
+  "endTime": 1.08
+ },
+ {
+  "endTime": 1.32,
+  "word": "示",
+  "startTime": 1.28
+ },
+ {
+  "word": "前",
+  "startTime": 1.48,
+  "endTime": 1.72
+ },
+ {
+  "word": "，",
+  "startTime": 1.72,
+  "endTime": 1.72
+ },
+ {
+  "word": "你",
+  "startTime": 1.92,
+  "endTime": 2.12
+ },
+ {
+  "word": "觉",
+  "startTime": 2.12,
+  "endTime": 2.24
+ },
+ {
+  "word": "得",
+  "startTime": 2.24,
+  "endTime": 2.32
+ },
+ {
+  "word": "自",
+  "startTime": 2.32,
+  "endTime": 2.44
+ },
+ {
+  "startTime": 2.44,
+  "endTime": 2.52,
+  "word": "己"
+ },
+ {
+  "word": "的",
+  "startTime": 2.52,
+  "endTime": 2.64
+ },
+ {
+  "word": "作",
+  "startTime": 2.64,
+  "endTime": 2.8
+ },
+ {
+  "word": "品",
+  "startTime": 2.8,
+  "endTime": 3
+ },
+ {
+  "word": "已",
+  "startTime": 3.08,
+  "endTime": 3.2
+ },
+ {
+  "word": "经",
+  "startTime": 3.2,
+  "endTime": 3.28
+ },
+ {
+  "word": "很",
+  "startTime": 3.28,
+  "endTime": 3.44
+ },
+ {
+  "word": "不",
+  "startTime": 3.44,
+  "endTime": 3.52
+ },
+ {
+  "word": "错",
+  "startTime": 3.52,
+  "endTime": 3.68
+ },
+ {
+  "word": "了",
+  "startTime": 3.68,
+  "endTime": 3.84
+ },
+ {
+  "word": "。",
+  "startTime": 3.84,
+  "endTime": 3.84
+ }
+]

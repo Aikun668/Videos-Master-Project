@@ -1,0 +1,52 @@
+[
+ {
+  "word": "后",
+  "startTime": 0.28,
+  "endTime": 0.52
+ },
+ {
+  "word": "来",
+  "startTime": 0.52,
+  "endTime": 0.72
+ },
+ {
+  "word": "你",
+  "startTime": 0.72,
+  "endTime": 0.92
+ },
+ {
+  "endTime": 1.16,
+  "word": "想",
+  "startTime": 0.92
+ },
+ {
+  "word": "明",
+  "startTime": 1.16,
+  "endTime": 1.32
+ },
+ {
+  "word": "白",
+  "startTime": 1.32,
+  "endTime": 1.48
+ },
+ {
+  "word": "一",
+  "startTime": 1.48,
+  "endTime": 1.6
+ },
+ {
+  "word": "件",
+  "startTime": 1.6,
+  "endTime": 1.76
+ },
+ {
+  "endTime": 1.92,
+  "word": "事",
+  "startTime": 1.76
+ },
+ {
+  "word": "：",
+  "startTime": 1.92,
+  "endTime": 1.92
+ }
+]

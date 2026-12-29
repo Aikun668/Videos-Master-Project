@@ -1,0 +1,116 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>风格一 · 镜14 · 浑水变清</title>
+<script src="common.js"></script>
+<script src="s1kit.js"></script>
+<body></body>
+<script>
+// 风格一：浑水变清 —— 极简静物，杯下半浑、上半清
+const pal = S1_PALETTE.act4;
+const CX = 540, DESK = 1600;
+const cupTop = 1180, cupBot = 1600, cupH = cupBot - cupTop;
+const rimRx = 115, baseRx = 95;
+const waterY = cupTop + 30; // 水面在杯口下约 30px
+const waterBot = cupBot - 18;
+
+mount(`
+<defs>
+  ${s1Defs()}
+  <filter id="b6" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="6"/></filter>
+  <filter id="b4" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="4"/></filter>
+  <radialGradient id="wallGlow" gradientUnits="userSpaceOnUse" cx="280" cy="1200" r="700">
+    <stop offset="0" stop-color="#3a2414" stop-opacity=".85"/>
+    <stop offset=".55" stop-color="#1a120c" stop-opacity=".5"/>
+    <stop offset="1" stop-color="#0b0806" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="deskWood" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#3a2418"/>
+    <stop offset=".15" stop-color="#1a100c"/>
+    <stop offset="1" stop-color="#0b0806"/>
+  </linearGradient>
+  <linearGradient id="deskEdge" gradientUnits="userSpaceOnUse" x1="200" y1="${DESK}" x2="900" y2="${DESK}">
+    <stop offset="0" stop-color="${pal.light}" stop-opacity="0"/>
+    <stop offset=".25" stop-color="${pal.light}" stop-opacity=".55"/>
+    <stop offset=".5" stop-color="#ffe2b0" stop-opacity=".85"/>
+    <stop offset=".8" stop-color="${pal.light}" stop-opacity=".2"/>
+    <stop offset="1" stop-color="${pal.light}" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="deskSpot" gradientUnits="userSpaceOnUse" x1="200" y1="1400" x2="800" y2="1800">
+    <stop offset="0" stop-color="${pal.light}" stop-opacity=".0"/>
+    <stop offset=".35" stop-color="${pal.light}" stop-opacity=".18"/>
+    <stop offset="1" stop-color="${pal.light}" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="mud" x1="0" y1="1" x2="0" y2="0">
+    <stop offset="0" stop-color="#4a3828" stop-opacity=".95"/>
+    <stop offset=".45" stop-color="#6a5844" stop-opacity=".55"/>
+    <stop offset=".75" stop-color="#8a7a64" stop-opacity=".18"/>
+    <stop offset="1" stop-color="#8a7a64" stop-opacity="0"/>
+  </linearGradient>
+  <clipPath id="cupInner">
+    <path d="M${CX - 100},${waterY} C${CX - 100},${waterY + 200} ${CX - 92},${waterBot - 40} ${CX - 86},${waterBot}
+             L${CX + 86},${waterBot} C${CX + 92},${waterBot - 40} ${CX + 100},${waterY + 200} ${CX + 100},${waterY}
+             A${100} ${22} 0 0 0 ${CX - 100},${waterY} Z"/>
+  </clipPath>
+</defs>
+
+<rect width="1080" height="1920" fill="${pal.bg}"/>
+<rect width="1080" height="1920" fill="url(#wallGlow)"/>
+
+${morningBeam({ x: -60, y: 280, topW: 100, bottomW: 760, length: 1450, color: pal.light, opacity: 0.26, angle: 32, blur: 16 })}
+${glow({ x: 260, y: 1100, rx: 300, ry: 240, color: pal.light, opacity: 0.16, blur: 80 })}
+
+<!-- 桌面 -->
+<rect y="${DESK}" width="1080" height="${1920 - DESK}" fill="url(#deskWood)"/>
+<rect y="${DESK}" width="1080" height="200" fill="url(#deskSpot)"/>
+<path d="M80,${DESK} L1000,${DESK}" fill="none" stroke="url(#deskEdge)" stroke-width="2.4"/>
+
+<!-- 杯子倒影：压暗、翻转、blur 6 -->
+<g transform="translate(0,${DESK * 2}) scale(1,-1)" opacity=".18" filter="url(#b6)">
+  <ellipse cx="${CX}" cy="${cupTop}" rx="${rimRx}" ry="22" fill="#c9a56a" opacity=".4"/>
+  <path d="M${CX - rimRx},${cupTop} L${CX - baseRx},${cupBot} L${CX + baseRx},${cupBot} L${CX + rimRx},${cupTop}" fill="#3a2a1c" opacity=".5"/>
+</g>
+
+${contactShadow({ x: CX + 36, y: DESK + 10, rx: 120, ry: 16, blur: 8, opacity: 0.5 })}
+
+<!-- 杯中的水（先画，再画杯壁，玻璃边压在上面） -->
+<g clip-path="url(#cupInner)">
+  <!-- 上清：几乎透明，略亮一点，带一点青 -->
+  <rect x="${CX - 120}" y="${waterY}" width="240" height="${waterBot - waterY}" fill="#d8f3ef" opacity=".07"/>
+  <!-- 下浑：从底部向上渐隐，交界弯曲 -->
+  <path d="M${CX - 110},${waterBot}
+           L${CX + 110},${waterBot}
+           L${CX + 110},${waterY + 210}
+           C${CX + 70},${waterY + 180} ${CX + 30},${waterY + 230} ${CX},${waterY + 195}
+           C${CX - 40},${waterY + 160} ${CX - 70},${waterY + 220} ${CX - 110},${waterY + 200}
+           Z" fill="url(#mud)"/>
+  <!-- 沉淀 -->
+  <ellipse cx="${CX}" cy="${waterBot - 6}" rx="86" ry="10" fill="#3a2c22" opacity=".75"/>
+  <!-- 往上飘的丝状物 -->
+  <g fill="none" stroke="#5a4634" stroke-linecap="round" opacity=".45" filter="url(#b3)">
+    <path d="M${CX - 40},${waterBot - 20} C${CX - 50},${waterBot - 80} ${CX - 20},${waterBot - 120} ${CX - 30},${waterBot - 170}" stroke-width="3"/>
+    <path d="M${CX + 10},${waterBot - 16} C${CX + 24},${waterBot - 90} ${CX - 4},${waterBot - 140} ${CX + 8},${waterBot - 200}" stroke-width="2.4"/>
+    <path d="M${CX + 48},${waterBot - 24} C${CX + 36},${waterBot - 70} ${CX + 60},${waterBot - 110} ${CX + 44},${waterBot - 150}" stroke-width="2"/>
+  </g>
+</g>
+
+<!-- 玻璃杯壁：边缘亮、中间几乎透明 -->
+<path d="M${CX - rimRx},${cupTop} L${CX - baseRx},${cupBot} L${CX + baseRx},${cupBot} L${CX + rimRx},${cupTop}" fill="#f2c38a" opacity=".05"/>
+<!-- 左右竖高光，右侧更亮更宽 -->
+<path d="M${CX - rimRx + 8},${cupTop + 16} L${CX - baseRx + 10},${cupBot - 20}" fill="none" stroke="#fff1d6" stroke-width="3" opacity=".45" stroke-linecap="round"/>
+<path d="M${CX + rimRx - 10},${cupTop + 12} L${CX + baseRx - 8},${cupBot - 18}" fill="none" stroke="#fff8e8" stroke-width="5.5" opacity=".7" stroke-linecap="round"/>
+<!-- 杯口 -->
+<ellipse cx="${CX}" cy="${cupTop}" rx="${rimRx}" ry="22" fill="none" stroke="#fff1d6" stroke-width="3.2" opacity=".85"/>
+<ellipse cx="${CX}" cy="${cupTop}" rx="${rimRx - 6}" ry="16" fill="none" stroke="#0b0806" stroke-width="1.2" opacity=".35"/>
+<!-- 杯底厚底 -->
+<ellipse cx="${CX}" cy="${cupBot}" rx="${baseRx}" ry="16" fill="#1a100c" opacity=".55"/>
+<ellipse cx="${CX}" cy="${cupBot}" rx="${baseRx}" ry="16" fill="none" stroke="#fff1d6" stroke-width="2.4" opacity=".55"/>
+<ellipse cx="${CX}" cy="${cupBot - 8}" rx="${baseRx - 8}" ry="10" fill="none" stroke="#0b0806" stroke-width="2" opacity=".4"/>
+
+<!-- 水面：亮边 + 清凉高光弧 -->
+<ellipse cx="${CX}" cy="${waterY}" rx="100" ry="22" fill="#d8f3ef" opacity=".06"/>
+<ellipse cx="${CX}" cy="${waterY}" rx="100" ry="22" fill="none" stroke="#fff1d6" stroke-width="1.8" opacity=".55"/>
+<path d="M${CX - 60},${waterY - 4} Q${CX},${waterY - 16} ${CX + 70},${waterY - 2}" fill="none" stroke="${pal.cool}" stroke-width="2.4" stroke-linecap="round" opacity=".9"/>
+
+${finish({ tint: pal.tint, tintOpacity: pal.tintOpacity, vigOpacity: 0.8, grain: 0.21 })}
+`);
+</script>

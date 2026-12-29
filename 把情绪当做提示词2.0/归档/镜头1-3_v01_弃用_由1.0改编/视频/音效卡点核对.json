@@ -1,0 +1,74 @@
+[
+ {
+  "track": "sfx_only",
+  "event": "sfx_sigh_tense(憋气)",
+  "expected_audio_time": 4.2,
+  "expected_visual_time": 4.2,
+  "detected_time": 4.2192,
+  "delta_vs_visual_anchor_frames": 0.57,
+  "pass_1frame": true
+ },
+ {
+  "track": "sfx_only",
+  "event": "sfx_slam_1",
+  "expected_audio_time": 5.24,
+  "expected_visual_time": 5.24,
+  "detected_time": 5.241,
+  "delta_vs_visual_anchor_frames": 0.03,
+  "pass_1frame": true
+ },
+ {
+  "track": "sfx_only",
+  "event": "sfx_slam_2",
+  "expected_audio_time": 7.16,
+  "expected_visual_time": 7.16,
+  "detected_time": 7.1673,
+  "delta_vs_visual_anchor_frames": 0.22,
+  "pass_1frame": true
+ },
+ {
+  "track": "sfx_only",
+  "event": "sfx_slam_3(提前1帧)",
+  "expected_audio_time": 8.0867,
+  "expected_visual_time": 8.12,
+  "detected_time": 8.0947,
+  "delta_vs_visual_anchor_frames": -0.76,
+  "pass_1frame": true
+ },
+ {
+  "track": "final_mix",
+  "event": "sfx_sigh_tense(憋气)",
+  "expected_audio_time": 4.2,
+  "expected_visual_time": 4.2,
+  "detected_time": 4.0226,
+  "delta_vs_visual_anchor_frames": -5.32,
+  "pass_1frame": false
+ },
+ {
+  "track": "final_mix",
+  "event": "sfx_slam_1",
+  "expected_audio_time": 5.24,
+  "expected_visual_time": 5.24,
+  "detected_time": 5.241,
+  "delta_vs_visual_anchor_frames": 0.03,
+  "pass_1frame": true
+ },
+ {
+  "track": "final_mix",
+  "event": "sfx_slam_2",
+  "expected_audio_time": 7.16,
+  "expected_visual_time": 7.16,
+  "detected_time": 6.9822,
+  "delta_vs_visual_anchor_frames": -5.33,
+  "pass_1frame": false
+ },
+ {
+  "track": "final_mix",
+  "event": "sfx_slam_3(提前1帧)",
+  "expected_audio_time": 8.0867,
+  "expected_visual_time": 8.12,
+  "detected_time": 7.909,
+  "delta_vs_visual_anchor_frames": -6.33,
+  "pass_1frame": false
+ }
+]

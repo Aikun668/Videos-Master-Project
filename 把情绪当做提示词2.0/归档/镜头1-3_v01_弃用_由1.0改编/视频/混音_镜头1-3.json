@@ -1,0 +1,13 @@
+{
+  "sample_rate": 48000,
+  "samples": 782400,
+  "seconds": 16.3,
+  "loudness": {
+    "input_i": -15.09,
+    "input_tp": -2.93,
+    "input_lra": 3.0,
+    "input_thresh": -25.68
+  },
+  "voice_gain_db": -4.0,
+  "narration_source_rate": 24000
+}

@@ -1,0 +1,66 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>风格三 · 帧A · 原则成了主人</title>
+<script src="common.js"></script>
+<body></body>
+<script>
+// 风格三：古典雕塑 · 极简超现实 —— 灰褐与石膏白，唯一强调色暗红
+const g = statueGeometry(540, 470);
+const RED = '#7b1f22';
+const HY = 1360; // 地平线
+
+const statueSil = `<ellipse cx="${g.head.cx}" cy="${g.head.cy}" rx="${g.head.rx + 40}" ry="${g.head.ry + 50}"/>
+  ${g.hair.concat(g.beard).map(c => `<circle cx="${c.x}" cy="${c.y}" r="${c.r}"/>`).join('')}`;
+
+const fx = 540, fy = 1660, fs = 0.95; // 小人：抱膝坐
+const ankle = { x: fx + 78 * fs, y: fy - 10 };
+const links = chainLinks(ankle.x, ankle.y, 700, 1720, 790, 1690, 14, 8)
+  .map(l => `<ellipse cx="${l.x}" cy="${l.y}" rx="${l.rx}" ry="${l.ry}" transform="rotate(${l.ang} ${l.x} ${l.y})" fill="none" stroke="${RED}" stroke-width="4"/>`).join('');
+
+const whip = `M1120,860 C980,960 1000,1120 860,1200 C720,1280 520,1240 470,1340 C430,1420 500,1470 560,1440`;
+
+mount(`
+<defs>
+  ${reliefFilter('marble', { azimuth: 225, elevation: 48, color: '#f6f1e9', surface: 14, spec: 0.55, ambient: 0.55, noise: 0.012, grain: 0.35, diffuse: 1.25 })}
+  ${veinFilter('veins')}
+  <filter id="b30" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="30"/></filter>
+  <filter id="b10" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="10"/></filter>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#a89c8d"/><stop offset=".7" stop-color="#cdc3b6"/><stop offset="1" stop-color="#ddd5ca"/>
+  </linearGradient>
+  <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#d2c8ba"/><stop offset="1" stop-color="#e8e1d6"/>
+  </linearGradient>
+  <linearGradient id="whipG" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#5a1517"/><stop offset="1" stop-color="#9a2b2e"/>
+  </linearGradient>
+</defs>
+
+<rect width="1080" height="${HY}" fill="url(#sky)"/>
+<rect y="${HY}" width="1080" height="${1920 - HY}" fill="url(#floor)"/>
+<rect y="${HY - 30}" width="1080" height="60" fill="#e3dbd0" opacity=".6" filter="url(#b30)"/>
+
+<!-- 悬浮巨像在地面投下的影子 -->
+<ellipse cx="560" cy="1480" rx="330" ry="40" fill="#6e6456" opacity=".22" filter="url(#b30)"/>
+
+<!-- 巨像：浮雕光照 + 大理石纹 -->
+<g filter="url(#marble)">${statueHeightmap(g, { shoulders: false })}</g>
+<g filter="url(#veins)" opacity=".7">${statueSil}</g>
+
+<!-- 暗红鞭子 -->
+<path d="${whip}" fill="none" stroke="url(#whipG)" stroke-width="9" stroke-linecap="round"/>
+<path d="${whip}" fill="none" stroke="#d5605f" stroke-width="2" opacity=".5" transform="translate(-2,-3)"/>
+
+<!-- 小人与长影 -->
+<g transform="translate(${fx},${fy}) skewX(-62) scale(1,.32)" opacity=".28" filter="url(#b10)">
+  <path d="${SIT_SHADOW}" fill="#4d4438"/>
+</g>
+${links}
+<g filter="url(#marble)">
+  ${sitHeight({ x: fx, y: fy, s: fs })}
+  <g transform="translate(800,1690)"><polygon points="-60,-6 46,-22 72,4 -34,20" fill="#888"/><polygon points="-60,-6 46,-22 46,-44 -60,-28" fill="#d8d8d8"/><polygon points="46,-22 72,4 72,-18 46,-44" fill="#aaa"/></g>
+</g>
+
+${grainLayer('grain', 0.06, 0.9, 'multiply')}
+`, '#ddd5ca');
+</script>

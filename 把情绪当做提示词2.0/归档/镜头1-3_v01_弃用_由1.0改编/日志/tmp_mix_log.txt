@@ -1,0 +1,3 @@
+../成片混音_镜头1-3 {'peak_dbfs': -2.95, 'rms_dbfs': -18.04}
+loudness {'input_i': -15.09, 'input_tp': -2.93, 'input_lra': 3.0, 'input_thresh': -25.68}
+EXIT=0

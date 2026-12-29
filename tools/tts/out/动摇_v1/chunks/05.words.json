@@ -1,0 +1,407 @@
+[
+ {
+  "word": "g",
+  "startTime": 0.13,
+  "endTime": 0.33
+ },
+ {
+  "word": "p",
+  "startTime": 0.33,
+  "endTime": 0.45
+ },
+ {
+  "word": "t",
+  "startTime": 0.45,
+  "endTime": 0.61
+ },
+ {
+  "word": "六",
+  "startTime": 0.69,
+  "endTime": 0.81
+ },
+ {
+  "word": "点",
+  "startTime": 0.81,
+  "endTime": 0.93
+ },
+ {
+  "word": "三",
+  "startTime": 0.93,
+  "endTime": 1.09
+ },
+ {
+  "endTime": 1.25,
+  "word": "的",
+  "startTime": 1.09
+ },
+ {
+  "word": "skydive",
+  "startTime": 1.37,
+  "endTime": 1.93
+ },
+ {
+  "startTime": 1.93,
+  "endTime": 1.93,
+  "word": "，"
+ },
+ {
+  "word": "其",
+  "startTime": 2.17,
+  "endTime": 2.37
+ },
+ {
+  "startTime": 2.37,
+  "endTime": 2.49,
+  "word": "实"
+ },
+ {
+  "startTime": 2.61,
+  "endTime": 2.81,
+  "word": "屏"
+ },
+ {
+  "word": "幕",
+  "startTime": 2.81,
+  "endTime": 2.97
+ },
+ {
+  "word": "世",
+  "startTime": 3.01,
+  "endTime": 3.09
+ },
+ {
+  "word": "界",
+  "startTime": 3.09,
+  "endTime": 3.21
+ },
+ {
+  "word": "内",
+  "startTime": 3.21,
+  "endTime": 3.37
+ },
+ {
+  "word": "的",
+  "startTime": 3.37,
+  "endTime": 3.49
+ },
+ {
+  "word": "制",
+  "startTime": 3.53,
+  "endTime": 3.57
+ },
+ {
+  "startTime": 3.73,
+  "endTime": 3.81,
+  "word": "霸"
+ },
+ {
+  "endTime": 3.81,
+  "word": "，",
+  "startTime": 3.81
+ },
+ {
+  "endTime": 4.2900414,
+  "word": "已",
+  "startTime": 4.0900416
+ },
+ {
+  "word": "经",
+  "startTime": 4.2900414,
+  "endTime": 4.370042
+ },
+ {
+  "word": "伸",
+  "startTime": 4.4900417,
+  "endTime": 4.5300417
+ },
+ {
+  "word": "向",
+  "startTime": 4.6900415,
+  "endTime": 4.8500414
+ },
+ {
+  "word": "了",
+  "startTime": 4.8500414,
+  "endTime": 4.9700418
+ },
+ {
+  "word": "屏",
+  "startTime": 4.9700418,
+  "endTime": 5.1700416
+ },
+ {
+  "endTime": 5.290042,
+  "word": "幕",
+  "startTime": 5.1700416
+ },
+ {
+  "word": "之",
+  "startTime": 5.370042,
+  "endTime": 5.4900417
+ },
+ {
+  "endTime": 5.6900415,
+  "word": "外",
+  "startTime": 5.4900417
+ },
+ {
+  "startTime": 5.6900415,
+  "endTime": 5.6900415,
+  "word": "，"
+ },
+ {
+  "word": "开",
+  "startTime": 5.8500414,
+  "endTime": 6.0100417
+ },
+ {
+  "word": "始",
+  "startTime": 6.0100417,
+  "endTime": 6.1300416
+ },
+ {
+  "startTime": 6.1700416,
+  "endTime": 6.290042,
+  "word": "指"
+ },
+ {
+  "word": "导",
+  "startTime": 6.370042,
+  "endTime": 6.450042
+ },
+ {
+  "word": "工",
+  "startTime": 6.5700417,
+  "endTime": 6.6100416
+ },
+ {
+  "word": "业",
+  "startTime": 6.7300415,
+  "endTime": 6.8100414
+ },
+ {
+  "word": "生",
+  "startTime": 6.9300413,
+  "endTime": 7.0100417
+ },
+ {
+  "word": "产",
+  "startTime": 7.0100417,
+  "endTime": 7.0900416
+ },
+ {
+  "word": "，",
+  "startTime": 7.0900416,
+  "endTime": 7.0900416
+ },
+ {
+  "word": "当",
+  "startTime": 7.4500833,
+  "endTime": 7.7300835
+ },
+ {
+  "word": "智",
+  "startTime": 7.8500834,
+  "endTime": 7.8900833
+ },
+ {
+  "startTime": 8.130083,
+  "endTime": 8.170083,
+  "word": "力"
+ },
+ {
+  "word": "可",
+  "startTime": 8.250083,
+  "endTime": 8.330084
+ },
+ {
+  "word": "以",
+  "startTime": 8.330084,
+  "endTime": 8.410084
+ },
+ {
+  "word": "自",
+  "startTime": 8.410084,
+  "endTime": 8.570084
+ },
+ {
+  "word": "发",
+  "startTime": 8.650084,
+  "endTime": 8.810083
+ },
+ {
+  "word": "组",
+  "startTime": 8.850083,
+  "endTime": 9.010083
+ },
+ {
+  "word": "织",
+  "startTime": 9.010083,
+  "endTime": 9.130083
+ },
+ {
+  "word": "完",
+  "startTime": 9.450083,
+  "endTime": 9.570084
+ },
+ {
+  "word": "全",
+  "startTime": 9.570084,
+  "endTime": 9.730083
+ },
+ {
+  "word": "成",
+  "startTime": 9.730083,
+  "endTime": 9.850083
+ },
+ {
+  "word": "为",
+  "startTime": 9.850083,
+  "endTime": 10.010083
+ },
+ {
+  "word": "不",
+  "startTime": 10.010083,
+  "endTime": 10.130083
+ },
+ {
+  "word": "需",
+  "startTime": 10.130083,
+  "endTime": 10.250084
+ },
+ {
+  "word": "要",
+  "startTime": 10.250084,
+  "endTime": 10.330084
+ },
+ {
+  "word": "人",
+  "startTime": 10.330084,
+  "endTime": 10.450083
+ },
+ {
+  "word": "类",
+  "startTime": 10.450083,
+  "endTime": 10.610084
+ },
+ {
+  "word": "的",
+  "startTime": 10.610084,
+  "endTime": 10.770083
+ },
+ {
+  "endTime": 10.890083,
+  "word": "生",
+  "startTime": 10.770083
+ },
+ {
+  "startTime": 10.890083,
+  "endTime": 11.090083,
+  "word": "产"
+ },
+ {
+  "endTime": 11.250084,
+  "word": "力",
+  "startTime": 11.090083
+ },
+ {
+  "word": "的",
+  "startTime": 11.330084,
+  "endTime": 11.410084
+ },
+ {
+  "word": "时",
+  "startTime": 11.410084,
+  "endTime": 11.490084
+ },
+ {
+  "word": "候",
+  "startTime": 11.490084,
+  "endTime": 11.570084
+ },
+ {
+  "word": "，",
+  "startTime": 11.570084,
+  "endTime": 11.570084
+ },
+ {
+  "word": "人",
+  "startTime": 11.810124,
+  "endTime": 12.010124
+ },
+ {
+  "startTime": 12.010124,
+  "endTime": 12.210124,
+  "word": "类"
+ },
+ {
+  "word": "为",
+  "startTime": 12.210124,
+  "endTime": 12.410125
+ },
+ {
+  "word": "主",
+  "startTime": 12.410125,
+  "endTime": 12.530125
+ },
+ {
+  "word": "的",
+  "startTime": 12.530125,
+  "endTime": 12.6901245
+ },
+ {
+  "endTime": 12.810124,
+  "word": "叙",
+  "startTime": 12.770124
+ },
+ {
+  "endTime": 13.010124,
+  "word": "事",
+  "startTime": 12.970124
+ },
+ {
+  "startTime": 13.170124,
+  "endTime": 13.290125,
+  "word": "就"
+ },
+ {
+  "endTime": 13.370125,
+  "word": "要",
+  "startTime": 13.290125
+ },
+ {
+  "endTime": 13.490125,
+  "word": "开",
+  "startTime": 13.370125
+ },
+ {
+  "word": "始",
+  "startTime": 13.490125,
+  "endTime": 13.610125
+ },
+ {
+  "word": "集",
+  "startTime": 13.6901245,
+  "endTime": 13.730124
+ },
+ {
+  "endTime": 14.010124,
+  "word": "体",
+  "startTime": 13.890124
+ },
+ {
+  "word": "动",
+  "startTime": 14.090124,
+  "endTime": 14.130124
+ },
+ {
+  "endTime": 14.330124,
+  "word": "摇",
+  "startTime": 14.290125
+ },
+ {
+  "startTime": 14.330124,
+  "endTime": 14.330124,
+  "word": "，"
+ }
+]

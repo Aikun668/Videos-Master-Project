@@ -1,0 +1,157 @@
+[
+ {
+  "word": "你",
+  "startTime": 0.12,
+  "endTime": 0.36
+ },
+ {
+  "startTime": 0.36,
+  "endTime": 0.6,
+  "word": "想"
+ },
+ {
+  "word": "，",
+  "startTime": 0.6,
+  "endTime": 0.6
+ },
+ {
+  "word": "多",
+  "startTime": 0.64,
+  "endTime": 0.88
+ },
+ {
+  "word": "看",
+  "startTime": 0.88,
+  "endTime": 1.08
+ },
+ {
+  "word": "个",
+  "startTime": 1.08,
+  "endTime": 1.24
+ },
+ {
+  "word": "几",
+  "startTime": 1.24,
+  "endTime": 1.36
+ },
+ {
+  "startTime": 1.4,
+  "endTime": 1.56,
+  "word": "对"
+ },
+ {
+  "startTime": 1.6,
+  "endTime": 1.76,
+  "word": "情"
+ },
+ {
+  "word": "侣",
+  "startTime": 1.8,
+  "endTime": 1.88
+ },
+ {
+  "word": "谈",
+  "startTime": 2,
+  "endTime": 2.2
+ },
+ {
+  "startTime": 2.2,
+  "endTime": 2.36,
+  "word": "恋"
+ },
+ {
+  "word": "爱",
+  "startTime": 2.36,
+  "endTime": 2.52
+ },
+ {
+  "startTime": 2.52,
+  "endTime": 2.52,
+  "word": "，"
+ },
+ {
+  "word": "你",
+  "startTime": 2.72,
+  "endTime": 2.88
+ },
+ {
+  "word": "是",
+  "startTime": 2.88,
+  "endTime": 2.96
+ },
+ {
+  "word": "不",
+  "startTime": 2.96,
+  "endTime": 3.12
+ },
+ {
+  "word": "是",
+  "startTime": 3.12,
+  "endTime": 3.16
+ },
+ {
+  "word": "才",
+  "startTime": 3.16,
+  "endTime": 3.36
+ },
+ {
+  "word": "知",
+  "startTime": 3.36,
+  "endTime": 3.48
+ },
+ {
+  "word": "道",
+  "startTime": 3.48,
+  "endTime": 3.64
+ },
+ {
+  "word": "什",
+  "startTime": 3.76,
+  "endTime": 3.92
+ },
+ {
+  "word": "么",
+  "startTime": 3.92,
+  "endTime": 4.04
+ },
+ {
+  "word": "关",
+  "startTime": 4.04,
+  "endTime": 4.16
+ },
+ {
+  "word": "系",
+  "startTime": 4.16,
+  "endTime": 4.32
+ },
+ {
+  "word": "是",
+  "startTime": 4.32,
+  "endTime": 4.48
+ },
+ {
+  "word": "你",
+  "startTime": 4.48,
+  "endTime": 4.64
+ },
+ {
+  "word": "想",
+  "startTime": 4.64,
+  "endTime": 4.76
+ },
+ {
+  "word": "要",
+  "startTime": 4.76,
+  "endTime": 4.88
+ },
+ {
+  "word": "的",
+  "startTime": 4.88,
+  "endTime": 5.08
+ },
+ {
+  "endTime": 5.08,
+  "word": "？",
+  "startTime": 5.08
+ }
+]

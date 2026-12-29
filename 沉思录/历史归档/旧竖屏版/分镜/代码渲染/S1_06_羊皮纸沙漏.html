@@ -1,0 +1,96 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>风格一 · 镜06 · 羊皮纸沙漏</title>
+<script src="common.js"></script>
+<script src="s1kit.js"></script>
+<body></body>
+<script>
+// 风格一：羊皮纸与沙漏 —— 桌面特写，烛火在画面外右侧
+const pal = S1_PALETTE.act2;
+const LX = 1180, LY = 980;
+// 沙漏略右移，让上盘中心约在 (545,670)
+const hgX = 581, hgY = 877, hgRot = -10;
+
+function inkLines() {
+  const r = rng(13);
+  let s = '';
+  let y = 14;
+  for (let i = 0; i < 34; i++) {
+    y += 7 + r() * 9;
+    const x0 = 16 + r() * 90;
+    const x1 = 480 + r() * 160;
+    const w1 = (r() - 0.5) * 22;
+    const w2 = (r() - 0.5) * 20;
+    const mid1 = x0 + (x1 - x0) * (0.25 + r() * 0.2);
+    const mid2 = x0 + (x1 - x0) * (0.55 + r() * 0.2);
+    s += `<path d="M${x0.toFixed(1)},${y.toFixed(1)} C${mid1.toFixed(1)},${(y + w1).toFixed(1)} ${mid2.toFixed(1)},${(y + w2).toFixed(1)} ${x1.toFixed(1)},${(y + (r() - 0.5) * 7).toFixed(1)}"/>`;
+  }
+  return `<g fill="none" stroke="#2a1c10" stroke-width="1.4" opacity=".7">${s}</g>`;
+}
+
+const hand = renderHand({ fill: '#120d0a', armStart: 40, wristW: 56 });
+
+mount(`
+<defs>
+  ${s1Defs()}
+  <radialGradient id="sideLight" gradientUnits="userSpaceOnUse" cx="${LX}" cy="${LY}" r="1400">
+    <stop offset="0" stop-color="#ffb75e" stop-opacity=".32"/>
+    <stop offset=".4" stop-color="#ff9a3c" stop-opacity=".12"/>
+    <stop offset="1" stop-color="#0b0705" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="deskWood" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#0e0a08"/>
+    <stop offset=".75" stop-color="#2a1a10"/>
+    <stop offset="1" stop-color="#4a3018"/>
+  </linearGradient>
+  <linearGradient id="deskEdge" gradientUnits="userSpaceOnUse" x1="0" y1="1180" x2="1080" y2="1180">
+    <stop offset="0" stop-color="#ffb75e" stop-opacity="0"/>
+    <stop offset=".7" stop-color="#ffb75e" stop-opacity=".35"/>
+    <stop offset="1" stop-color="#ffe2a6" stop-opacity=".85"/>
+  </linearGradient>
+  <linearGradient id="parchment" gradientUnits="userSpaceOnUse" x1="150" y1="0" x2="930" y2="0">
+    <stop offset="0" stop-color="#3a2a18"/>
+    <stop offset=".35" stop-color="#5c4228"/>
+    <stop offset=".7" stop-color="#b08950"/>
+    <stop offset="1" stop-color="#c9a56a"/>
+  </linearGradient>
+  <clipPath id="parchmentClip">
+    <path d="M150,1480 L200,1380 L930,1660 L880,1760 Z"/>
+  </clipPath>
+</defs>
+
+<rect width="1080" height="1920" fill="${pal.bg}"/>
+<rect width="1080" height="1920" fill="url(#sideLight)"/>
+
+<!-- 桌面 -->
+<rect y="1180" width="1080" height="740" fill="url(#deskWood)"/>
+<path d="M0,1180 L1080,1180" fill="none" stroke="url(#deskEdge)" stroke-width="2.2"/>
+
+${radialFalloff({ cx: LX, cy: LY, r: 1600, color: '#080503' })}
+${glow({ x: LX, y: LY, rx: 560, ry: 680, color: pal.glow, opacity: 0.3, blur: 80 })}
+${glow({ x: 980, y: 1500, rx: 260, ry: 200, color: pal.light, opacity: 0.16, blur: 80 })}
+${warmDust({ seed: 23, n: 40, cx: 820, cy: 900, spreadX: 260, yTop: 620, yBottom: 1180, color: '#ffd08a' })}
+
+<!-- 沙漏落影：桌面上偏左下，要看得见 -->
+<ellipse cx="430" cy="1220" rx="130" ry="30" fill="#000" opacity=".6" filter="url(#b12)"/>
+
+<!-- 羊皮纸：右半明显更亮，左端卷边有亮高光 -->
+<ellipse cx="520" cy="1688" rx="280" ry="28" fill="#000" opacity=".35" filter="url(#b8)"/>
+<path d="M150,1480 L200,1380 L930,1660 L880,1760 Z" fill="url(#parchment)"/>
+<g clip-path="url(#parchmentClip)">
+  <g transform="translate(200,1396) rotate(16)">${inkLines()}</g>
+</g>
+<g transform="translate(175,1430) rotate(-12)">
+  <rect x="0" y="-30" width="36" height="60" fill="#6a5640"/>
+  <ellipse cx="36" cy="0" rx="8" ry="30" fill="#4a3a28"/>
+  <ellipse cx="0" cy="0" rx="16" ry="30" fill="#c4ae8a"/>
+  <ellipse cx="0" cy="0" rx="7" ry="16" fill="#3a2a18"/>
+  <path d="M-6,-20 C10,-22 10,20 -6,22" fill="none" stroke="#ffe2a6" stroke-width="3.2" opacity=".85"/>
+</g>
+
+${renderHourglass({ x: hgX, y: hgY, rot: hgRot })}
+${rimSilhouette(hand, { fill: '#120d0a', rim: pal.light, dx: 3, dy: -2 })}
+
+${finish({ tint: pal.tint, tintOpacity: pal.tintOpacity, vigOpacity: 0.84, grain: 0.22 })}
+`);
+</script>

@@ -1,0 +1,52 @@
+{
+  "id": "pixel-gpu-h100",
+  "name": "H100 显卡（两个风扇，会转）",
+  "category": "摆件道具",
+  "grid": [
+    22,
+    16
+  ],
+  "palette": {
+    "#": {
+      "hex": "#18181b",
+      "role": ""
+    },
+    "b": {
+      "hex": "#39393f",
+      "role": ""
+    },
+    "h": {
+      "hex": "#a6a5ae",
+      "role": ""
+    },
+    "s": {
+      "hex": "#ffffff",
+      "role": ""
+    },
+    "e": {
+      "hex": "#26a641",
+      "role": ""
+    }
+  },
+  "rows": [
+    "######################",
+    "#eeeeeeeeeeeeeeeeeeee#",
+    "#bbbbbbbbbbbbbbbbbbbb#",
+    "#bbbhhhhbbbbbbhhhhbbb#",
+    "#bbh##hhhbbbbh##hhhbb#",
+    "#bhhh#hhhhbbhhh#hhhhb#",
+    "#bhhhee##hbbhhhee##hb#",
+    "#bhhh#hhhhbbhhh#hhhhb#",
+    "#bbh#hhhhbbbbh#hhhhbb#",
+    "#bbbhhhhbbbbbbhhhhbbb#",
+    "#bbsbsbbsbbsssbsssbbb#",
+    "#bbsbsbssbbsbsbsbsbbb#",
+    "#bbsssbbsbbsbsbsbsbbb#",
+    "#bbsbsbbsbbsbsbsbsbbb#",
+    "#bbsbsbsssbsssbsssbbb#",
+    "######################"
+  ],
+  "用途": "AI 调侃里的显卡。风扇帧 fan_0..fan_5 是 1/3 圈（风扇三叶对称），循环播放即匀速转动；每帧约 2 帧视频时间可得到原片速度",
+  "来源": "和懂AI女生恋爱 · props3.draw_gpu",
+  "风扇帧数": 6
+}

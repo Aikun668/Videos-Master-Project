@@ -1,0 +1,72 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>风格一 · 镜15 · 和本源对视</title>
+<script src="common.js"></script>
+<script src="s1kit.js"></script>
+<body></body>
+<script>
+// 风格一：和本源对视 —— 黑暗里的暖光，左边近黑剪影，右边是光构成的自己
+const pal = S1_PALETTE.act5;
+const s = 520 / 330;
+const ground = 1640;
+
+const leftFig = renderStandProfile(FIG_S1.standHang, { x: 0, y: 0, s: 1, fill: '#0a0705' });
+const greetFig = renderStandProfile(FIG_S1.standGreet, { x: 0, y: 0, s: 1, fill: '#f2b673' });
+
+// 左人物面向右；光人水平镜像后面向左。身高约 520，脚底 y≈1640。
+const left = `<g transform="translate(330,${ground}) scale(${s})">${leftFig}</g>`;
+const light = `<g transform="translate(750,${ground}) scale(${-s},${s})">${greetFig}</g>`;
+const lightRef = light;
+
+mount(`
+<defs>
+  ${s1Defs()}
+  <filter id="b6" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+  <radialGradient id="space" gradientUnits="userSpaceOnUse" cx="750" cy="1300" r="1400">
+    <stop offset="0" stop-color="#1a120c"/>
+    <stop offset=".55" stop-color="#0b0806"/>
+    <stop offset="1" stop-color="#070504"/>
+  </radialGradient>
+  <radialGradient id="lightBody" gradientUnits="userSpaceOnUse" cx="734.24" cy="1277.58" r="330.91">
+    <stop offset="0" stop-color="#ffe6ad" stop-opacity=".9"/>
+    <stop offset=".5" stop-color="#ffe6ad" stop-opacity=".7"/>
+    <stop offset="1" stop-color="#f2b673" stop-opacity=".4"/>
+  </radialGradient>
+  <linearGradient id="floorFade" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#1a1410"/>
+    <stop offset=".08" stop-color="#120d0a"/>
+    <stop offset="1" stop-color="#0a0705"/>
+  </linearGradient>
+  <mask id="lightMask" maskUnits="userSpaceOnUse">
+    <rect width="1080" height="1920" fill="black"/>
+    <g transform="translate(750,${ground}) scale(${-s},${s})" fill="white">${greetFig}</g>
+  </mask>
+</defs>
+
+<rect width="1080" height="1920" fill="#0b0806"/>
+<rect width="1080" height="1920" fill="url(#space)"/>
+<!-- 微微反光的深色地面，y≈1640 -->
+<rect y="${ground}" width="1080" height="${1920 - ground}" fill="url(#floorFade)"/>
+<path d="M0,${ground} L1080,${ground}" fill="none" stroke="#f2b673" stroke-width="1.2" opacity=".12"/>
+
+<!-- 光人脚下的暖色光斑，向左边人物脚下变淡 -->
+<ellipse cx="750" cy="${ground}" rx="260" ry="30" fill="${pal.light}" opacity=".4" filter="url(#b30)"/>
+<ellipse cx="540" cy="${ground}" rx="420" ry="36" fill="${pal.light}" opacity=".14" filter="url(#b30)"/>
+
+${glow({ x: 750, y: 1360, rx: 200, ry: 300, color: '#ffb75e', opacity: 0.45, blur: 30 })}
+${warmDust({ seed: 41, n: 80, cx: 750, cy: 1300, spreadX: 220, yTop: 900, yBottom: 1640, color: '#ffe6ad' })}
+
+<!-- 倒影：翻转、压暗、blur 6 -->
+<g transform="translate(0,${ground * 2}) scale(1,-1)" opacity=".25" filter="url(#b6)">
+  ${left}
+  ${lightRef}
+</g>
+
+<!-- 光人要保持清楚剪影，发光在身后，本体边缘不糊 -->
+${light}
+<!-- 左人物右侧（迎光）连续暖亮边 -->
+${rimSilhouette(left, { fill: '#0a0705', rim: pal.rim, dx: 3, dy: 0 })}
+
+${finish({ tint: pal.tint, tintOpacity: pal.tintOpacity, vigOpacity: 0.78, grain: 0.2 })}
+`);
+</script>

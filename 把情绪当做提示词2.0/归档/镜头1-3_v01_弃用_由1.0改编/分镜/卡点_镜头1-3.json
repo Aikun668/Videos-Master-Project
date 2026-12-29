@@ -1,0 +1,39 @@
+{
+ "fps": 30,
+ "frames": 489,
+ "shots": [
+  {
+   "id": 1,
+   "key": "shot1",
+   "name": "开心打字到绷紧",
+   "start": 0,
+   "end": 131,
+   "cues": [
+    {"f": 53, "word": "和", "id": "sfx_bubble_pop_calm", "level": "弱", "raw": 1.76},
+    {"f": 126, "word": "气", "id": "sfx_sigh_tense", "level": "弱", "raw": 4.20}
+   ]
+  },
+  {
+   "id": 2,
+   "key": "shot2",
+   "name": "三连甩手爆发",
+   "start": 131,
+   "end": 276,
+   "cues": [
+    {"f": 157, "word": "你", "id": "sfx_slam_1", "level": "强", "raw": 5.24},
+    {"f": 215, "word": "说", "id": "sfx_slam_2", "level": "强", "raw": 7.16},
+    {"f": 244, "word": "谁", "id": "sfx_slam_3", "level": "强", "raw": 8.12}
+   ]
+  },
+  {
+   "id": 3,
+   "key": "shot3",
+   "name": "深夜疲惫",
+   "start": 276,
+   "end": 489,
+   "cues": [
+    {"f": 304, "word": "这", "id": "sfx_sigh_slump", "level": "弱", "raw": 10.12}
+   ]
+  }
+ ]
+}

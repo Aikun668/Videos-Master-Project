@@ -1,0 +1,9 @@
+{
+  "audio": "D:\\My_Grand_Projects2026\\Videos-Master-Project\\沉思录\\audio\\沉思录1.0.mp3",
+  "script": "D:\\My_Grand_Projects2026\\Videos-Master-Project\\沉思录\\transcripts\\沉思录1.0_校正正文.txt",
+  "model": "D:\\My_Grand_Projects2026\\Videos-Master-Project\\Qwen3-ForcedAligner-0.6B",
+  "audio_sha256": "9e41f38da666751d7c9616eaa55a7158102210b9e47f7cd651a7c3e8bf286ae3",
+  "script_sha256": "0d6dee15fbfd97d8af5a1eed72661f6e8fffca5a9349db02839f18add2684066",
+  "units": 802,
+  "elapsed_s": 71.1
+}

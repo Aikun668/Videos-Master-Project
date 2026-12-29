@@ -1,0 +1,32 @@
+[
+ {
+  "word": "看",
+  "startTime": 0.2,
+  "endTime": 0.48
+ },
+ {
+  "word": "个",
+  "startTime": 0.52,
+  "endTime": 0.68
+ },
+ {
+  "word": "一",
+  "startTime": 0.68,
+  "endTime": 0.8
+ },
+ {
+  "endTime": 0.96,
+  "word": "百",
+  "startTime": 0.8
+ },
+ {
+  "startTime": 0.96,
+  "endTime": 1.16,
+  "word": "套"
+ },
+ {
+  "word": "，",
+  "startTime": 1.16,
+  "endTime": 1.16
+ }
+]

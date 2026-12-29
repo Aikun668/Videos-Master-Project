@@ -1,0 +1,62 @@
+[
+ {
+  "word": "如",
+  "startTime": 0.24,
+  "endTime": 0.4
+ },
+ {
+  "word": "果",
+  "startTime": 0.4,
+  "endTime": 0.52
+ },
+ {
+  "word": "你",
+  "startTime": 0.52,
+  "endTime": 0.64
+ },
+ {
+  "word": "想",
+  "startTime": 0.64,
+  "endTime": 0.8
+ },
+ {
+  "startTime": 0.8,
+  "endTime": 1,
+  "word": "买"
+ },
+ {
+  "endTime": 1.2,
+  "word": "房",
+  "startTime": 1
+ },
+ {
+  "startTime": 1.2,
+  "endTime": 1.2,
+  "word": "，"
+ },
+ {
+  "word": "就",
+  "startTime": 1.36,
+  "endTime": 1.56
+ },
+ {
+  "endTime": 1.76,
+  "word": "先",
+  "startTime": 1.56
+ },
+ {
+  "word": "去",
+  "startTime": 1.76,
+  "endTime": 1.92
+ },
+ {
+  "word": "看",
+  "startTime": 1.92,
+  "endTime": 2.16
+ },
+ {
+  "word": "，",
+  "startTime": 2.16,
+  "endTime": 2.16
+ }
+]

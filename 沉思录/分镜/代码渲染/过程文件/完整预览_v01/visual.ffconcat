@@ -1,0 +1,27 @@
+ffconcat version 1.0
+file '00.mp4'
+duration 22.00
+file '01.mp4'
+duration 7.60
+file '02.mp4'
+duration 12.72
+file '03.mp4'
+duration 11.36
+file '04.mp4'
+duration 10.24
+file '05.mp4'
+duration 14.56
+file '06.mp4'
+duration 17.52
+file '07.mp4'
+duration 8.72
+file '08.mp4'
+duration 12.24
+file '09.mp4'
+duration 14.08
+file '10.mp4'
+duration 11.36
+file '11.mp4'
+duration 11.28
+file '12.mp4'
+duration 7.72

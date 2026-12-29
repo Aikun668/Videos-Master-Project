@@ -1,0 +1,95 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>风格一 · 镜13 · 睁眼清晰</title>
+<script src="common.js"></script>
+<script src="s1kit.js"></script>
+<body></body>
+<script>
+// 风格一：睁眼，世界变清楚 —— 窗中心锐利、边缘雾气未散尽
+const pal = S1_PALETTE.act4;
+const FX = 250, FY = 420, FW = 580, FH = 980; // 窗框外沿
+const IX = 274, IY = 444, IW = 532, IH = 932; // 内沿（框约 24）
+const CX = 540, CY = 960;
+
+function hills() {
+  return `
+    <rect x="0" y="0" width="1080" height="1100" fill="url(#sky)"/>
+    <rect y="1100" width="1080" height="820" fill="#e8c896"/>
+    <path d="M0,1040 C80,1000 160,1020 240,980 C340,930 420,990 540,960 C660,930 760,1000 900,970 C1000,950 1060,990 1080,980 L1080,1400 L0,1400 Z" fill="#b9c9c4"/>
+    <path d="M0,1120 C120,1080 220,1140 340,1090 C460,1040 560,1120 680,1080 C800,1040 940,1100 1080,1070 L1080,1400 L0,1400 Z" fill="#7d8f8e"/>
+    <path d="M0,1220 C140,1180 260,1240 400,1190 C540,1140 680,1220 820,1180 C940,1150 1020,1200 1080,1190 L1080,1500 L0,1500 Z" fill="#3f4d4d"/>
+  `;
+}
+
+const figBody = renderBackStand(FIG_S1.backStand, {
+  x: 540, y: 1830, s: 560 / 420, fill: '#0a0705', rim: null
+});
+const fig = rimHalo(figBody, { fill: '#0a0705', rim: '#fff1d6', radius: 2.5 });
+
+mount(`
+<defs>
+  ${s1Defs()}
+  <filter id="b14" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="14"/></filter>
+  <filter id="b6" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#cfe6e4"/>
+    <stop offset=".7" stop-color="#e8d4b8"/>
+    <stop offset="1" stop-color="#f6d9ae"/>
+  </linearGradient>
+  <filter id="maskFeather" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="40"/></filter>
+  <radialGradient id="clearMask" gradientUnits="userSpaceOnUse" cx="${CX}" cy="${CY}" r="300">
+    <stop offset="0" stop-color="white"/>
+    <stop offset=".55" stop-color="white"/>
+    <stop offset="1" stop-color="black"/>
+  </radialGradient>
+  <mask id="winClear" maskUnits="userSpaceOnUse">
+    <rect x="${IX}" y="${IY}" width="${IW}" height="${IH}" fill="black"/>
+    <circle cx="${CX}" cy="${CY}" r="300" fill="url(#clearMask)" filter="url(#maskFeather)"/>
+  </mask>
+  <radialGradient id="edgeFog" gradientUnits="userSpaceOnUse" cx="${CX}" cy="${CY}" r="300">
+    <stop offset="0" stop-color="#e6f1ee" stop-opacity="0"/>
+    <stop offset=".55" stop-color="#e6f1ee" stop-opacity="0"/>
+    <stop offset="1" stop-color="#e6f1ee" stop-opacity=".45"/>
+  </radialGradient>
+  <clipPath id="winClip">
+    <rect x="${IX}" y="${IY}" width="${IW}" height="${IH}"/>
+  </clipPath>
+</defs>
+
+<rect width="1080" height="1920" fill="${pal.bg}"/>
+
+<!-- 窗外：一份模糊带雾，一份清晰；清晰只出现在窗中心椭圆里 -->
+<g clip-path="url(#winClip)">
+  <g filter="url(#b14)">${hills()}</g>
+  <rect x="${IX}" y="${IY}" width="${IW}" height="${IH}" fill="#e6f1ee" opacity=".35"/>
+  <g mask="url(#winClear)">${hills()}</g>
+  <rect x="${IX}" y="${IY}" width="${IW}" height="${IH}" fill="url(#edgeFog)" filter="url(#maskFeather)"/>
+</g>
+
+<!-- 窗框近黑，十字窗格宽约 16 -->
+<rect x="${FX}" y="${FY}" width="${FW}" height="24" fill="#120e0b"/>
+<rect x="${FX}" y="${FY + FH - 24}" width="${FW}" height="24" fill="#120e0b"/>
+<rect x="${FX}" y="${FY}" width="24" height="${FH}" fill="#120e0b"/>
+<rect x="${FX + FW - 24}" y="${FY}" width="24" height="${FH}" fill="#120e0b"/>
+<rect x="${CX - 8}" y="${IY}" width="16" height="${IH}" fill="#120e0b"/>
+<rect x="${IX}" y="${CY - 8}" width="${IW}" height="16" fill="#120e0b"/>
+<!-- 框的朝光细边 -->
+<path d="M${IX},${IY} L${IX + IW},${IY} L${IX + IW},${IY + IH} L${IX},${IY + IH} Z" fill="none" stroke="#fff1d6" stroke-width="1.2" opacity=".25"/>
+
+<!-- 窗光溢出 -->
+${glow({ x: CX, y: CY, rx: 380, ry: 500, color: '#fff1d6', opacity: 0.14, blur: 80 })}
+
+<!-- 地板上的窗形亮斑，带十字窗格暗线 -->
+<polygon points="300,1580 780,1580 900,1860 180,1860" fill="#fff1d6" opacity=".16"/>
+<polygon points="300,1580 780,1580 900,1860 180,1860" fill="none" stroke="#c9a56a" stroke-width="1" opacity=".2"/>
+<!-- 十字影从脚下向画面前方投射，不穿过双腿 -->
+<path d="M540,1834 L540,1860" stroke="#0b0806" stroke-width="12" opacity=".22" stroke-linecap="butt"/>
+<path d="M250,1850 L830,1850" stroke="#0b0806" stroke-width="9" opacity=".18" stroke-linecap="butt"/>
+
+<!-- 人物在窗前，逆光剪影；长影投向画面前方（下） -->
+<path d="M480,1830 L600,1830 L720,1920 L360,1920 Z" fill="#000" opacity=".45" filter="url(#b8)"/>
+${fig}
+
+${finish({ tint: pal.tint, tintOpacity: pal.tintOpacity, vigOpacity: 0.84, grain: 0.2 })}
+`);
+</script>

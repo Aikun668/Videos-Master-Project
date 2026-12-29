@@ -1,0 +1,112 @@
+[
+ {
+  "word": "从",
+  "startTime": 0.17,
+  "endTime": 0.45
+ },
+ {
+  "word": "做",
+  "startTime": 0.45,
+  "endTime": 0.69
+ },
+ {
+  "endTime": 0.85,
+  "word": "设",
+  "startTime": 0.69
+ },
+ {
+  "word": "计",
+  "startTime": 0.85,
+  "endTime": 1.01
+ },
+ {
+  "word": "的",
+  "startTime": 1.01,
+  "endTime": 1.33
+ },
+ {
+  "startTime": 1.33,
+  "endTime": 1.33,
+  "word": "，"
+ },
+ {
+  "word": "到",
+  "startTime": 1.33,
+  "endTime": 1.53
+ },
+ {
+  "word": "剪",
+  "startTime": 1.61,
+  "endTime": 1.77
+ },
+ {
+  "word": "辑",
+  "startTime": 1.85,
+  "endTime": 1.89
+ },
+ {
+  "word": "的",
+  "startTime": 2.01,
+  "endTime": 2.25
+ },
+ {
+  "word": "，",
+  "startTime": 2.25,
+  "endTime": 2.25
+ },
+ {
+  "endTime": 2.49,
+  "word": "写",
+  "startTime": 2.33
+ },
+ {
+  "word": "代",
+  "startTime": 2.61,
+  "endTime": 2.69
+ },
+ {
+  "word": "码",
+  "startTime": 2.81,
+  "endTime": 2.93
+ },
+ {
+  "word": "的",
+  "startTime": 2.97,
+  "endTime": 3.21
+ },
+ {
+  "endTime": 3.21,
+  "word": "，",
+  "startTime": 3.21
+ },
+ {
+  "startTime": 3.21,
+  "endTime": 3.33,
+  "word": "到"
+ },
+ {
+  "word": "拍",
+  "startTime": 3.37,
+  "endTime": 3.57
+ },
+ {
+  "word": "电",
+  "startTime": 3.57,
+  "endTime": 3.69
+ },
+ {
+  "word": "影",
+  "startTime": 3.69,
+  "endTime": 3.85
+ },
+ {
+  "word": "的",
+  "startTime": 3.85,
+  "endTime": 4.01
+ },
+ {
+  "endTime": 4.01,
+  "word": "。",
+  "startTime": 4.01
+ }
+]

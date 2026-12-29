@@ -1,0 +1,1023 @@
+{
+ "meta": {
+  "fps": 30,
+  "size": [
+   1080,
+   1920
+  ],
+  "audio": "audio/沉思录1.0.mp3",
+  "sway_px": 2,
+  "grain": 0.035,
+  "grain_fps": 12,
+  "end_fade": 1.5
+ },
+ "shots": [
+  {
+   "id": "01",
+   "image": "成品帧/01_深夜书桌.png",
+   "start": 0.0,
+   "end": 3.12,
+   "transition_in": {
+    "type": "fade_in",
+    "dur": 0.6
+   },
+   "camera": {
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     [
+      620,
+      1000
+     ],
+     [
+      540,
+      1120
+     ]
+    ],
+    "ease": "inout"
+   },
+   "light": {
+    "type": "lamp",
+    "x": 800,
+    "y": 930,
+    "r": 520,
+    "color": "#cfe0e6",
+    "amp": 0.06
+   },
+   "dust": {
+    "n": 60,
+    "color": "#dfe8ea",
+    "seed": 101,
+    "zones": "light",
+    "size": [
+     1.0,
+     2.8
+    ],
+    "speed": [
+     6,
+     18
+    ],
+    "dir": [
+     0,
+     -1
+    ],
+    "wobble": 14,
+    "alpha": [
+     0.2,
+     0.75
+    ]
+   }
+  },
+  {
+   "id": "02",
+   "image": "成品帧/02_打卡表.png",
+   "start": 3.12,
+   "end": 12.96,
+   "transition_in": {
+    "type": "cut",
+    "dur": 0
+   },
+   "camera": {
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      560,
+      900
+     ],
+     [
+      680,
+      1100
+     ]
+    ],
+    "ease": "inout"
+   },
+   "light": {
+    "type": "lamp",
+    "x": 640,
+    "y": 1100,
+    "r": 600,
+    "color": "#cfe0e6",
+    "amp": 0.05
+   },
+   "dust": {
+    "n": 70,
+    "color": "#dfe8ea",
+    "seed": 102,
+    "zones": "light",
+    "size": [
+     1.0,
+     2.8
+    ],
+    "speed": [
+     6,
+     18
+    ],
+    "dir": [
+     0,
+     -1
+    ],
+    "wobble": 14,
+    "alpha": [
+     0.2,
+     0.75
+    ]
+   }
+  },
+  {
+   "id": "03",
+   "image": "成品帧/03_沙发冷光.png",
+   "start": 12.96,
+   "end": 19.12,
+   "transition_in": {
+    "type": "dip",
+    "dur": 0.6
+   },
+   "camera": {
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     [
+      540,
+      1100
+     ],
+     [
+      430,
+      1340
+     ]
+    ],
+    "ease": "inout"
+   },
+   "light": {
+    "type": "screen",
+    "x": 425,
+    "y": 1340,
+    "r": 380,
+    "color": "#dfe8ea",
+    "amp": 0.12
+   },
+   "dust": {
+    "n": 50,
+    "color": "#dfe8ea",
+    "seed": 103,
+    "zones": "light",
+    "size": [
+     1.0,
+     2.8
+    ],
+    "speed": [
+     6,
+     18
+    ],
+    "dir": [
+     0,
+     -1
+    ],
+    "wobble": 14,
+    "alpha": [
+     0.2,
+     0.75
+    ]
+   }
+  },
+  {
+   "id": "04",
+   "image": "成品帧/04_镜中鞭.png",
+   "start": 19.12,
+   "end": 22.0,
+   "transition_in": {
+    "type": "dissolve",
+    "dur": 0.5
+   },
+   "camera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "focus": [
+     [
+      540,
+      760
+     ],
+     [
+      600,
+      950
+     ]
+    ],
+    "ease": "inout"
+   },
+   "light": {
+    "type": "lamp",
+    "x": 600,
+    "y": 400,
+    "r": 700,
+    "color": "#cfe0e6",
+    "amp": 0.05
+   },
+   "dust": {
+    "n": 60,
+    "color": "#dfe8ea",
+    "seed": 104,
+    "zones": "light",
+    "size": [
+     1.0,
+     2.8
+    ],
+    "speed": [
+     6,
+     18
+    ],
+    "dir": [
+     0,
+     -1
+    ],
+    "wobble": 14,
+    "alpha": [
+     0.2,
+     0.75
+    ]
+   }
+  },
+  {
+   "id": "05",
+   "image": "成品帧/05_军帐皇帝.png",
+   "start": 22.0,
+   "end": 29.6,
+   "transition_in": {
+    "type": "dip",
+    "dur": 1.0
+   },
+   "camera": {
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     [
+      600,
+      1050
+     ],
+     [
+      560,
+      1130
+     ]
+    ],
+    "ease": "inout"
+   },
+   "light": {
+    "type": "candle",
+    "x": 720,
+    "y": 1190,
+    "r": 560,
+    "color": "#ffb75e",
+    "amp": 0.14
+   },
+   "dust": {
+    "n": 80,
+    "color": "#ffd08a",
+    "seed": 105,
+    "zones": "light",
+    "size": [
+     1.0,
+     2.8
+    ],
+    "speed": [
+     6,
+     18
+    ],
+    "dir": [
+     0,
+     -1
+    ],
+    "wobble": 14,
+    "alpha": [
+     0.2,
+     0.75
+    ]
+   }
+  },
+  {
+   "id": "06",
+   "image": "成品帧/06_羊皮纸沙漏.png",
+   "start": 29.6,
+   "end": 42.32,
+   "transition_in": {
+    "type": "dissolve",
+    "dur": 0.8
+   },
+   "camera": {
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     [
+      600,
+      1000
+     ],
+     [
+      560,
+      900
+     ]
+    ],
+    "ease": "inout"
+   },
+   "light": {
+    "type": "candle",
+    "x": 900,
+    "y": 1000,
+    "r": 700,
+    "color": "#ffb75e",
+    "amp": 0.1
+   },
+   "dust": {
+    "n": 80,
+    "color": "#ffd08a",
+    "seed": 106,
+    "zones": "light",
+    "size": [
+     1.0,
+     2.8
+    ],
+    "speed": [
+     6,
+     18
+    ],
+    "dir": [
+     0,
+     -1
+    ],
+    "wobble": 14,
+    "alpha": [
+     0.2,
+     0.75
+    ]
+   }
+  },
+  {
+   "id": "07",
+   "image": "成品帧/07_静物药.png",
+   "start": 42.32,
+   "end": 53.68,
+   "transition_in": {
+    "type": "dissolve",
+    "dur": 0.8
+   },
+   "camera": {
+    "zoom": [
+     1.1,
+     1.1
+    ],
+    "focus": [
+     [
+      400,
+      1300
+     ],
+     [
+      700,
+      1300
+     ]
+    ],
+    "ease": "inout"
+   },
+   "light": {
+    "type": "candle",
+    "x": 820,
+    "y": 1250,
+    "r": 650,
+    "color": "#ffb75e",
+    "amp": 0.1
+   },
+   "dust": {
+    "n": 70,
+    "color": "#ffd08a",
+    "seed": 107,
+    "zones": "light",
+    "size": [
+     1.0,
+     2.8
+    ],
+    "speed": [
+     6,
+     18
+    ],
+    "dir": [
+     0,
+     -1
+    ],
+    "wobble": 14,
+    "alpha": [
+     0.2,
+     0.75
+    ]
+   }
+  },
+  {
+   "id": "08",
+   "image": "成品帧/08_墙上巨影.png",
+   "start": 53.68,
+   "end": 63.92,
+   "transition_in": {
+    "type": "dip",
+    "dur": 1.0
+   },
+   "camera": {
+    "zoom": [
+     1.1,
+     1.0
+    ],
+    "focus": [
+     [
+      470,
+      1450
+     ],
+     [
+      540,
+      960
+     ]
+    ],
+    "ease": "inout"
+   },
+   "light": {
+    "type": "lamp",
+    "x": 780,
+    "y": 1500,
+    "r": 700,
+    "color": "#cbd8dc",
+    "amp": 0.04
+   },
+   "dust": {
+    "n": 50,
+    "color": "#dfe8ea",
+    "seed": 108,
+    "zones": "light",
+    "size": [
+     1.0,
+     2.8
+    ],
+    "speed": [
+     6,
+     18
+    ],
+    "dir": [
+     0,
+     -1
+    ],
+    "wobble": 14,
+    "alpha": [
+     0.2,
+     0.75
+    ]
+   }
+  },
+  {
+   "id": "09",
+   "image": "成品帧/09_主人.png",
+   "start": 63.92,
+   "end": 78.48,
+   "transition_in": {
+    "type": "dissolve",
+    "dur": 0.6
+   },
+   "camera": {
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     [
+      540,
+      700
+     ],
+     [
+      540,
+      1250
+     ]
+    ],
+    "ease": "inout"
+   },
+   "light": {
+    "type": "lamp",
+    "x": 540,
+    "y": 300,
+    "r": 900,
+    "color": "#cbd8dc",
+    "amp": 0.03
+   },
+   "dust": {
+    "n": 90,
+    "color": "#dfe8ea",
+    "seed": 109,
+    "zones": "light",
+    "size": [
+     1.0,
+     2.8
+    ],
+    "speed": [
+     6,
+     18
+    ],
+    "dir": [
+     0,
+     -1
+    ],
+    "wobble": 14,
+    "alpha": [
+     0.2,
+     0.75
+    ]
+   }
+  },
+  {
+   "id": "10",
+   "image": "成品帧/10_头顶鞭影.png",
+   "start": 78.48,
+   "end": 88.48,
+   "transition_in": {
+    "type": "dissolve",
+    "dur": 0.6
+   },
+   "camera": {
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      540,
+      1000
+     ],
+     [
+      540,
+      1120
+     ]
+    ],
+    "ease": "inout"
+   },
+   "light": {
+    "type": "lamp",
+    "x": 400,
+    "y": 1330,
+    "r": 400,
+    "color": "#cbd8dc",
+    "amp": 0.06,
+    "glitch": true
+   },
+   "dust": {
+    "n": 30,
+    "color": "#dfe8ea",
+    "seed": 110,
+    "zones": "light",
+    "size": [
+     1.0,
+     2.8
+    ],
+    "speed": [
+     6,
+     18
+    ],
+    "dir": [
+     0,
+     -1
+    ],
+    "wobble": 14,
+    "alpha": [
+     0.2,
+     0.75
+    ]
+   }
+  },
+  {
+   "id": "11",
+   "image": "成品帧/11_被审判的旧习惯.png",
+   "start": 88.48,
+   "end": 96.0,
+   "transition_in": {
+    "type": "dissolve",
+    "dur": 0.6
+   },
+   "camera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "focus": [
+     [
+      540,
+      1000
+     ],
+     [
+      540,
+      1300
+     ]
+    ],
+    "ease": "inout"
+   },
+   "light": {
+    "type": "lamp",
+    "x": 540,
+    "y": 1100,
+    "r": 1000,
+    "color": "#cbd8dc",
+    "amp": 0.03
+   },
+   "dust": {
+    "n": 120,
+    "color": "#dfe8ea",
+    "seed": 111,
+    "zones": [
+     [
+      150,
+      0,
+      300,
+      1250
+     ],
+     [
+      470,
+      0,
+      610,
+      1250
+     ],
+     [
+      790,
+      0,
+      930,
+      1250
+     ]
+    ],
+    "size": [
+     1.0,
+     2.8
+    ],
+    "speed": [
+     6,
+     18
+    ],
+    "dir": [
+     0,
+     -1
+    ],
+    "wobble": 14,
+    "alpha": [
+     0.2,
+     0.75
+    ]
+   }
+  },
+  {
+   "id": "12",
+   "image": "成品帧/12_医者敷眼.png",
+   "start": 96.0,
+   "end": 109.28,
+   "transition_in": {
+    "type": "dip",
+    "dur": 1.0
+   },
+   "camera": {
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      540,
+      980
+     ],
+     [
+      610,
+      985
+     ]
+    ],
+    "ease": "inout"
+   },
+   "light": {
+    "type": "glow",
+    "x": 540,
+    "y": 980,
+    "r": 520,
+    "color": "#f2c38a",
+    "amp": 0.05,
+    "period": 5.0
+   },
+   "accent": {
+    "x": 612,
+    "y": 985,
+    "r": 70,
+    "color": "#d8f3ef",
+    "base": 0.25,
+    "amp": 0.3,
+    "period": 3.2
+   },
+   "dust": {
+    "n": 90,
+    "color": "#ffd9a0",
+    "seed": 112,
+    "zones": "light",
+    "size": [
+     1.0,
+     2.8
+    ],
+    "speed": [
+     6,
+     18
+    ],
+    "dir": [
+     0,
+     -1
+    ],
+    "wobble": 14,
+    "alpha": [
+     0.2,
+     0.75
+    ]
+   }
+  },
+  {
+   "id": "13",
+   "image": "成品帧/13_睁眼清晰.png",
+   "start": 109.28,
+   "end": 116.96,
+   "transition_in": {
+    "type": "dissolve",
+    "dur": 1.0
+   },
+   "camera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "focus": [
+     [
+      540,
+      900
+     ],
+     [
+      540,
+      1000
+     ]
+    ],
+    "ease": "inout"
+   },
+   "light": {
+    "type": "window",
+    "x": 540,
+    "y": 900,
+    "r": 700,
+    "color": "#fff1d6",
+    "amp": 0.02,
+    "rise": 0.08
+   },
+   "dust": {
+    "n": 60,
+    "color": "#ffe8c0",
+    "seed": 113,
+    "zones": "light",
+    "size": [
+     1.0,
+     2.8
+    ],
+    "speed": [
+     6,
+     18
+    ],
+    "dir": [
+     0,
+     -1
+    ],
+    "wobble": 14,
+    "alpha": [
+     0.2,
+     0.75
+    ]
+   }
+  },
+  {
+   "id": "14",
+   "image": "成品帧/14_浑水变清.png",
+   "start": 116.96,
+   "end": 131.04,
+   "transition_in": {
+    "type": "dissolve",
+    "dur": 1.0
+   },
+   "camera": {
+    "zoom": [
+     1.0,
+     1.06
+    ],
+    "focus": [
+     [
+      540,
+      1100
+     ],
+     [
+      540,
+      1380
+     ]
+    ],
+    "ease": "inout"
+   },
+   "light": {
+    "type": "glow",
+    "x": 270,
+    "y": 1150,
+    "r": 600,
+    "color": "#f2c38a",
+    "amp": 0.03,
+    "period": 6.0
+   },
+   "dust": {
+    "n": 50,
+    "color": "#ffd9a0",
+    "seed": 114,
+    "zones": "light",
+    "size": [
+     1.0,
+     2.8
+    ],
+    "speed": [
+     6,
+     18
+    ],
+    "dir": [
+     0,
+     -1
+    ],
+    "wobble": 14,
+    "alpha": [
+     0.2,
+     0.75
+    ]
+   }
+  },
+  {
+   "id": "15",
+   "image": "成品帧/15_和本源对视.png",
+   "start": 131.04,
+   "end": 142.4,
+   "transition_in": {
+    "type": "dissolve",
+    "dur": 1.0
+   },
+   "camera": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "focus": [
+     [
+      600,
+      1300
+     ],
+     [
+      540,
+      1380
+     ]
+    ],
+    "ease": "inout"
+   },
+   "light": {
+    "type": "glow",
+    "x": 750,
+    "y": 1380,
+    "r": 520,
+    "color": "#ffb75e",
+    "amp": 0.07,
+    "period": 4.0
+   },
+   "dust": {
+    "n": 70,
+    "color": "#ffd08a",
+    "seed": 115,
+    "zones": "light",
+    "size": [
+     1.0,
+     2.8
+    ],
+    "speed": [
+     6,
+     18
+    ],
+    "dir": [
+     0,
+     -1
+    ],
+    "wobble": 14,
+    "alpha": [
+     0.2,
+     0.75
+    ]
+   }
+  },
+  {
+   "id": "16a",
+   "image": "成品帧/16a_回家.png",
+   "start": 142.4,
+   "end": 153.68,
+   "transition_in": {
+    "type": "dissolve",
+    "dur": 1.2
+   },
+   "camera": {
+    "zoom": [
+     1.0,
+     1.1
+    ],
+    "focus": [
+     [
+      540,
+      1050
+     ],
+     [
+      560,
+      1150
+     ]
+    ],
+    "ease": "inout"
+   },
+   "light": {
+    "type": "glow",
+    "x": 560,
+    "y": 1150,
+    "r": 300,
+    "color": "#ffe6ad",
+    "amp": 0.06,
+    "period": 5.0
+   }
+  },
+  {
+   "id": "16b",
+   "image": "成品帧/16b_接回来.png",
+   "start": 153.68,
+   "end": 161.4,
+   "transition_in": {
+    "type": "dissolve",
+    "dur": 1.5
+   },
+   "camera": {
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "focus": [
+     [
+      540,
+      1300
+     ],
+     [
+      520,
+      1560
+     ]
+    ],
+    "ease": "inout"
+   },
+   "light": {
+    "type": "glow",
+    "x": 560,
+    "y": 1150,
+    "r": 300,
+    "color": "#ffe6ad",
+    "amp": 0.04,
+    "period": 5.0
+   },
+   "accent": {
+    "x": 520,
+    "y": 1560,
+    "r": 130,
+    "color": "#ffe6ad",
+    "base": 0.3,
+    "amp": 0.25,
+    "period": 3.6
+   },
+   "dust": {
+    "n": 20,
+    "color": "#ffd08a",
+    "seed": 116,
+    "zones": "light",
+    "size": [
+     1.0,
+     2.8
+    ],
+    "speed": [
+     6,
+     18
+    ],
+    "dir": [
+     0,
+     -1
+    ],
+    "wobble": 14,
+    "alpha": [
+     0.2,
+     0.75
+    ]
+   }
+  }
+ ]
+}
